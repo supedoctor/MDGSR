@@ -1,0 +1,171 @@
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---Kodak x4]	PSNR: 27.137 SSIM: 0.7131 Time [137.537ms]
+
+Evaluation:
+[Epoch 700---Kodak x4]	PSNR: 27.137 SSIM: 0.7131 Time [105.792ms]
+
+Evaluation:
+[Epoch 700---Kodak x4]	PSNR: 26.372 SSIM: 0.6843 Time [105.246ms]
+
+Evaluation:
+[Epoch 700---Kodak x4]	PSNR: 26.731 SSIM: 0.6973 Time [104.124ms]
+
+Evaluation:
+[Epoch 700---Kodak x4]	PSNR: 27.608 SSIM: 0.7324 Time [124.166ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 25.388 SSIM: 0.6954 Time [191.300ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 25.615 SSIM: 0.7012 Time [186.645ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 25.592 SSIM: 0.6998 Time [230.518ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 29.024 SSIM: 0.8283 Time [225.343ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 22.974 SSIM: 0.4845 Time [206.688ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 26.225 SSIM: 0.6636 Time [236.631ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 26.516 SSIM: 0.6726 Time [239.991ms]
+
+Evaluation:
+[Epoch 700---Set5 x4]	PSNR: 26.516 SSIM: 0.6717 Time [257.756ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.629 SSIM: 0.6198 Time [135.601ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.629 SSIM: 0.6198 Time [133.926ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.629 SSIM: 0.6198 Time [135.322ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.629 SSIM: 0.6198 Time [141.843ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.693 SSIM: 0.6229 Time [155.216ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.647 SSIM: 0.6218 Time [139.813ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.618 SSIM: 0.6198 Time [128.418ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.692 SSIM: 0.6234 Time [115.6ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 26.844 SSIM: 0.7130 Time [137.939ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.663 SSIM: 0.5704 Time [152.156ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.697 SSIM: 0.6745 Time [140.694ms]
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 25.196 SSIM: 0.6429 Time [101.083ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 24.481 SSIM: 0.5848 Time [104.497ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 23.707 SSIM: 0.5465 Time [104.455ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 23.707 SSIM: 0.5465 Time [104.293ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 24.481 SSIM: 0.5848 Time [101.746ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 23.707 SSIM: 0.5465 Time [107.284ms]
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 24.400 SSIM: 0.5273 Time [107.852ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 28.398 SSIM: 0.7775 Time [126.703ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 26.674 SSIM: 0.7124 Time [157.798ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.073 SSIM: 0.6065 Time [149.046ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 25.039 SSIM: 0.6377 Time [128.208ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 25.190 SSIM: 0.6459 Time [139.213ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 24.543 SSIM: 0.5827 Time [135.550ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 23.686 SSIM: 0.5457 Time [127.474ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 26.509 SSIM: 0.7071 Time [126.717ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 23.672 SSIM: 0.5900 Time [136.369ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 24.043 SSIM: 0.6036 Time [176.036ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 26.383 SSIM: 0.7017 Time [537.908ms]
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---Kohler x4]	PSNR: 34.345 SSIM: 0.9169 Time [176.344ms]
+
+Evaluation:
+[Epoch 700---Kohler x4]	PSNR: 34.345 SSIM: 0.9169 Time [169.473ms]
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---Kohler x4]	PSNR: 21.423 SSIM: 0.8610 Time [1820.225ms]
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 20.971 SSIM: 0.3170 Time [134.639ms]
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---BSD100 x4]	PSNR: 23.686 SSIM: 0.5457 Time [141.651ms]

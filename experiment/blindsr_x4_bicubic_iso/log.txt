@@ -1,0 +1,15 @@
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 28.649 SSIM: 0.7829 Time [122.855ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 28.666 SSIM: 0.7801 Time [141.573ms]
+
+Evaluation:
+[Epoch 700---Set14 x4]	PSNR: 28.666 SSIM: 0.7801 Time [122.701ms]

@@ -1,0 +1,2890 @@
+[Epoch 2]	Learning rate: 1.00e-3
+[Epoch 2]	Learning rate: 1.00e-3
+Epoch: [0002]	Loss [SR loss:0.000 | contrastive loss: 8.071]	Time [36.6s]
+[Epoch 3]	Learning rate: 1.00e-3
+Epoch: [0003]	Loss [SR loss:0.000 | contrastive loss: 8.120]	Time [33.2s]
+[Epoch 4]	Learning rate: 1.00e-3
+Epoch: [0004]	Loss [SR loss:0.000 | contrastive loss: 8.082]	Time [33.3s]
+[Epoch 5]	Learning rate: 1.00e-3
+Epoch: [0005]	Loss [SR loss:0.000 | contrastive loss: 8.041]	Time [33.3s]
+[Epoch 6]	Learning rate: 1.00e-3
+Epoch: [0006]	Loss [SR loss:0.000 | contrastive loss: 8.028]	Time [33.0s]
+[Epoch 7]	Learning rate: 1.00e-3
+Epoch: [0007]	Loss [SR loss:0.000 | contrastive loss: 8.009]	Time [32.8s]
+[Epoch 8]	Learning rate: 1.00e-3
+Epoch: [0008]	Loss [SR loss:0.000 | contrastive loss: 7.993]	Time [32.4s]
+[Epoch 9]	Learning rate: 1.00e-3
+Epoch: [0009]	Loss [SR loss:0.000 | contrastive loss: 8.003]	Time [30.5s]
+[Epoch 10]	Learning rate: 1.00e-3
+Epoch: [0010]	Loss [SR loss:0.000 | contrastive loss: 7.966]	Time [32.3s]
+[Epoch 11]	Learning rate: 1.00e-3
+Epoch: [0011]	Loss [SR loss:0.000 | contrastive loss: 7.964]	Time [33.0s]
+[Epoch 12]	Learning rate: 1.00e-3
+Epoch: [0012]	Loss [SR loss:0.000 | contrastive loss: 7.958]	Time [33.4s]
+[Epoch 13]	Learning rate: 1.00e-3
+Epoch: [0013]	Loss [SR loss:0.000 | contrastive loss: 7.948]	Time [32.7s]
+[Epoch 14]	Learning rate: 1.00e-3
+Epoch: [0014]	Loss [SR loss:0.000 | contrastive loss: 7.936]	Time [32.6s]
+[Epoch 15]	Learning rate: 1.00e-3
+Epoch: [0015]	Loss [SR loss:0.000 | contrastive loss: 7.934]	Time [32.2s]
+[Epoch 16]	Learning rate: 1.00e-3
+Epoch: [0016]	Loss [SR loss:0.000 | contrastive loss: 7.927]	Time [33.2s]
+[Epoch 17]	Learning rate: 1.00e-3
+Epoch: [0017]	Loss [SR loss:0.000 | contrastive loss: 7.917]	Time [30.7s]
+[Epoch 18]	Learning rate: 1.00e-3
+Epoch: [0018]	Loss [SR loss:0.000 | contrastive loss: 7.902]	Time [31.2s]
+[Epoch 19]	Learning rate: 1.00e-3
+Epoch: [0019]	Loss [SR loss:0.000 | contrastive loss: 7.899]	Time [32.3s]
+[Epoch 20]	Learning rate: 1.00e-3
+Epoch: [0020]	Loss [SR loss:0.000 | contrastive loss: 7.891]	Time [33.1s]
+[Epoch 21]	Learning rate: 1.00e-3
+Epoch: [0021]	Loss [SR loss:0.000 | contrastive loss: 7.881]	Time [33.1s]
+[Epoch 22]	Learning rate: 1.00e-3
+Epoch: [0022]	Loss [SR loss:0.000 | contrastive loss: 7.869]	Time [32.6s]
+[Epoch 23]	Learning rate: 1.00e-3
+Epoch: [0023]	Loss [SR loss:0.000 | contrastive loss: 7.878]	Time [32.9s]
+[Epoch 24]	Learning rate: 1.00e-3
+Epoch: [0024]	Loss [SR loss:0.000 | contrastive loss: 7.860]	Time [32.3s]
+[Epoch 25]	Learning rate: 1.00e-3
+Epoch: [0025]	Loss [SR loss:0.000 | contrastive loss: 7.865]	Time [31.1s]
+[Epoch 26]	Learning rate: 1.00e-3
+Epoch: [0026]	Loss [SR loss:0.000 | contrastive loss: 7.860]	Time [30.4s]
+[Epoch 27]	Learning rate: 1.00e-3
+Epoch: [0027]	Loss [SR loss:0.000 | contrastive loss: 7.860]	Time [33.0s]
+[Epoch 28]	Learning rate: 1.00e-3
+Epoch: [0028]	Loss [SR loss:0.000 | contrastive loss: 7.849]	Time [32.8s]
+[Epoch 29]	Learning rate: 1.00e-3
+Epoch: [0029]	Loss [SR loss:0.000 | contrastive loss: 7.852]	Time [33.1s]
+[Epoch 30]	Learning rate: 1.00e-3
+Epoch: [0030]	Loss [SR loss:0.000 | contrastive loss: 7.847]	Time [33.2s]
+[Epoch 31]	Learning rate: 1.00e-3
+Epoch: [0031]	Loss [SR loss:0.000 | contrastive loss: 7.847]	Time [32.8s]
+[Epoch 32]	Learning rate: 1.00e-3
+Epoch: [0032]	Loss [SR loss:0.000 | contrastive loss: 7.840]	Time [33.4s]
+[Epoch 33]	Learning rate: 1.00e-3
+Epoch: [0033]	Loss [SR loss:0.000 | contrastive loss: 7.837]	Time [32.8s]
+[Epoch 34]	Learning rate: 1.00e-3
+Epoch: [0034]	Loss [SR loss:0.000 | contrastive loss: 7.831]	Time [30.3s]
+[Epoch 35]	Learning rate: 1.00e-3
+Epoch: [0035]	Loss [SR loss:0.000 | contrastive loss: 7.814]	Time [31.9s]
+[Epoch 36]	Learning rate: 1.00e-3
+Epoch: [0036]	Loss [SR loss:0.000 | contrastive loss: 7.825]	Time [32.7s]
+[Epoch 37]	Learning rate: 1.00e-3
+Epoch: [0037]	Loss [SR loss:0.000 | contrastive loss: 7.821]	Time [33.2s]
+[Epoch 38]	Learning rate: 1.00e-3
+Epoch: [0038]	Loss [SR loss:0.000 | contrastive loss: 7.818]	Time [33.4s]
+[Epoch 39]	Learning rate: 1.00e-3
+Epoch: [0039]	Loss [SR loss:0.000 | contrastive loss: 7.794]	Time [34.3s]
+[Epoch 40]	Learning rate: 1.00e-3
+Epoch: [0040]	Loss [SR loss:0.000 | contrastive loss: 7.809]	Time [34.1s]
+[Epoch 41]	Learning rate: 1.00e-3
+Epoch: [0041]	Loss [SR loss:0.000 | contrastive loss: 7.808]	Time [32.7s]
+[Epoch 42]	Learning rate: 1.00e-3
+Epoch: [0042]	Loss [SR loss:0.000 | contrastive loss: 7.812]	Time [31.4s]
+[Epoch 43]	Learning rate: 1.00e-3
+Epoch: [0043]	Loss [SR loss:0.000 | contrastive loss: 7.801]	Time [30.8s]
+[Epoch 44]	Learning rate: 1.00e-3
+Epoch: [0044]	Loss [SR loss:0.000 | contrastive loss: 7.799]	Time [32.9s]
+[Epoch 45]	Learning rate: 1.00e-3
+Epoch: [0045]	Loss [SR loss:0.000 | contrastive loss: 7.788]	Time [32.9s]
+[Epoch 46]	Learning rate: 1.00e-3
+Epoch: [0046]	Loss [SR loss:0.000 | contrastive loss: 7.800]	Time [33.3s]
+[Epoch 47]	Learning rate: 1.00e-3
+Epoch: [0047]	Loss [SR loss:0.000 | contrastive loss: 7.799]	Time [33.3s]
+[Epoch 48]	Learning rate: 1.00e-3
+Epoch: [0048]	Loss [SR loss:0.000 | contrastive loss: 7.776]	Time [32.7s]
+[Epoch 49]	Learning rate: 1.00e-3
+Epoch: [0049]	Loss [SR loss:0.000 | contrastive loss: 7.787]	Time [33.3s]
+[Epoch 50]	Learning rate: 1.00e-3
+Epoch: [0050]	Loss [SR loss:0.000 | contrastive loss: 7.779]	Time [32.6s]
+[Epoch 51]	Learning rate: 1.00e-3
+Epoch: [0051]	Loss [SR loss:0.000 | contrastive loss: 7.783]	Time [30.3s]
+[Epoch 52]	Learning rate: 1.00e-3
+Epoch: [0052]	Loss [SR loss:0.000 | contrastive loss: 7.778]	Time [32.1s]
+[Epoch 53]	Learning rate: 1.00e-3
+Epoch: [0053]	Loss [SR loss:0.000 | contrastive loss: 7.776]	Time [33.2s]
+[Epoch 54]	Learning rate: 1.00e-3
+Epoch: [0054]	Loss [SR loss:0.000 | contrastive loss: 7.762]	Time [32.9s]
+[Epoch 55]	Learning rate: 1.00e-3
+Epoch: [0055]	Loss [SR loss:0.000 | contrastive loss: 7.773]	Time [33.0s]
+[Epoch 56]	Learning rate: 1.00e-3
+Epoch: [0056]	Loss [SR loss:0.000 | contrastive loss: 7.767]	Time [33.0s]
+[Epoch 57]	Learning rate: 1.00e-3
+Epoch: [0057]	Loss [SR loss:0.000 | contrastive loss: 7.783]	Time [32.3s]
+[Epoch 58]	Learning rate: 1.00e-3
+Epoch: [0058]	Loss [SR loss:0.000 | contrastive loss: 7.763]	Time [33.3s]
+[Epoch 59]	Learning rate: 1.00e-3
+Epoch: [0059]	Loss [SR loss:0.000 | contrastive loss: 7.770]	Time [31.2s]
+[Epoch 60]	Learning rate: 1.00e-4
+Epoch: [0060]	Loss [SR loss:0.000 | contrastive loss: 7.745]	Time [31.5s]
+[Epoch 61]	Learning rate: 1.00e-4
+Epoch: [0061]	Loss [SR loss:0.000 | contrastive loss: 7.725]	Time [32.8s]
+[Epoch 62]	Learning rate: 1.00e-4
+Epoch: [0062]	Loss [SR loss:0.000 | contrastive loss: 7.720]	Time [32.4s]
+[Epoch 63]	Learning rate: 1.00e-4
+Epoch: [0063]	Loss [SR loss:0.000 | contrastive loss: 7.739]	Time [32.9s]
+[Epoch 64]	Learning rate: 1.00e-4
+Epoch: [0064]	Loss [SR loss:0.000 | contrastive loss: 7.725]	Time [32.5s]
+[Epoch 65]	Learning rate: 1.00e-4
+Epoch: [0065]	Loss [SR loss:0.000 | contrastive loss: 7.729]	Time [32.5s]
+[Epoch 66]	Learning rate: 1.00e-4
+Epoch: [0066]	Loss [SR loss:0.000 | contrastive loss: 7.728]	Time [33.1s]
+[Epoch 67]	Learning rate: 1.00e-4
+Epoch: [0067]	Loss [SR loss:0.000 | contrastive loss: 7.727]	Time [31.7s]
+[Epoch 68]	Learning rate: 1.00e-4
+Epoch: [0068]	Loss [SR loss:0.000 | contrastive loss: 7.711]	Time [30.8s]
+[Epoch 69]	Learning rate: 1.00e-4
+Epoch: [0069]	Loss [SR loss:0.000 | contrastive loss: 7.717]	Time [32.3s]
+[Epoch 70]	Learning rate: 1.00e-4
+Epoch: [0070]	Loss [SR loss:0.000 | contrastive loss: 7.725]	Time [33.0s]
+[Epoch 71]	Learning rate: 1.00e-4
+Epoch: [0071]	Loss [SR loss:0.000 | contrastive loss: 7.713]	Time [32.7s]
+[Epoch 72]	Learning rate: 1.00e-4
+Epoch: [0072]	Loss [SR loss:0.000 | contrastive loss: 7.722]	Time [32.4s]
+[Epoch 73]	Learning rate: 1.00e-4
+Epoch: [0073]	Loss [SR loss:0.000 | contrastive loss: 7.704]	Time [32.4s]
+[Epoch 74]	Learning rate: 1.00e-4
+Epoch: [0074]	Loss [SR loss:0.000 | contrastive loss: 7.707]	Time [32.5s]
+[Epoch 75]	Learning rate: 1.00e-4
+Epoch: [0075]	Loss [SR loss:0.000 | contrastive loss: 7.728]	Time [32.1s]
+[Epoch 76]	Learning rate: 1.00e-4
+Epoch: [0076]	Loss [SR loss:0.000 | contrastive loss: 7.720]	Time [30.8s]
+[Epoch 77]	Learning rate: 1.00e-4
+Epoch: [0077]	Loss [SR loss:0.000 | contrastive loss: 7.710]	Time [31.9s]
+[Epoch 78]	Learning rate: 1.00e-4
+Epoch: [0078]	Loss [SR loss:0.000 | contrastive loss: 7.724]	Time [34.1s]
+[Epoch 79]	Learning rate: 1.00e-4
+Epoch: [0079]	Loss [SR loss:0.000 | contrastive loss: 7.707]	Time [32.5s]
+[Epoch 80]	Learning rate: 1.00e-4
+Epoch: [0080]	Loss [SR loss:0.000 | contrastive loss: 7.735]	Time [33.5s]
+[Epoch 81]	Learning rate: 1.00e-4
+Epoch: [0081]	Loss [SR loss:0.000 | contrastive loss: 7.711]	Time [33.2s]
+[Epoch 82]	Learning rate: 1.00e-4
+Epoch: [0082]	Loss [SR loss:0.000 | contrastive loss: 7.712]	Time [32.4s]
+[Epoch 83]	Learning rate: 1.00e-4
+Epoch: [0083]	Loss [SR loss:0.000 | contrastive loss: 7.704]	Time [33.4s]
+[Epoch 84]	Learning rate: 1.00e-4
+Epoch: [0084]	Loss [SR loss:0.000 | contrastive loss: 7.714]	Time [32.5s]
+[Epoch 85]	Learning rate: 1.00e-4
+Epoch: [0085]	Loss [SR loss:0.000 | contrastive loss: 7.713]	Time [30.7s]
+[Epoch 86]	Learning rate: 1.00e-4
+Epoch: [0086]	Loss [SR loss:0.000 | contrastive loss: 7.719]	Time [33.8s]
+[Epoch 87]	Learning rate: 1.00e-4
+Epoch: [0087]	Loss [SR loss:0.000 | contrastive loss: 7.725]	Time [33.8s]
+[Epoch 88]	Learning rate: 1.00e-4
+Epoch: [0088]	Loss [SR loss:0.000 | contrastive loss: 7.726]	Time [33.1s]
+[Epoch 89]	Learning rate: 1.00e-4
+Epoch: [0089]	Loss [SR loss:0.000 | contrastive loss: 7.700]	Time [32.5s]
+[Epoch 90]	Learning rate: 1.00e-4
+Epoch: [0090]	Loss [SR loss:0.000 | contrastive loss: 7.708]	Time [32.5s]
+[Epoch 91]	Learning rate: 1.00e-4
+Epoch: [0091]	Loss [SR loss:0.000 | contrastive loss: 7.728]	Time [32.6s]
+[Epoch 92]	Learning rate: 1.00e-4
+Epoch: [0092]	Loss [SR loss:0.000 | contrastive loss: 7.707]	Time [32.7s]
+[Epoch 93]	Learning rate: 1.00e-4
+Epoch: [0093]	Loss [SR loss:0.000 | contrastive loss: 7.698]	Time [31.0s]
+[Epoch 94]	Learning rate: 1.00e-4
+Epoch: [0094]	Loss [SR loss:0.000 | contrastive loss: 7.706]	Time [31.3s]
+[Epoch 95]	Learning rate: 1.00e-4
+Epoch: [0095]	Loss [SR loss:0.000 | contrastive loss: 7.704]	Time [33.2s]
+[Epoch 96]	Learning rate: 1.00e-4
+Epoch: [0096]	Loss [SR loss:0.000 | contrastive loss: 7.719]	Time [32.9s]
+[Epoch 97]	Learning rate: 1.00e-4
+Epoch: [0097]	Loss [SR loss:0.000 | contrastive loss: 7.711]	Time [32.8s]
+[Epoch 98]	Learning rate: 1.00e-4
+Epoch: [0098]	Loss [SR loss:0.000 | contrastive loss: 7.710]	Time [32.7s]
+[Epoch 99]	Learning rate: 1.00e-4
+Epoch: [0099]	Loss [SR loss:0.000 | contrastive loss: 7.710]	Time [32.0s]
+[Epoch 100]	Learning rate: 1.00e-4
+Epoch: [0100]	Loss [SR loss:0.000 | contrastive loss: 7.709]	Time [33.1s]
+[Epoch 101]	Learning rate: 1.00e-4
+Epoch: [0101]	Loss [SR loss:8.361 | contrastive loss: 7.714]	Time [506.4s]
+[Epoch 102]	Learning rate: 1.00e-4
+Epoch: [0102]	Loss [SR loss:6.811 | contrastive loss: 7.697]	Time [514.1s]
+[Epoch 103]	Learning rate: 1.00e-4
+Epoch: [0103]	Loss [SR loss:6.618 | contrastive loss: 7.708]	Time [512.3s]
+[Epoch 104]	Learning rate: 1.00e-4
+Epoch: [0104]	Loss [SR loss:6.466 | contrastive loss: 7.711]	Time [512.1s]
+[Epoch 105]	Learning rate: 1.00e-4
+Epoch: [0105]	Loss [SR loss:6.407 | contrastive loss: 7.702]	Time [506.2s]
+[Epoch 106]	Learning rate: 1.00e-4
+Epoch: [0106]	Loss [SR loss:6.287 | contrastive loss: 7.702]	Time [513.2s]
+[Epoch 107]	Learning rate: 1.00e-4
+Epoch: [0107]	Loss [SR loss:6.258 | contrastive loss: 7.720]	Time [511.5s]
+[Epoch 108]	Learning rate: 1.00e-4
+Epoch: [0108]	Loss [SR loss:6.286 | contrastive loss: 7.698]	Time [503.5s]
+[Epoch 109]	Learning rate: 1.00e-4
+Epoch: [0109]	Loss [SR loss:6.233 | contrastive loss: 7.697]	Time [511.0s]
+[Epoch 110]	Learning rate: 1.00e-4
+Epoch: [0110]	Loss [SR loss:6.174 | contrastive loss: 7.718]	Time [511.6s]
+[Epoch 111]	Learning rate: 1.00e-4
+Epoch: [0111]	Loss [SR loss:6.219 | contrastive loss: 7.700]	Time [517.2s]
+[Epoch 112]	Learning rate: 1.00e-4
+Epoch: [0112]	Loss [SR loss:6.121 | contrastive loss: 7.688]	Time [505.9s]
+[Epoch 113]	Learning rate: 1.00e-4
+Epoch: [0113]	Loss [SR loss:6.129 | contrastive loss: 7.714]	Time [511.6s]
+[Epoch 114]	Learning rate: 1.00e-4
+Epoch: [0114]	Loss [SR loss:6.090 | contrastive loss: 7.703]	Time [511.3s]
+[Epoch 115]	Learning rate: 1.00e-4
+Epoch: [0115]	Loss [SR loss:6.084 | contrastive loss: 7.689]	Time [513.0s]
+[Epoch 116]	Learning rate: 1.00e-4
+Epoch: [0116]	Loss [SR loss:6.019 | contrastive loss: 7.714]	Time [524.2s]
+[Epoch 117]	Learning rate: 1.00e-4
+Epoch: [0117]	Loss [SR loss:6.051 | contrastive loss: 7.698]	Time [522.2s]
+[Epoch 118]	Learning rate: 1.00e-4
+Epoch: [0118]	Loss [SR loss:5.977 | contrastive loss: 7.700]	Time [515.1s]
+[Epoch 119]	Learning rate: 1.00e-4
+Epoch: [0119]	Loss [SR loss:6.028 | contrastive loss: 7.699]	Time [520.0s]
+[Epoch 120]	Learning rate: 1.00e-4
+Epoch: [0120]	Loss [SR loss:5.987 | contrastive loss: 7.716]	Time [526.2s]
+[Epoch 121]	Learning rate: 1.00e-4
+Epoch: [0121]	Loss [SR loss:5.954 | contrastive loss: 7.700]	Time [518.8s]
+[Epoch 122]	Learning rate: 1.00e-4
+Epoch: [0122]	Loss [SR loss:5.979 | contrastive loss: 7.692]	Time [519.2s]
+[Epoch 123]	Learning rate: 1.00e-4
+Epoch: [0123]	Loss [SR loss:5.917 | contrastive loss: 7.697]	Time [509.3s]
+[Epoch 124]	Learning rate: 1.00e-4
+Epoch: [0124]	Loss [SR loss:5.918 | contrastive loss: 7.682]	Time [512.6s]
+[Epoch 125]	Learning rate: 1.00e-4
+Epoch: [0125]	Loss [SR loss:5.917 | contrastive loss: 7.695]	Time [504.6s]
+[Epoch 126]	Learning rate: 1.00e-4
+Epoch: [0126]	Loss [SR loss:5.902 | contrastive loss: 7.717]	Time [508.8s]
+[Epoch 127]	Learning rate: 1.00e-4
+Epoch: [0127]	Loss [SR loss:5.911 | contrastive loss: 7.707]	Time [510.6s]
+[Epoch 128]	Learning rate: 1.00e-4
+Epoch: [0128]	Loss [SR loss:5.900 | contrastive loss: 7.703]	Time [511.4s]
+[Epoch 129]	Learning rate: 1.00e-4
+Epoch: [0129]	Loss [SR loss:5.858 | contrastive loss: 7.696]	Time [505.3s]
+[Epoch 130]	Learning rate: 1.00e-4
+Epoch: [0130]	Loss [SR loss:5.923 | contrastive loss: 7.695]	Time [510.5s]
+[Epoch 131]	Learning rate: 1.00e-4
+Epoch: [0131]	Loss [SR loss:5.859 | contrastive loss: 7.700]	Time [512.6s]
+[Epoch 132]	Learning rate: 1.00e-4
+Epoch: [0132]	Loss [SR loss:5.877 | contrastive loss: 7.707]	Time [505.0s]
+[Epoch 133]	Learning rate: 1.00e-4
+Epoch: [0133]	Loss [SR loss:5.892 | contrastive loss: 7.693]	Time [510.4s]
+[Epoch 134]	Learning rate: 1.00e-4
+Epoch: [0134]	Loss [SR loss:5.820 | contrastive loss: 7.711]	Time [513.4s]
+[Epoch 135]	Learning rate: 1.00e-4
+Epoch: [0135]	Loss [SR loss:5.873 | contrastive loss: 7.701]	Time [518.0s]
+[Epoch 136]	Learning rate: 1.00e-4
+Epoch: [0136]	Loss [SR loss:5.830 | contrastive loss: 7.696]	Time [504.0s]
+[Epoch 137]	Learning rate: 1.00e-4
+Epoch: [0137]	Loss [SR loss:5.822 | contrastive loss: 7.686]	Time [511.8s]
+[Epoch 138]	Learning rate: 1.00e-4
+Epoch: [0138]	Loss [SR loss:5.849 | contrastive loss: 7.691]	Time [510.8s]
+[Epoch 139]	Learning rate: 1.00e-4
+Epoch: [0139]	Loss [SR loss:5.867 | contrastive loss: 7.697]	Time [506.6s]
+[Epoch 140]	Learning rate: 1.00e-4
+Epoch: [0140]	Loss [SR loss:5.879 | contrastive loss: 7.700]	Time [525.7s]
+[Epoch 141]	Learning rate: 1.00e-4
+Epoch: [0141]	Loss [SR loss:5.830 | contrastive loss: 7.702]	Time [527.3s]
+[Epoch 142]	Learning rate: 1.00e-4
+Epoch: [0142]	Loss [SR loss:5.860 | contrastive loss: 7.705]	Time [523.2s]
+[Epoch 143]	Learning rate: 1.00e-4
+Epoch: [0143]	Loss [SR loss:5.862 | contrastive loss: 7.698]	Time [520.5s]
+[Epoch 144]	Learning rate: 1.00e-4
+Epoch: [0144]	Loss [SR loss:5.802 | contrastive loss: 7.689]	Time [527.6s]
+[Epoch 145]	Learning rate: 1.00e-4
+Epoch: [0145]	Loss [SR loss:5.796 | contrastive loss: 7.696]	Time [522.2s]
+[Epoch 146]	Learning rate: 1.00e-4
+Epoch: [0146]	Loss [SR loss:5.803 | contrastive loss: 7.702]	Time [512.4s]
+[Epoch 147]	Learning rate: 1.00e-4
+Epoch: [0147]	Loss [SR loss:5.791 | contrastive loss: 7.683]	Time [526.0s]
+[Epoch 148]	Learning rate: 1.00e-4
+Epoch: [0148]	Loss [SR loss:5.839 | contrastive loss: 7.683]	Time [525.7s]
+[Epoch 149]	Learning rate: 1.00e-4
+Epoch: [0149]	Loss [SR loss:5.766 | contrastive loss: 7.706]	Time [512.4s]
+[Epoch 150]	Learning rate: 1.00e-4
+Epoch: [0150]	Loss [SR loss:5.787 | contrastive loss: 7.689]	Time [524.9s]
+[Epoch 151]	Learning rate: 1.00e-4
+Epoch: [0151]	Loss [SR loss:5.762 | contrastive loss: 7.702]	Time [524.4s]
+[Epoch 152]	Learning rate: 1.00e-4
+Epoch: [0152]	Loss [SR loss:5.769 | contrastive loss: 7.689]	Time [514.8s]
+[Epoch 153]	Learning rate: 1.00e-4
+Epoch: [0153]	Loss [SR loss:5.785 | contrastive loss: 7.689]	Time [523.7s]
+[Epoch 154]	Learning rate: 1.00e-4
+Epoch: [0154]	Loss [SR loss:5.843 | contrastive loss: 7.700]	Time [519.9s]
+[Epoch 155]	Learning rate: 1.00e-4
+Epoch: [0155]	Loss [SR loss:5.777 | contrastive loss: 7.696]	Time [516.5s]
+[Epoch 156]	Learning rate: 1.00e-4
+Epoch: [0156]	Loss [SR loss:5.745 | contrastive loss: 7.705]	Time [521.3s]
+[Epoch 157]	Learning rate: 1.00e-4
+Epoch: [0157]	Loss [SR loss:5.775 | contrastive loss: 7.690]	Time [527.8s]
+[Epoch 158]	Learning rate: 1.00e-4
+Epoch: [0158]	Loss [SR loss:5.791 | contrastive loss: 7.700]	Time [524.0s]
+[Epoch 159]	Learning rate: 1.00e-4
+Epoch: [0159]	Loss [SR loss:5.800 | contrastive loss: 7.703]	Time [517.7s]
+[Epoch 160]	Learning rate: 1.00e-4
+Epoch: [0160]	Loss [SR loss:5.752 | contrastive loss: 7.688]	Time [522.8s]
+[Epoch 161]	Learning rate: 1.00e-4
+Epoch: [0161]	Loss [SR loss:5.798 | contrastive loss: 7.683]	Time [526.1s]
+[Epoch 162]	Learning rate: 1.00e-4
+Epoch: [0162]	Loss [SR loss:5.775 | contrastive loss: 7.695]	Time [518.7s]
+[Epoch 163]	Learning rate: 1.00e-4
+Epoch: [0163]	Loss [SR loss:5.723 | contrastive loss: 7.701]	Time [521.8s]
+[Epoch 164]	Learning rate: 1.00e-4
+Epoch: [0164]	Loss [SR loss:5.772 | contrastive loss: 7.691]	Time [527.2s]
+[Epoch 165]	Learning rate: 1.00e-4
+Epoch: [0165]	Loss [SR loss:5.767 | contrastive loss: 7.693]	Time [518.3s]
+[Epoch 166]	Learning rate: 1.00e-4
+Epoch: [0166]	Loss [SR loss:5.709 | contrastive loss: 7.697]	Time [521.6s]
+[Epoch 167]	Learning rate: 1.00e-4
+Epoch: [0167]	Loss [SR loss:5.749 | contrastive loss: 7.688]	Time [528.5s]
+[Epoch 168]	Learning rate: 1.00e-4
+Epoch: [0168]	Loss [SR loss:5.754 | contrastive loss: 7.688]	Time [514.4s]
+[Epoch 169]	Learning rate: 1.00e-4
+Epoch: [0169]	Loss [SR loss:5.724 | contrastive loss: 7.697]	Time [522.3s]
+[Epoch 170]	Learning rate: 1.00e-4
+Epoch: [0170]	Loss [SR loss:5.741 | contrastive loss: 7.684]	Time [526.0s]
+[Epoch 171]	Learning rate: 1.00e-4
+Epoch: [0171]	Loss [SR loss:5.678 | contrastive loss: 7.695]	Time [515.7s]
+[Epoch 172]	Learning rate: 1.00e-4
+Epoch: [0172]	Loss [SR loss:5.756 | contrastive loss: 7.696]	Time [530.6s]
+[Epoch 173]	Learning rate: 1.00e-4
+Epoch: [0173]	Loss [SR loss:5.723 | contrastive loss: 7.703]	Time [520.0s]
+[Epoch 174]	Learning rate: 1.00e-4
+Epoch: [0174]	Loss [SR loss:5.763 | contrastive loss: 7.695]	Time [519.7s]
+[Epoch 175]	Learning rate: 1.00e-4
+Epoch: [0175]	Loss [SR loss:5.717 | contrastive loss: 7.683]	Time [522.9s]
+[Epoch 176]	Learning rate: 1.00e-4
+Epoch: [0176]	Loss [SR loss:5.696 | contrastive loss: 7.700]	Time [525.9s]
+[Epoch 177]	Learning rate: 1.00e-4
+Epoch: [0177]	Loss [SR loss:5.738 | contrastive loss: 7.691]	Time [522.1s]
+[Epoch 178]	Learning rate: 1.00e-4
+Epoch: [0178]	Loss [SR loss:5.730 | contrastive loss: 7.667]	Time [517.0s]
+[Epoch 179]	Learning rate: 1.00e-4
+Epoch: [0179]	Loss [SR loss:5.710 | contrastive loss: 7.682]	Time [524.4s]
+[Epoch 180]	Learning rate: 1.00e-4
+Epoch: [0180]	Loss [SR loss:5.724 | contrastive loss: 7.687]	Time [521.2s]
+[Epoch 181]	Learning rate: 1.00e-4
+Epoch: [0181]	Loss [SR loss:5.725 | contrastive loss: 7.692]	Time [512.1s]
+[Epoch 182]	Learning rate: 1.00e-4
+Epoch: [0182]	Loss [SR loss:5.678 | contrastive loss: 7.704]	Time [526.5s]
+[Epoch 183]	Learning rate: 1.00e-4
+Epoch: [0183]	Loss [SR loss:5.703 | contrastive loss: 7.685]	Time [523.6s]
+[Epoch 184]	Learning rate: 1.00e-4
+Epoch: [0184]	Loss [SR loss:5.693 | contrastive loss: 7.696]	Time [512.2s]
+[Epoch 185]	Learning rate: 1.00e-4
+Epoch: [0185]	Loss [SR loss:5.729 | contrastive loss: 7.695]	Time [520.4s]
+[Epoch 186]	Learning rate: 1.00e-4
+Epoch: [0186]	Loss [SR loss:5.692 | contrastive loss: 7.687]	Time [525.1s]
+[Epoch 187]	Learning rate: 1.00e-4
+Epoch: [0187]	Loss [SR loss:5.709 | contrastive loss: 7.678]	Time [516.5s]
+[Epoch 188]	Learning rate: 1.00e-4
+Epoch: [0188]	Loss [SR loss:5.645 | contrastive loss: 7.692]	Time [517.1s]
+[Epoch 189]	Learning rate: 1.00e-4
+Epoch: [0189]	Loss [SR loss:5.709 | contrastive loss: 7.678]	Time [520.7s]
+[Epoch 190]	Learning rate: 1.00e-4
+Epoch: [0190]	Loss [SR loss:5.695 | contrastive loss: 7.685]	Time [519.6s]
+[Epoch 191]	Learning rate: 1.00e-4
+Epoch: [0191]	Loss [SR loss:5.682 | contrastive loss: 7.685]	Time [515.9s]
+[Epoch 192]	Learning rate: 1.00e-4
+Epoch: [0192]	Loss [SR loss:5.705 | contrastive loss: 7.689]	Time [522.5s]
+[Epoch 193]	Learning rate: 1.00e-4
+Epoch: [0193]	Loss [SR loss:5.683 | contrastive loss: 7.689]	Time [526.5s]
+[Epoch 194]	Learning rate: 1.00e-4
+Epoch: [0194]	Loss [SR loss:5.644 | contrastive loss: 7.692]	Time [519.3s]
+[Epoch 195]	Learning rate: 1.00e-4
+Epoch: [0195]	Loss [SR loss:5.645 | contrastive loss: 7.677]	Time [528.3s]
+[Epoch 196]	Learning rate: 1.00e-4
+Epoch: [0196]	Loss [SR loss:5.728 | contrastive loss: 7.680]	Time [519.3s]
+[Epoch 197]	Learning rate: 1.00e-4
+Epoch: [0197]	Loss [SR loss:5.704 | contrastive loss: 7.692]	Time [511.8s]
+[Epoch 198]	Learning rate: 1.00e-4
+Epoch: [0198]	Loss [SR loss:5.706 | contrastive loss: 7.696]	Time [507.2s]
+[Epoch 199]	Learning rate: 1.00e-4
+Epoch: [0199]	Loss [SR loss:5.707 | contrastive loss: 7.700]	Time [517.9s]
+[Epoch 200]	Learning rate: 1.00e-4
+Epoch: [0200]	Loss [SR loss:5.651 | contrastive loss: 7.690]	Time [536.1s]
+[Epoch 201]	Learning rate: 1.00e-4
+Epoch: [0201]	Loss [SR loss:5.658 | contrastive loss: 7.686]	Time [667.5s]
+[Epoch 202]	Learning rate: 1.00e-4
+Epoch: [0202]	Loss [SR loss:5.678 | contrastive loss: 7.692]	Time [686.4s]
+[Epoch 203]	Learning rate: 1.00e-4
+Epoch: [0203]	Loss [SR loss:5.719 | contrastive loss: 7.692]	Time [690.2s]
+[Epoch 204]	Learning rate: 1.00e-4
+Epoch: [0204]	Loss [SR loss:5.651 | contrastive loss: 7.693]	Time [680.9s]
+[Epoch 205]	Learning rate: 1.00e-4
+Epoch: [0205]	Loss [SR loss:5.683 | contrastive loss: 7.696]	Time [703.2s]
+[Epoch 206]	Learning rate: 1.00e-4
+Epoch: [0206]	Loss [SR loss:5.666 | contrastive loss: 7.669]	Time [705.1s]
+[Epoch 207]	Learning rate: 1.00e-4
+Epoch: [0207]	Loss [SR loss:5.647 | contrastive loss: 7.681]	Time [717.9s]
+[Epoch 208]	Learning rate: 1.00e-4
+Epoch: [0208]	Loss [SR loss:5.628 | contrastive loss: 7.683]	Time [718.2s]
+[Epoch 209]	Learning rate: 1.00e-4
+Epoch: [0209]	Loss [SR loss:5.722 | contrastive loss: 7.687]	Time [700.3s]
+[Epoch 210]	Learning rate: 1.00e-4
+Epoch: [0210]	Loss [SR loss:5.655 | contrastive loss: 7.669]	Time [674.4s]
+[Epoch 211]	Learning rate: 1.00e-4
+Epoch: [0211]	Loss [SR loss:5.686 | contrastive loss: 7.708]	Time [701.9s]
+[Epoch 212]	Learning rate: 1.00e-4
+Epoch: [0212]	Loss [SR loss:5.653 | contrastive loss: 7.692]	Time [677.3s]
+[Epoch 213]	Learning rate: 1.00e-4
+Epoch: [0213]	Loss [SR loss:5.653 | contrastive loss: 7.676]	Time [701.9s]
+[Epoch 214]	Learning rate: 1.00e-4
+Epoch: [0214]	Loss [SR loss:5.682 | contrastive loss: 7.685]	Time [709.5s]
+[Epoch 215]	Learning rate: 1.00e-4
+Epoch: [0215]	Loss [SR loss:5.623 | contrastive loss: 7.678]	Time [723.6s]
+[Epoch 216]	Learning rate: 1.00e-4
+Epoch: [0216]	Loss [SR loss:5.659 | contrastive loss: 7.683]	Time [709.1s]
+[Epoch 217]	Learning rate: 1.00e-4
+Epoch: [0217]	Loss [SR loss:5.663 | contrastive loss: 7.680]	Time [689.2s]
+[Epoch 218]	Learning rate: 1.00e-4
+Epoch: [0218]	Loss [SR loss:5.616 | contrastive loss: 7.677]	Time [688.0s]
+[Epoch 219]	Learning rate: 1.00e-4
+Epoch: [0219]	Loss [SR loss:5.638 | contrastive loss: 7.686]	Time [700.5s]
+[Epoch 220]	Learning rate: 1.00e-4
+Epoch: [0220]	Loss [SR loss:5.667 | contrastive loss: 7.672]	Time [708.3s]
+[Epoch 221]	Learning rate: 1.00e-4
+Epoch: [0221]	Loss [SR loss:5.663 | contrastive loss: 7.676]	Time [708.1s]
+[Epoch 222]	Learning rate: 1.00e-4
+Epoch: [0222]	Loss [SR loss:5.667 | contrastive loss: 7.678]	Time [721.3s]
+[Epoch 223]	Learning rate: 1.00e-4
+Epoch: [0223]	Loss [SR loss:5.665 | contrastive loss: 7.685]	Time [705.9s]
+[Epoch 224]	Learning rate: 1.00e-4
+Epoch: [0224]	Loss [SR loss:5.629 | contrastive loss: 7.698]	Time [698.5s]
+[Epoch 225]	Learning rate: 5.00e-5
+Epoch: [0225]	Loss [SR loss:5.600 | contrastive loss: 7.674]	Time [684.0s]
+[Epoch 226]	Learning rate: 5.00e-5
+Epoch: [0226]	Loss [SR loss:5.564 | contrastive loss: 7.690]	Time [710.5s]
+[Epoch 227]	Learning rate: 5.00e-5
+Epoch: [0227]	Loss [SR loss:5.645 | contrastive loss: 7.665]	Time [693.6s]
+[Epoch 228]	Learning rate: 5.00e-5
+Epoch: [0228]	Loss [SR loss:5.555 | contrastive loss: 7.670]	Time [723.7s]
+[Epoch 229]	Learning rate: 5.00e-5
+Epoch: [0229]	Loss [SR loss:5.610 | contrastive loss: 7.685]	Time [712.2s]
+[Epoch 230]	Learning rate: 5.00e-5
+Epoch: [0230]	Loss [SR loss:5.587 | contrastive loss: 7.680]	Time [707.4s]
+[Epoch 231]	Learning rate: 5.00e-5
+Epoch: [0231]	Loss [SR loss:5.569 | contrastive loss: 7.676]	Time [723.6s]
+[Epoch 232]	Learning rate: 5.00e-5
+Epoch: [0232]	Loss [SR loss:5.561 | contrastive loss: 7.666]	Time [694.1s]
+[Epoch 233]	Learning rate: 5.00e-5
+Epoch: [0233]	Loss [SR loss:5.542 | contrastive loss: 7.664]	Time [697.4s]
+[Epoch 234]	Learning rate: 5.00e-5
+Epoch: [0234]	Loss [SR loss:5.592 | contrastive loss: 7.692]	Time [693.3s]
+[Epoch 235]	Learning rate: 5.00e-5
+Epoch: [0235]	Loss [SR loss:5.577 | contrastive loss: 7.680]	Time [719.4s]
+[Epoch 236]	Learning rate: 5.00e-5
+Epoch: [0236]	Loss [SR loss:5.556 | contrastive loss: 7.694]	Time [712.3s]
+[Epoch 237]	Learning rate: 5.00e-5
+Epoch: [0237]	Loss [SR loss:5.597 | contrastive loss: 7.683]	Time [711.0s]
+[Epoch 238]	Learning rate: 5.00e-5
+Epoch: [0238]	Loss [SR loss:5.603 | contrastive loss: 7.670]	Time [696.2s]
+[Epoch 239]	Learning rate: 5.00e-5
+Epoch: [0239]	Loss [SR loss:5.559 | contrastive loss: 7.685]	Time [692.7s]
+[Epoch 240]	Learning rate: 5.00e-5
+Epoch: [0240]	Loss [SR loss:5.578 | contrastive loss: 7.679]	Time [710.6s]
+[Epoch 241]	Learning rate: 5.00e-5
+Epoch: [0241]	Loss [SR loss:5.572 | contrastive loss: 7.668]	Time [694.6s]
+[Epoch 242]	Learning rate: 5.00e-5
+Epoch: [0242]	Loss [SR loss:5.606 | contrastive loss: 7.680]	Time [673.1s]
+[Epoch 243]	Learning rate: 5.00e-5
+Epoch: [0243]	Loss [SR loss:5.560 | contrastive loss: 7.677]	Time [724.4s]
+[Epoch 244]	Learning rate: 5.00e-5
+Epoch: [0244]	Loss [SR loss:5.558 | contrastive loss: 7.662]	Time [706.2s]
+[Epoch 245]	Learning rate: 5.00e-5
+Epoch: [0245]	Loss [SR loss:5.570 | contrastive loss: 7.676]	Time [719.3s]
+[Epoch 246]	Learning rate: 5.00e-5
+Epoch: [0246]	Loss [SR loss:5.584 | contrastive loss: 7.664]	Time [694.3s]
+[Epoch 247]	Learning rate: 5.00e-5
+Epoch: [0247]	Loss [SR loss:5.595 | contrastive loss: 7.668]	Time [691.8s]
+[Epoch 248]	Learning rate: 5.00e-5
+Epoch: [0248]	Loss [SR loss:5.594 | contrastive loss: 7.682]	Time [693.6s]
+[Epoch 249]	Learning rate: 5.00e-5
+Epoch: [0249]	Loss [SR loss:5.626 | contrastive loss: 7.687]	Time [682.6s]
+[Epoch 250]	Learning rate: 5.00e-5
+Epoch: [0250]	Loss [SR loss:5.575 | contrastive loss: 7.680]	Time [524.3s]
+[Epoch 251]	Learning rate: 5.00e-5
+Epoch: [0251]	Loss [SR loss:5.593 | contrastive loss: 7.683]	Time [515.3s]
+[Epoch 252]	Learning rate: 5.00e-5
+Epoch: [0252]	Loss [SR loss:5.615 | contrastive loss: 7.684]	Time [507.9s]
+[Epoch 253]	Learning rate: 5.00e-5
+Epoch: [0253]	Loss [SR loss:5.528 | contrastive loss: 7.679]	Time [512.8s]
+[Epoch 254]	Learning rate: 5.00e-5
+Epoch: [0254]	Loss [SR loss:5.558 | contrastive loss: 7.667]	Time [520.1s]
+[Epoch 255]	Learning rate: 5.00e-5
+Epoch: [0255]	Loss [SR loss:5.540 | contrastive loss: 7.693]	Time [509.5s]
+[Epoch 256]	Learning rate: 5.00e-5
+Epoch: [0256]	Loss [SR loss:5.586 | contrastive loss: 7.678]	Time [510.3s]
+[Epoch 257]	Learning rate: 5.00e-5
+Epoch: [0257]	Loss [SR loss:5.562 | contrastive loss: 7.679]	Time [527.3s]
+[Epoch 258]	Learning rate: 5.00e-5
+Epoch: [0258]	Loss [SR loss:5.577 | contrastive loss: 7.675]	Time [524.5s]
+[Epoch 259]	Learning rate: 5.00e-5
+Epoch: [0259]	Loss [SR loss:5.556 | contrastive loss: 7.684]	Time [519.5s]
+[Epoch 260]	Learning rate: 5.00e-5
+Epoch: [0260]	Loss [SR loss:5.534 | contrastive loss: 7.694]	Time [516.6s]
+[Epoch 261]	Learning rate: 5.00e-5
+Epoch: [0261]	Loss [SR loss:5.572 | contrastive loss: 7.693]	Time [515.1s]
+[Epoch 262]	Learning rate: 5.00e-5
+Epoch: [0262]	Loss [SR loss:5.530 | contrastive loss: 7.687]	Time [508.6s]
+[Epoch 263]	Learning rate: 5.00e-5
+Epoch: [0263]	Loss [SR loss:5.521 | contrastive loss: 7.676]	Time [517.9s]
+[Epoch 264]	Learning rate: 5.00e-5
+Epoch: [0264]	Loss [SR loss:5.532 | contrastive loss: 7.685]	Time [514.8s]
+[Epoch 265]	Learning rate: 5.00e-5
+Epoch: [0265]	Loss [SR loss:5.549 | contrastive loss: 7.682]	Time [514.8s]
+[Epoch 266]	Learning rate: 5.00e-5
+Epoch: [0266]	Loss [SR loss:5.596 | contrastive loss: 7.675]	Time [510.5s]
+[Epoch 267]	Learning rate: 5.00e-5
+Epoch: [0267]	Loss [SR loss:5.501 | contrastive loss: 7.675]	Time [516.3s]
+[Epoch 268]	Learning rate: 5.00e-5
+Epoch: [0268]	Loss [SR loss:5.542 | contrastive loss: 7.669]	Time [515.0s]
+[Epoch 269]	Learning rate: 5.00e-5
+Epoch: [0269]	Loss [SR loss:5.511 | contrastive loss: 7.679]	Time [505.6s]
+[Epoch 270]	Learning rate: 5.00e-5
+Epoch: [0270]	Loss [SR loss:5.585 | contrastive loss: 7.687]	Time [515.7s]
+[Epoch 271]	Learning rate: 5.00e-5
+Epoch: [0271]	Loss [SR loss:5.577 | contrastive loss: 7.670]	Time [514.4s]
+[Epoch 272]	Learning rate: 5.00e-5
+Epoch: [0272]	Loss [SR loss:5.558 | contrastive loss: 7.667]	Time [514.6s]
+[Epoch 273]	Learning rate: 5.00e-5
+Epoch: [0273]	Loss [SR loss:5.529 | contrastive loss: 7.682]	Time [508.1s]
+[Epoch 274]	Learning rate: 5.00e-5
+Epoch: [0274]	Loss [SR loss:5.598 | contrastive loss: 7.682]	Time [518.7s]
+[Epoch 275]	Learning rate: 5.00e-5
+Epoch: [0275]	Loss [SR loss:5.528 | contrastive loss: 7.665]	Time [516.7s]
+[Epoch 276]	Learning rate: 5.00e-5
+Epoch: [0276]	Loss [SR loss:5.539 | contrastive loss: 7.690]	Time [506.9s]
+[Epoch 277]	Learning rate: 5.00e-5
+Epoch: [0277]	Loss [SR loss:5.558 | contrastive loss: 7.667]	Time [526.8s]
+[Epoch 278]	Learning rate: 5.00e-5
+Epoch: [0278]	Loss [SR loss:5.519 | contrastive loss: 7.684]	Time [516.3s]
+[Epoch 279]	Learning rate: 5.00e-5
+Epoch: [0279]	Loss [SR loss:5.570 | contrastive loss: 7.681]	Time [513.2s]
+[Epoch 280]	Learning rate: 5.00e-5
+Epoch: [0280]	Loss [SR loss:5.583 | contrastive loss: 7.665]	Time [513.8s]
+[Epoch 281]	Learning rate: 5.00e-5
+Epoch: [0281]	Loss [SR loss:5.571 | contrastive loss: 7.677]	Time [525.2s]
+[Epoch 282]	Learning rate: 5.00e-5
+Epoch: [0282]	Loss [SR loss:5.586 | contrastive loss: 7.675]	Time [514.8s]
+[Epoch 283]	Learning rate: 5.00e-5
+Epoch: [0283]	Loss [SR loss:5.574 | contrastive loss: 7.687]	Time [509.2s]
+[Epoch 284]	Learning rate: 5.00e-5
+Epoch: [0284]	Loss [SR loss:5.548 | contrastive loss: 7.676]	Time [515.6s]
+[Epoch 285]	Learning rate: 5.00e-5
+Epoch: [0285]	Loss [SR loss:5.526 | contrastive loss: 7.674]	Time [516.7s]
+[Epoch 286]	Learning rate: 5.00e-5
+Epoch: [0286]	Loss [SR loss:5.558 | contrastive loss: 7.684]	Time [506.8s]
+[Epoch 287]	Learning rate: 5.00e-5
+Epoch: [0287]	Loss [SR loss:5.533 | contrastive loss: 7.665]	Time [511.4s]
+[Epoch 288]	Learning rate: 5.00e-5
+Epoch: [0288]	Loss [SR loss:5.519 | contrastive loss: 7.675]	Time [520.2s]
+[Epoch 289]	Learning rate: 5.00e-5
+Epoch: [0289]	Loss [SR loss:5.535 | contrastive loss: 7.681]	Time [513.6s]
+[Epoch 290]	Learning rate: 5.00e-5
+Epoch: [0290]	Loss [SR loss:5.547 | contrastive loss: 7.677]	Time [505.8s]
+[Epoch 291]	Learning rate: 5.00e-5
+Epoch: [0291]	Loss [SR loss:5.538 | contrastive loss: 7.670]	Time [519.0s]
+[Epoch 292]	Learning rate: 5.00e-5
+Epoch: [0292]	Loss [SR loss:5.546 | contrastive loss: 7.670]	Time [515.1s]
+[Epoch 293]	Learning rate: 5.00e-5
+Epoch: [0293]	Loss [SR loss:5.542 | contrastive loss: 7.682]	Time [514.3s]
+[Epoch 294]	Learning rate: 5.00e-5
+Epoch: [0294]	Loss [SR loss:5.562 | contrastive loss: 7.660]	Time [518.0s]
+[Epoch 295]	Learning rate: 5.00e-5
+Epoch: [0295]	Loss [SR loss:5.579 | contrastive loss: 7.696]	Time [527.8s]
+[Epoch 296]	Learning rate: 5.00e-5
+Epoch: [0296]	Loss [SR loss:5.532 | contrastive loss: 7.676]	Time [513.1s]
+[Epoch 297]	Learning rate: 5.00e-5
+Epoch: [0297]	Loss [SR loss:5.556 | contrastive loss: 7.669]	Time [508.7s]
+[Epoch 298]	Learning rate: 5.00e-5
+Epoch: [0298]	Loss [SR loss:5.556 | contrastive loss: 7.686]	Time [519.6s]
+[Epoch 299]	Learning rate: 5.00e-5
+Epoch: [0299]	Loss [SR loss:5.526 | contrastive loss: 7.669]	Time [514.9s]
+[Epoch 300]	Learning rate: 5.00e-5
+Epoch: [0300]	Loss [SR loss:5.521 | contrastive loss: 7.672]	Time [507.0s]
+[Epoch 301]	Learning rate: 5.00e-5
+Epoch: [0301]	Loss [SR loss:5.529 | contrastive loss: 7.684]	Time [514.3s]
+[Epoch 302]	Learning rate: 5.00e-5
+Epoch: [0302]	Loss [SR loss:5.582 | contrastive loss: 7.667]	Time [512.7s]
+[Epoch 303]	Learning rate: 5.00e-5
+Epoch: [0303]	Loss [SR loss:5.536 | contrastive loss: 7.647]	Time [527.5s]
+[Epoch 304]	Learning rate: 5.00e-5
+Epoch: [0304]	Loss [SR loss:5.538 | contrastive loss: 7.676]	Time [522.7s]
+[Epoch 305]	Learning rate: 5.00e-5
+Epoch: [0305]	Loss [SR loss:5.551 | contrastive loss: 7.675]	Time [522.9s]
+[Epoch 306]	Learning rate: 5.00e-5
+Epoch: [0306]	Loss [SR loss:5.565 | contrastive loss: 7.677]	Time [520.6s]
+[Epoch 307]	Learning rate: 5.00e-5
+Epoch: [0307]	Loss [SR loss:5.585 | contrastive loss: 7.673]	Time [512.8s]
+[Epoch 308]	Learning rate: 5.00e-5
+Epoch: [0308]	Loss [SR loss:5.548 | contrastive loss: 7.675]	Time [515.7s]
+[Epoch 309]	Learning rate: 5.00e-5
+Epoch: [0309]	Loss [SR loss:5.505 | contrastive loss: 7.661]	Time [517.4s]
+[Epoch 310]	Learning rate: 5.00e-5
+Epoch: [0310]	Loss [SR loss:5.525 | contrastive loss: 7.686]	Time [512.4s]
+[Epoch 311]	Learning rate: 5.00e-5
+Epoch: [0311]	Loss [SR loss:5.556 | contrastive loss: 7.672]	Time [518.8s]
+[Epoch 312]	Learning rate: 5.00e-5
+Epoch: [0312]	Loss [SR loss:5.507 | contrastive loss: 7.675]	Time [520.3s]
+[Epoch 313]	Learning rate: 5.00e-5
+Epoch: [0313]	Loss [SR loss:5.538 | contrastive loss: 7.679]	Time [521.3s]
+[Epoch 314]	Learning rate: 5.00e-5
+Epoch: [0314]	Loss [SR loss:5.510 | contrastive loss: 7.659]	Time [512.8s]
+[Epoch 315]	Learning rate: 5.00e-5
+Epoch: [0315]	Loss [SR loss:5.531 | contrastive loss: 7.678]	Time [520.4s]
+[Epoch 316]	Learning rate: 5.00e-5
+Epoch: [0316]	Loss [SR loss:5.511 | contrastive loss: 7.689]	Time [520.4s]
+[Epoch 317]	Learning rate: 5.00e-5
+Epoch: [0317]	Loss [SR loss:5.549 | contrastive loss: 7.683]	Time [515.5s]
+[Epoch 318]	Learning rate: 5.00e-5
+Epoch: [0318]	Loss [SR loss:5.558 | contrastive loss: 7.672]	Time [523.1s]
+[Epoch 319]	Learning rate: 5.00e-5
+Epoch: [0319]	Loss [SR loss:5.533 | contrastive loss: 7.670]	Time [518.4s]
+[Epoch 320]	Learning rate: 5.00e-5
+Epoch: [0320]	Loss [SR loss:5.531 | contrastive loss: 7.680]	Time [515.7s]
+[Epoch 321]	Learning rate: 5.00e-5
+Epoch: [0321]	Loss [SR loss:5.551 | contrastive loss: 7.666]	Time [511.4s]
+[Epoch 322]	Learning rate: 5.00e-5
+Epoch: [0322]	Loss [SR loss:5.509 | contrastive loss: 7.668]	Time [523.4s]
+[Epoch 323]	Learning rate: 5.00e-5
+Epoch: [0323]	Loss [SR loss:5.527 | contrastive loss: 7.678]	Time [515.7s]
+[Epoch 324]	Learning rate: 5.00e-5
+Epoch: [0324]	Loss [SR loss:5.545 | contrastive loss: 7.660]	Time [515.3s]
+[Epoch 325]	Learning rate: 5.00e-5
+Epoch: [0325]	Loss [SR loss:5.541 | contrastive loss: 7.660]	Time [518.2s]
+[Epoch 326]	Learning rate: 5.00e-5
+Epoch: [0326]	Loss [SR loss:5.544 | contrastive loss: 7.674]	Time [517.3s]
+[Epoch 327]	Learning rate: 5.00e-5
+Epoch: [0327]	Loss [SR loss:5.544 | contrastive loss: 7.677]	Time [505.0s]
+[Epoch 328]	Learning rate: 5.00e-5
+Epoch: [0328]	Loss [SR loss:5.536 | contrastive loss: 7.686]	Time [512.5s]
+[Epoch 329]	Learning rate: 5.00e-5
+Epoch: [0329]	Loss [SR loss:5.527 | contrastive loss: 7.666]	Time [515.1s]
+[Epoch 330]	Learning rate: 5.00e-5
+Epoch: [0330]	Loss [SR loss:5.503 | contrastive loss: 7.666]	Time [517.0s]
+[Epoch 331]	Learning rate: 5.00e-5
+Epoch: [0331]	Loss [SR loss:5.546 | contrastive loss: 7.661]	Time [513.1s]
+[Epoch 332]	Learning rate: 5.00e-5
+Epoch: [0332]	Loss [SR loss:5.539 | contrastive loss: 7.666]	Time [514.6s]
+[Epoch 333]	Learning rate: 5.00e-5
+Epoch: [0333]	Loss [SR loss:5.510 | contrastive loss: 7.665]	Time [516.0s]
+[Epoch 334]	Learning rate: 5.00e-5
+Epoch: [0334]	Loss [SR loss:5.576 | contrastive loss: 7.666]	Time [510.4s]
+[Epoch 335]	Learning rate: 5.00e-5
+Epoch: [0335]	Loss [SR loss:5.507 | contrastive loss: 7.679]	Time [516.2s]
+[Epoch 336]	Learning rate: 5.00e-5
+Epoch: [0336]	Loss [SR loss:5.474 | contrastive loss: 7.686]	Time [514.3s]
+[Epoch 337]	Learning rate: 5.00e-5
+Epoch: [0337]	Loss [SR loss:5.535 | contrastive loss: 7.680]	Time [514.9s]
+[Epoch 338]	Learning rate: 5.00e-5
+Epoch: [0338]	Loss [SR loss:5.523 | contrastive loss: 7.686]	Time [505.7s]
+[Epoch 339]	Learning rate: 5.00e-5
+Epoch: [0339]	Loss [SR loss:5.527 | contrastive loss: 7.685]	Time [516.5s]
+[Epoch 340]	Learning rate: 5.00e-5
+Epoch: [0340]	Loss [SR loss:5.531 | contrastive loss: 7.679]	Time [519.2s]
+[Epoch 341]	Learning rate: 5.00e-5
+Epoch: [0341]	Loss [SR loss:5.494 | contrastive loss: 7.655]	Time [513.7s]
+[Epoch 342]	Learning rate: 5.00e-5
+Epoch: [0342]	Loss [SR loss:5.552 | contrastive loss: 7.674]	Time [514.8s]
+[Epoch 343]	Learning rate: 5.00e-5
+Epoch: [0343]	Loss [SR loss:5.532 | contrastive loss: 7.674]	Time [521.3s]
+[Epoch 344]	Learning rate: 5.00e-5
+Epoch: [0344]	Loss [SR loss:5.513 | contrastive loss: 7.671]	Time [521.4s]
+[Epoch 345]	Learning rate: 5.00e-5
+Epoch: [0345]	Loss [SR loss:5.521 | contrastive loss: 7.658]	Time [507.4s]
+[Epoch 346]	Learning rate: 5.00e-5
+Epoch: [0346]	Loss [SR loss:5.497 | contrastive loss: 7.686]	Time [515.8s]
+[Epoch 347]	Learning rate: 5.00e-5
+Epoch: [0347]	Loss [SR loss:5.551 | contrastive loss: 7.668]	Time [520.1s]
+[Epoch 348]	Learning rate: 5.00e-5
+Epoch: [0348]	Loss [SR loss:5.556 | contrastive loss: 7.683]	Time [503.7s]
+[Epoch 349]	Learning rate: 5.00e-5
+Epoch: [0349]	Loss [SR loss:5.497 | contrastive loss: 7.672]	Time [515.7s]
+[Epoch 350]	Learning rate: 2.50e-5
+Epoch: [0350]	Loss [SR loss:5.511 | contrastive loss: 7.673]	Time [528.8s]
+[Epoch 351]	Learning rate: 2.50e-5
+Epoch: [0351]	Loss [SR loss:5.499 | contrastive loss: 7.670]	Time [526.1s]
+[Epoch 352]	Learning rate: 2.50e-5
+Epoch: [0352]	Loss [SR loss:5.513 | contrastive loss: 7.668]	Time [518.1s]
+[Epoch 353]	Learning rate: 2.50e-5
+Epoch: [0353]	Loss [SR loss:5.475 | contrastive loss: 7.663]	Time [519.9s]
+[Epoch 354]	Learning rate: 2.50e-5
+Epoch: [0354]	Loss [SR loss:5.464 | contrastive loss: 7.685]	Time [515.1s]
+[Epoch 355]	Learning rate: 2.50e-5
+Epoch: [0355]	Loss [SR loss:5.493 | contrastive loss: 7.673]	Time [518.8s]
+[Epoch 356]	Learning rate: 2.50e-5
+Epoch: [0356]	Loss [SR loss:5.490 | contrastive loss: 7.671]	Time [521.1s]
+[Epoch 357]	Learning rate: 2.50e-5
+Epoch: [0357]	Loss [SR loss:5.471 | contrastive loss: 7.669]	Time [524.4s]
+[Epoch 358]	Learning rate: 2.50e-5
+Epoch: [0358]	Loss [SR loss:5.474 | contrastive loss: 7.674]	Time [507.4s]
+[Epoch 359]	Learning rate: 2.50e-5
+Epoch: [0359]	Loss [SR loss:5.515 | contrastive loss: 7.666]	Time [519.1s]
+[Epoch 360]	Learning rate: 2.50e-5
+Epoch: [0360]	Loss [SR loss:5.536 | contrastive loss: 7.674]	Time [519.2s]
+[Epoch 361]	Learning rate: 2.50e-5
+Epoch: [0361]	Loss [SR loss:5.492 | contrastive loss: 7.668]	Time [517.8s]
+[Epoch 362]	Learning rate: 2.50e-5
+Epoch: [0362]	Loss [SR loss:5.472 | contrastive loss: 7.665]	Time [514.2s]
+[Epoch 363]	Learning rate: 2.50e-5
+Epoch: [0363]	Loss [SR loss:5.552 | contrastive loss: 7.693]	Time [517.6s]
+[Epoch 364]	Learning rate: 2.50e-5
+Epoch: [0364]	Loss [SR loss:5.500 | contrastive loss: 7.666]	Time [523.0s]
+[Epoch 365]	Learning rate: 2.50e-5
+Epoch: [0365]	Loss [SR loss:5.481 | contrastive loss: 7.675]	Time [512.5s]
+[Epoch 366]	Learning rate: 2.50e-5
+Epoch: [0366]	Loss [SR loss:5.512 | contrastive loss: 7.666]	Time [515.3s]
+[Epoch 367]	Learning rate: 2.50e-5
+Epoch: [0367]	Loss [SR loss:5.451 | contrastive loss: 7.666]	Time [520.6s]
+[Epoch 368]	Learning rate: 2.50e-5
+Epoch: [0368]	Loss [SR loss:5.515 | contrastive loss: 7.673]	Time [513.6s]
+[Epoch 369]	Learning rate: 2.50e-5
+Epoch: [0369]	Loss [SR loss:5.557 | contrastive loss: 7.671]	Time [512.7s]
+[Epoch 370]	Learning rate: 2.50e-5
+Epoch: [0370]	Loss [SR loss:5.465 | contrastive loss: 7.656]	Time [519.1s]
+[Epoch 371]	Learning rate: 2.50e-5
+Epoch: [0371]	Loss [SR loss:5.463 | contrastive loss: 7.666]	Time [517.9s]
+[Epoch 372]	Learning rate: 2.50e-5
+Epoch: [0372]	Loss [SR loss:5.477 | contrastive loss: 7.667]	Time [509.5s]
+[Epoch 373]	Learning rate: 2.50e-5
+Epoch: [0373]	Loss [SR loss:5.453 | contrastive loss: 7.666]	Time [518.1s]
+[Epoch 374]	Learning rate: 2.50e-5
+Epoch: [0374]	Loss [SR loss:5.474 | contrastive loss: 7.658]	Time [516.9s]
+[Epoch 375]	Learning rate: 2.50e-5
+Epoch: [0375]	Loss [SR loss:5.526 | contrastive loss: 7.679]	Time [512.9s]
+[Epoch 376]	Learning rate: 2.50e-5
+Epoch: [0376]	Loss [SR loss:5.477 | contrastive loss: 7.678]	Time [513.9s]
+[Epoch 377]	Learning rate: 2.50e-5
+Epoch: [0377]	Loss [SR loss:5.478 | contrastive loss: 7.692]	Time [525.2s]
+[Epoch 378]	Learning rate: 2.50e-5
+Epoch: [0378]	Loss [SR loss:5.491 | contrastive loss: 7.669]	Time [520.5s]
+[Epoch 379]	Learning rate: 2.50e-5
+Epoch: [0379]	Loss [SR loss:5.528 | contrastive loss: 7.670]	Time [507.7s]
+[Epoch 380]	Learning rate: 2.50e-5
+Epoch: [0380]	Loss [SR loss:5.469 | contrastive loss: 7.674]	Time [515.8s]
+[Epoch 381]	Learning rate: 2.50e-5
+Epoch: [0381]	Loss [SR loss:5.517 | contrastive loss: 7.658]	Time [518.1s]
+[Epoch 382]	Learning rate: 2.50e-5
+Epoch: [0382]	Loss [SR loss:5.447 | contrastive loss: 7.659]	Time [512.3s]
+[Epoch 383]	Learning rate: 2.50e-5
+Epoch: [0383]	Loss [SR loss:5.503 | contrastive loss: 7.662]	Time [527.4s]
+[Epoch 384]	Learning rate: 2.50e-5
+Epoch: [0384]	Loss [SR loss:5.463 | contrastive loss: 7.665]	Time [522.3s]
+[Epoch 385]	Learning rate: 2.50e-5
+Epoch: [0385]	Loss [SR loss:5.514 | contrastive loss: 7.671]	Time [517.5s]
+[Epoch 386]	Learning rate: 2.50e-5
+Epoch: [0386]	Loss [SR loss:5.475 | contrastive loss: 7.655]	Time [513.4s]
+[Epoch 387]	Learning rate: 2.50e-5
+Epoch: [0387]	Loss [SR loss:5.431 | contrastive loss: 7.664]	Time [518.8s]
+[Epoch 388]	Learning rate: 2.50e-5
+Epoch: [0388]	Loss [SR loss:5.521 | contrastive loss: 7.675]	Time [522.3s]
+[Epoch 389]	Learning rate: 2.50e-5
+Epoch: [0389]	Loss [SR loss:5.513 | contrastive loss: 7.666]	Time [517.3s]
+[Epoch 390]	Learning rate: 2.50e-5
+Epoch: [0390]	Loss [SR loss:5.501 | contrastive loss: 7.669]	Time [516.0s]
+[Epoch 391]	Learning rate: 2.50e-5
+Epoch: [0391]	Loss [SR loss:5.489 | contrastive loss: 7.677]	Time [521.8s]
+[Epoch 392]	Learning rate: 2.50e-5
+Epoch: [0392]	Loss [SR loss:5.498 | contrastive loss: 7.676]	Time [512.8s]
+[Epoch 393]	Learning rate: 2.50e-5
+Epoch: [0393]	Loss [SR loss:5.469 | contrastive loss: 7.654]	Time [512.1s]
+[Epoch 394]	Learning rate: 2.50e-5
+Epoch: [0394]	Loss [SR loss:5.471 | contrastive loss: 7.664]	Time [517.8s]
+[Epoch 395]	Learning rate: 2.50e-5
+Epoch: [0395]	Loss [SR loss:5.464 | contrastive loss: 7.674]	Time [519.8s]
+[Epoch 396]	Learning rate: 2.50e-5
+Epoch: [0396]	Loss [SR loss:5.465 | contrastive loss: 7.677]	Time [511.9s]
+[Epoch 397]	Learning rate: 2.50e-5
+Epoch: [0397]	Loss [SR loss:5.477 | contrastive loss: 7.663]	Time [515.1s]
+[Epoch 398]	Learning rate: 2.50e-5
+Epoch: [0398]	Loss [SR loss:5.500 | contrastive loss: 7.672]	Time [513.5s]
+[Epoch 399]	Learning rate: 2.50e-5
+Epoch: [0399]	Loss [SR loss:5.512 | contrastive loss: 7.675]	Time [516.3s]
+[Epoch 400]	Learning rate: 2.50e-5
+Epoch: [0400]	Loss [SR loss:5.444 | contrastive loss: 7.666]	Time [521.9s]
+[Epoch 401]	Learning rate: 2.50e-5
+Epoch: [0401]	Loss [SR loss:5.499 | contrastive loss: 7.663]	Time [522.6s]
+[Epoch 402]	Learning rate: 2.50e-5
+Epoch: [0402]	Loss [SR loss:5.413 | contrastive loss: 7.647]	Time [516.9s]
+[Epoch 403]	Learning rate: 2.50e-5
+Epoch: [0403]	Loss [SR loss:5.532 | contrastive loss: 7.681]	Time [514.1s]
+[Epoch 404]	Learning rate: 2.50e-5
+Epoch: [0404]	Loss [SR loss:5.464 | contrastive loss: 7.673]	Time [526.2s]
+[Epoch 405]	Learning rate: 2.50e-5
+Epoch: [0405]	Loss [SR loss:5.471 | contrastive loss: 7.675]	Time [519.1s]
+[Epoch 406]	Learning rate: 2.50e-5
+Epoch: [0406]	Loss [SR loss:5.470 | contrastive loss: 7.658]	Time [509.9s]
+[Epoch 407]	Learning rate: 2.50e-5
+Epoch: [0407]	Loss [SR loss:5.496 | contrastive loss: 7.659]	Time [515.3s]
+[Epoch 408]	Learning rate: 2.50e-5
+Epoch: [0408]	Loss [SR loss:5.450 | contrastive loss: 7.673]	Time [519.0s]
+[Epoch 409]	Learning rate: 2.50e-5
+Epoch: [0409]	Loss [SR loss:5.520 | contrastive loss: 7.676]	Time [515.1s]
+[Epoch 410]	Learning rate: 2.50e-5
+Epoch: [0410]	Loss [SR loss:5.475 | contrastive loss: 7.661]	Time [517.6s]
+[Epoch 411]	Learning rate: 2.50e-5
+Epoch: [0411]	Loss [SR loss:5.484 | contrastive loss: 7.671]	Time [523.2s]
+[Epoch 412]	Learning rate: 2.50e-5
+Epoch: [0412]	Loss [SR loss:5.470 | contrastive loss: 7.666]	Time [519.3s]
+[Epoch 413]	Learning rate: 2.50e-5
+Epoch: [0413]	Loss [SR loss:5.482 | contrastive loss: 7.665]	Time [514.8s]
+[Epoch 414]	Learning rate: 2.50e-5
+Epoch: [0414]	Loss [SR loss:5.485 | contrastive loss: 7.662]	Time [530.5s]
+[Epoch 415]	Learning rate: 2.50e-5
+Epoch: [0415]	Loss [SR loss:5.464 | contrastive loss: 7.670]	Time [518.5s]
+[Epoch 416]	Learning rate: 2.50e-5
+Epoch: [0416]	Loss [SR loss:5.506 | contrastive loss: 7.668]	Time [511.4s]
+[Epoch 417]	Learning rate: 2.50e-5
+Epoch: [0417]	Loss [SR loss:5.470 | contrastive loss: 7.669]	Time [518.9s]
+[Epoch 418]	Learning rate: 2.50e-5
+Epoch: [0418]	Loss [SR loss:5.461 | contrastive loss: 7.670]	Time [524.4s]
+[Epoch 419]	Learning rate: 2.50e-5
+Epoch: [0419]	Loss [SR loss:5.497 | contrastive loss: 7.664]	Time [514.0s]
+[Epoch 420]	Learning rate: 2.50e-5
+Epoch: [0420]	Loss [SR loss:5.460 | contrastive loss: 7.659]	Time [510.6s]
+[Epoch 421]	Learning rate: 2.50e-5
+Epoch: [0421]	Loss [SR loss:5.467 | contrastive loss: 7.657]	Time [521.5s]
+[Epoch 422]	Learning rate: 2.50e-5
+Epoch: [0422]	Loss [SR loss:5.488 | contrastive loss: 7.675]	Time [530.4s]
+[Epoch 423]	Learning rate: 2.50e-5
+Epoch: [0423]	Loss [SR loss:5.470 | contrastive loss: 7.651]	Time [510.6s]
+[Epoch 424]	Learning rate: 2.50e-5
+Epoch: [0424]	Loss [SR loss:5.457 | contrastive loss: 7.666]	Time [524.2s]
+[Epoch 425]	Learning rate: 2.50e-5
+Epoch: [0425]	Loss [SR loss:5.502 | contrastive loss: 7.663]	Time [519.5s]
+[Epoch 426]	Learning rate: 2.50e-5
+Epoch: [0426]	Loss [SR loss:5.480 | contrastive loss: 7.665]	Time [512.0s]
+[Epoch 427]	Learning rate: 2.50e-5
+Epoch: [0427]	Loss [SR loss:5.470 | contrastive loss: 7.655]	Time [519.2s]
+[Epoch 428]	Learning rate: 2.50e-5
+Epoch: [0428]	Loss [SR loss:5.501 | contrastive loss: 7.665]	Time [523.8s]
+[Epoch 429]	Learning rate: 2.50e-5
+Epoch: [0429]	Loss [SR loss:5.408 | contrastive loss: 7.653]	Time [521.5s]
+[Epoch 430]	Learning rate: 2.50e-5
+Epoch: [0430]	Loss [SR loss:5.452 | contrastive loss: 7.663]	Time [522.1s]
+[Epoch 431]	Learning rate: 2.50e-5
+Epoch: [0431]	Loss [SR loss:5.432 | contrastive loss: 7.667]	Time [519.7s]
+[Epoch 432]	Learning rate: 2.50e-5
+Epoch: [0432]	Loss [SR loss:5.477 | contrastive loss: 7.681]	Time [519.3s]
+[Epoch 433]	Learning rate: 2.50e-5
+Epoch: [0433]	Loss [SR loss:5.520 | contrastive loss: 7.653]	Time [513.3s]
+[Epoch 434]	Learning rate: 2.50e-5
+Epoch: [0434]	Loss [SR loss:5.509 | contrastive loss: 7.665]	Time [519.6s]
+[Epoch 435]	Learning rate: 2.50e-5
+Epoch: [0435]	Loss [SR loss:5.524 | contrastive loss: 7.655]	Time [525.4s]
+[Epoch 436]	Learning rate: 2.50e-5
+Epoch: [0436]	Loss [SR loss:5.493 | contrastive loss: 7.660]	Time [519.8s]
+[Epoch 437]	Learning rate: 2.50e-5
+Epoch: [0437]	Loss [SR loss:5.478 | contrastive loss: 7.666]	Time [518.4s]
+[Epoch 438]	Learning rate: 2.50e-5
+Epoch: [0438]	Loss [SR loss:5.453 | contrastive loss: 7.666]	Time [521.3s]
+[Epoch 439]	Learning rate: 2.50e-5
+Epoch: [0439]	Loss [SR loss:5.487 | contrastive loss: 7.662]	Time [511.8s]
+[Epoch 440]	Learning rate: 2.50e-5
+Epoch: [0440]	Loss [SR loss:5.490 | contrastive loss: 7.647]	Time [516.1s]
+[Epoch 441]	Learning rate: 2.50e-5
+Epoch: [0441]	Loss [SR loss:5.479 | contrastive loss: 7.668]	Time [533.1s]
+[Epoch 442]	Learning rate: 2.50e-5
+Epoch: [0442]	Loss [SR loss:5.512 | contrastive loss: 7.661]	Time [520.2s]
+[Epoch 443]	Learning rate: 2.50e-5
+Epoch: [0443]	Loss [SR loss:5.460 | contrastive loss: 7.668]	Time [512.4s]
+[Epoch 444]	Learning rate: 2.50e-5
+Epoch: [0444]	Loss [SR loss:5.456 | contrastive loss: 7.663]	Time [517.5s]
+[Epoch 445]	Learning rate: 2.50e-5
+Epoch: [0445]	Loss [SR loss:5.446 | contrastive loss: 7.664]	Time [518.1s]
+[Epoch 446]	Learning rate: 2.50e-5
+Epoch: [0446]	Loss [SR loss:5.474 | contrastive loss: 7.677]	Time [508.7s]
+[Epoch 447]	Learning rate: 2.50e-5
+Epoch: [0447]	Loss [SR loss:5.475 | contrastive loss: 7.683]	Time [514.8s]
+[Epoch 448]	Learning rate: 2.50e-5
+Epoch: [0448]	Loss [SR loss:5.467 | contrastive loss: 7.651]	Time [515.2s]
+[Epoch 449]	Learning rate: 2.50e-5
+Epoch: [0449]	Loss [SR loss:5.474 | contrastive loss: 7.657]	Time [517.5s]
+[Epoch 450]	Learning rate: 2.50e-5
+Epoch: [0450]	Loss [SR loss:5.438 | contrastive loss: 7.667]	Time [511.1s]
+[Epoch 451]	Learning rate: 2.50e-5
+Epoch: [0451]	Loss [SR loss:5.432 | contrastive loss: 7.678]	Time [517.8s]
+[Epoch 452]	Learning rate: 2.50e-5
+Epoch: [0452]	Loss [SR loss:5.499 | contrastive loss: 7.662]	Time [519.6s]
+[Epoch 453]	Learning rate: 2.50e-5
+Epoch: [0453]	Loss [SR loss:5.487 | contrastive loss: 7.656]	Time [515.4s]
+[Epoch 454]	Learning rate: 2.50e-5
+Epoch: [0454]	Loss [SR loss:5.443 | contrastive loss: 7.659]	Time [518.4s]
+[Epoch 455]	Learning rate: 2.50e-5
+Epoch: [0455]	Loss [SR loss:5.491 | contrastive loss: 7.669]	Time [518.3s]
+[Epoch 456]	Learning rate: 2.50e-5
+Epoch: [0456]	Loss [SR loss:5.462 | contrastive loss: 7.679]	Time [514.6s]
+[Epoch 457]	Learning rate: 2.50e-5
+Epoch: [0457]	Loss [SR loss:5.498 | contrastive loss: 7.668]	Time [525.1s]
+[Epoch 458]	Learning rate: 2.50e-5
+Epoch: [0458]	Loss [SR loss:5.478 | contrastive loss: 7.669]	Time [519.5s]
+[Epoch 459]	Learning rate: 2.50e-5
+Epoch: [0459]	Loss [SR loss:5.472 | contrastive loss: 7.664]	Time [521.5s]
+[Epoch 460]	Learning rate: 2.50e-5
+Epoch: [0460]	Loss [SR loss:5.473 | contrastive loss: 7.663]	Time [518.7s]
+[Epoch 461]	Learning rate: 2.50e-5
+Epoch: [0461]	Loss [SR loss:5.469 | contrastive loss: 7.679]	Time [519.3s]
+[Epoch 462]	Learning rate: 2.50e-5
+Epoch: [0462]	Loss [SR loss:5.437 | contrastive loss: 7.669]	Time [515.5s]
+[Epoch 463]	Learning rate: 2.50e-5
+Epoch: [0463]	Loss [SR loss:5.474 | contrastive loss: 7.679]	Time [511.6s]
+[Epoch 464]	Learning rate: 2.50e-5
+Epoch: [0464]	Loss [SR loss:5.468 | contrastive loss: 7.661]	Time [513.7s]
+[Epoch 465]	Learning rate: 2.50e-5
+Epoch: [0465]	Loss [SR loss:5.483 | contrastive loss: 7.672]	Time [520.9s]
+[Epoch 466]	Learning rate: 2.50e-5
+Epoch: [0466]	Loss [SR loss:5.421 | contrastive loss: 7.672]	Time [516.4s]
+[Epoch 467]	Learning rate: 2.50e-5
+Epoch: [0467]	Loss [SR loss:5.468 | contrastive loss: 7.656]	Time [527.8s]
+[Epoch 468]	Learning rate: 2.50e-5
+Epoch: [0468]	Loss [SR loss:5.465 | contrastive loss: 7.653]	Time [520.0s]
+[Epoch 469]	Learning rate: 2.50e-5
+Epoch: [0469]	Loss [SR loss:5.429 | contrastive loss: 7.676]	Time [517.7s]
+[Epoch 470]	Learning rate: 2.50e-5
+Epoch: [0470]	Loss [SR loss:5.484 | contrastive loss: 7.667]	Time [511.1s]
+[Epoch 471]	Learning rate: 2.50e-5
+Epoch: [0471]	Loss [SR loss:5.492 | contrastive loss: 7.652]	Time [519.1s]
+[Epoch 472]	Learning rate: 2.50e-5
+Epoch: [0472]	Loss [SR loss:5.441 | contrastive loss: 7.661]	Time [517.4s]
+[Epoch 473]	Learning rate: 2.50e-5
+Epoch: [0473]	Loss [SR loss:5.465 | contrastive loss: 7.660]	Time [506.0s]
+[Epoch 474]	Learning rate: 2.50e-5
+Epoch: [0474]	Loss [SR loss:5.460 | contrastive loss: 7.679]	Time [521.7s]
+[Epoch 475]	Learning rate: 1.25e-5
+Epoch: [0475]	Loss [SR loss:5.434 | contrastive loss: 7.672]	Time [517.0s]
+[Epoch 476]	Learning rate: 1.25e-5
+Epoch: [0476]	Loss [SR loss:5.435 | contrastive loss: 7.660]	Time [514.2s]
+[Epoch 477]	Learning rate: 1.25e-5
+Epoch: [0477]	Loss [SR loss:5.468 | contrastive loss: 7.658]	Time [516.5s]
+[Epoch 478]	Learning rate: 1.25e-5
+Epoch: [0478]	Loss [SR loss:5.468 | contrastive loss: 7.651]	Time [529.0s]
+[Epoch 479]	Learning rate: 1.25e-5
+Epoch: [0479]	Loss [SR loss:5.449 | contrastive loss: 7.654]	Time [509.0s]
+[Epoch 480]	Learning rate: 1.25e-5
+Epoch: [0480]	Loss [SR loss:5.458 | contrastive loss: 7.649]	Time [504.1s]
+[Epoch 481]	Learning rate: 1.25e-5
+Epoch: [0481]	Loss [SR loss:5.436 | contrastive loss: 7.652]	Time [515.5s]
+[Epoch 482]	Learning rate: 1.25e-5
+Epoch: [0482]	Loss [SR loss:5.485 | contrastive loss: 7.653]	Time [517.8s]
+[Epoch 483]	Learning rate: 1.25e-5
+Epoch: [0483]	Loss [SR loss:5.428 | contrastive loss: 7.662]	Time [503.7s]
+[Epoch 484]	Learning rate: 1.25e-5
+Epoch: [0484]	Loss [SR loss:5.436 | contrastive loss: 7.660]	Time [512.2s]
+[Epoch 485]	Learning rate: 1.25e-5
+Epoch: [0485]	Loss [SR loss:5.449 | contrastive loss: 7.653]	Time [511.5s]
+[Epoch 486]	Learning rate: 1.25e-5
+Epoch: [0486]	Loss [SR loss:5.463 | contrastive loss: 7.658]	Time [507.4s]
+[Epoch 487]	Learning rate: 1.25e-5
+Epoch: [0487]	Loss [SR loss:5.425 | contrastive loss: 7.671]	Time [514.9s]
+[Epoch 488]	Learning rate: 1.25e-5
+Epoch: [0488]	Loss [SR loss:5.506 | contrastive loss: 7.657]	Time [518.8s]
+[Epoch 489]	Learning rate: 1.25e-5
+Epoch: [0489]	Loss [SR loss:5.459 | contrastive loss: 7.680]	Time [512.0s]
+[Epoch 490]	Learning rate: 1.25e-5
+Epoch: [0490]	Loss [SR loss:5.430 | contrastive loss: 7.655]	Time [513.7s]
+[Epoch 491]	Learning rate: 1.25e-5
+Epoch: [0491]	Loss [SR loss:5.458 | contrastive loss: 7.656]	Time [512.6s]
+[Epoch 492]	Learning rate: 1.25e-5
+Epoch: [0492]	Loss [SR loss:5.434 | contrastive loss: 7.656]	Time [507.2s]
+[Epoch 493]	Learning rate: 1.25e-5
+Epoch: [0493]	Loss [SR loss:5.417 | contrastive loss: 7.669]	Time [517.7s]
+[Epoch 494]	Learning rate: 1.25e-5
+Epoch: [0494]	Loss [SR loss:5.430 | contrastive loss: 7.657]	Time [510.5s]
+[Epoch 495]	Learning rate: 1.25e-5
+Epoch: [0495]	Loss [SR loss:5.422 | contrastive loss: 7.675]	Time [506.7s]
+[Epoch 496]	Learning rate: 1.25e-5
+Epoch: [0496]	Loss [SR loss:5.494 | contrastive loss: 7.667]	Time [511.0s]
+[Epoch 497]	Learning rate: 1.25e-5
+Epoch: [0497]	Loss [SR loss:5.432 | contrastive loss: 7.655]	Time [517.1s]
+[Epoch 498]	Learning rate: 1.25e-5
+Epoch: [0498]	Loss [SR loss:5.433 | contrastive loss: 7.681]	Time [508.0s]
+[Epoch 499]	Learning rate: 1.25e-5
+Epoch: [0499]	Loss [SR loss:5.453 | contrastive loss: 7.670]	Time [507.4s]
+[Epoch 500]	Learning rate: 1.25e-5
+Epoch: [0500]	Loss [SR loss:5.464 | contrastive loss: 7.670]	Time [511.3s]
+[Epoch 501]	Learning rate: 1.25e-5
+Epoch: [0501]	Loss [SR loss:5.462 | contrastive loss: 7.650]	Time [516.7s]
+[Epoch 502]	Learning rate: 1.25e-5
+Epoch: [0502]	Loss [SR loss:5.463 | contrastive loss: 7.666]	Time [508.1s]
+[Epoch 503]	Learning rate: 1.25e-5
+Epoch: [0503]	Loss [SR loss:5.433 | contrastive loss: 7.657]	Time [515.0s]
+[Epoch 504]	Learning rate: 1.25e-5
+Epoch: [0504]	Loss [SR loss:5.462 | contrastive loss: 7.656]	Time [508.7s]
+[Epoch 505]	Learning rate: 1.25e-5
+Epoch: [0505]	Loss [SR loss:5.424 | contrastive loss: 7.667]	Time [502.1s]
+[Epoch 506]	Learning rate: 1.25e-5
+Epoch: [0506]	Loss [SR loss:5.466 | contrastive loss: 7.678]	Time [514.4s]
+[Epoch 507]	Learning rate: 1.25e-5
+Epoch: [0507]	Loss [SR loss:5.421 | contrastive loss: 7.661]	Time [510.8s]
+[Epoch 508]	Learning rate: 1.25e-5
+Epoch: [0508]	Loss [SR loss:5.436 | contrastive loss: 7.673]	Time [508.3s]
+[Epoch 509]	Learning rate: 1.25e-5
+Epoch: [0509]	Loss [SR loss:5.419 | contrastive loss: 7.644]	Time [512.7s]
+[Epoch 510]	Learning rate: 1.25e-5
+Epoch: [0510]	Loss [SR loss:5.427 | contrastive loss: 7.652]	Time [522.6s]
+[Epoch 511]	Learning rate: 1.25e-5
+Epoch: [0511]	Loss [SR loss:5.431 | contrastive loss: 7.669]	Time [515.5s]
+[Epoch 512]	Learning rate: 1.25e-5
+Epoch: [0512]	Loss [SR loss:5.435 | contrastive loss: 7.662]	Time [520.3s]
+[Epoch 513]	Learning rate: 1.25e-5
+Epoch: [0513]	Loss [SR loss:5.439 | contrastive loss: 7.662]	Time [531.4s]
+[Epoch 514]	Learning rate: 1.25e-5
+Epoch: [0514]	Loss [SR loss:5.447 | contrastive loss: 7.658]	Time [528.4s]
+[Epoch 515]	Learning rate: 1.25e-5
+Epoch: [0515]	Loss [SR loss:5.466 | contrastive loss: 7.685]	Time [510.5s]
+[Epoch 516]	Learning rate: 1.25e-5
+Epoch: [0516]	Loss [SR loss:5.445 | contrastive loss: 7.655]	Time [453.2s]
+[Epoch 517]	Learning rate: 1.25e-5
+Epoch: [0517]	Loss [SR loss:5.449 | contrastive loss: 7.680]	Time [456.2s]
+[Epoch 518]	Learning rate: 1.25e-5
+Epoch: [0518]	Loss [SR loss:5.420 | contrastive loss: 7.670]	Time [456.6s]
+[Epoch 519]	Learning rate: 1.25e-5
+Epoch: [0519]	Loss [SR loss:5.434 | contrastive loss: 7.663]	Time [454.0s]
+[Epoch 520]	Learning rate: 1.25e-5
+Epoch: [0520]	Loss [SR loss:5.442 | contrastive loss: 7.653]	Time [452.7s]
+[Epoch 521]	Learning rate: 1.25e-5
+Epoch: [0521]	Loss [SR loss:5.448 | contrastive loss: 7.659]	Time [455.6s]
+[Epoch 522]	Learning rate: 1.25e-5
+Epoch: [0522]	Loss [SR loss:5.451 | contrastive loss: 7.672]	Time [457.7s]
+[Epoch 523]	Learning rate: 1.25e-5
+Epoch: [0523]	Loss [SR loss:5.396 | contrastive loss: 7.661]	Time [453.8s]
+[Epoch 524]	Learning rate: 1.25e-5
+Epoch: [0524]	Loss [SR loss:5.471 | contrastive loss: 7.666]	Time [453.5s]
+[Epoch 525]	Learning rate: 1.25e-5
+Epoch: [0525]	Loss [SR loss:5.443 | contrastive loss: 7.669]	Time [453.1s]
+[Epoch 526]	Learning rate: 1.25e-5
+Epoch: [0526]	Loss [SR loss:5.442 | contrastive loss: 7.660]	Time [453.6s]
+[Epoch 527]	Learning rate: 1.25e-5
+Epoch: [0527]	Loss [SR loss:5.455 | contrastive loss: 7.664]	Time [457.0s]
+[Epoch 528]	Learning rate: 1.25e-5
+Epoch: [0528]	Loss [SR loss:5.459 | contrastive loss: 7.664]	Time [456.5s]
+[Epoch 529]	Learning rate: 1.25e-5
+Epoch: [0529]	Loss [SR loss:5.427 | contrastive loss: 7.683]	Time [455.5s]
+[Epoch 530]	Learning rate: 1.25e-5
+Epoch: [0530]	Loss [SR loss:5.441 | contrastive loss: 7.663]	Time [453.6s]
+[Epoch 531]	Learning rate: 1.25e-5
+Epoch: [0531]	Loss [SR loss:5.427 | contrastive loss: 7.675]	Time [452.2s]
+[Epoch 532]	Learning rate: 1.25e-5
+Epoch: [0532]	Loss [SR loss:5.455 | contrastive loss: 7.671]	Time [452.8s]
+[Epoch 533]	Learning rate: 1.25e-5
+Epoch: [0533]	Loss [SR loss:5.441 | contrastive loss: 7.673]	Time [448.0s]
+[Epoch 534]	Learning rate: 1.25e-5
+Epoch: [0534]	Loss [SR loss:5.441 | contrastive loss: 7.653]	Time [450.2s]
+[Epoch 535]	Learning rate: 1.25e-5
+Epoch: [0535]	Loss [SR loss:5.427 | contrastive loss: 7.664]	Time [449.9s]
+[Epoch 536]	Learning rate: 1.25e-5
+Epoch: [0536]	Loss [SR loss:5.447 | contrastive loss: 7.656]	Time [448.4s]
+[Epoch 537]	Learning rate: 1.25e-5
+Epoch: [0537]	Loss [SR loss:5.437 | contrastive loss: 7.663]	Time [449.0s]
+[Epoch 538]	Learning rate: 1.25e-5
+Epoch: [0538]	Loss [SR loss:5.478 | contrastive loss: 7.658]	Time [448.3s]
+[Epoch 539]	Learning rate: 1.25e-5
+Epoch: [0539]	Loss [SR loss:5.437 | contrastive loss: 7.673]	Time [447.8s]
+[Epoch 540]	Learning rate: 1.25e-5
+Epoch: [0540]	Loss [SR loss:5.450 | contrastive loss: 7.674]	Time [448.5s]
+[Epoch 541]	Learning rate: 1.25e-5
+Epoch: [0541]	Loss [SR loss:5.489 | contrastive loss: 7.666]	Time [447.8s]
+[Epoch 542]	Learning rate: 1.25e-5
+Epoch: [0542]	Loss [SR loss:5.466 | contrastive loss: 7.649]	Time [448.3s]
+[Epoch 543]	Learning rate: 1.25e-5
+Epoch: [0543]	Loss [SR loss:5.468 | contrastive loss: 7.657]	Time [448.7s]
+[Epoch 544]	Learning rate: 1.25e-5
+Epoch: [0544]	Loss [SR loss:5.409 | contrastive loss: 7.680]	Time [448.1s]
+[Epoch 545]	Learning rate: 1.25e-5
+Epoch: [0545]	Loss [SR loss:5.446 | contrastive loss: 7.669]	Time [448.4s]
+[Epoch 546]	Learning rate: 1.25e-5
+Epoch: [0546]	Loss [SR loss:5.477 | contrastive loss: 7.663]	Time [449.0s]
+[Epoch 547]	Learning rate: 1.25e-5
+Epoch: [0547]	Loss [SR loss:5.417 | contrastive loss: 7.684]	Time [448.5s]
+[Epoch 548]	Learning rate: 1.25e-5
+Epoch: [0548]	Loss [SR loss:5.399 | contrastive loss: 7.663]	Time [449.3s]
+[Epoch 549]	Learning rate: 1.25e-5
+Epoch: [0549]	Loss [SR loss:5.424 | contrastive loss: 7.668]	Time [448.7s]
+[Epoch 550]	Learning rate: 1.25e-5
+Epoch: [0550]	Loss [SR loss:5.434 | contrastive loss: 7.650]	Time [448.8s]
+[Epoch 551]	Learning rate: 1.25e-5
+Epoch: [0551]	Loss [SR loss:5.421 | contrastive loss: 7.663]	Time [450.1s]
+[Epoch 552]	Learning rate: 1.25e-5
+Epoch: [0552]	Loss [SR loss:5.444 | contrastive loss: 7.659]	Time [449.0s]
+[Epoch 553]	Learning rate: 1.25e-5
+Epoch: [0553]	Loss [SR loss:5.466 | contrastive loss: 7.668]	Time [448.5s]
+[Epoch 554]	Learning rate: 1.25e-5
+Epoch: [0554]	Loss [SR loss:5.401 | contrastive loss: 7.661]	Time [448.6s]
+[Epoch 555]	Learning rate: 1.25e-5
+Epoch: [0555]	Loss [SR loss:5.451 | contrastive loss: 7.657]	Time [448.4s]
+[Epoch 556]	Learning rate: 1.25e-5
+Epoch: [0556]	Loss [SR loss:5.422 | contrastive loss: 7.665]	Time [449.6s]
+[Epoch 557]	Learning rate: 1.25e-5
+Epoch: [0557]	Loss [SR loss:5.422 | contrastive loss: 7.663]	Time [449.6s]
+[Epoch 558]	Learning rate: 1.25e-5
+Epoch: [0558]	Loss [SR loss:5.470 | contrastive loss: 7.661]	Time [448.7s]
+[Epoch 559]	Learning rate: 1.25e-5
+Epoch: [0559]	Loss [SR loss:5.403 | contrastive loss: 7.661]	Time [447.5s]
+[Epoch 560]	Learning rate: 1.25e-5
+Epoch: [0560]	Loss [SR loss:5.435 | contrastive loss: 7.676]	Time [448.0s]
+[Epoch 561]	Learning rate: 1.25e-5
+Epoch: [0561]	Loss [SR loss:5.438 | contrastive loss: 7.669]	Time [448.8s]
+[Epoch 562]	Learning rate: 1.25e-5
+Epoch: [0562]	Loss [SR loss:5.471 | contrastive loss: 7.670]	Time [448.1s]
+[Epoch 563]	Learning rate: 1.25e-5
+Epoch: [0563]	Loss [SR loss:5.444 | contrastive loss: 7.659]	Time [448.8s]
+[Epoch 564]	Learning rate: 1.25e-5
+Epoch: [0564]	Loss [SR loss:5.472 | contrastive loss: 7.657]	Time [448.8s]
+[Epoch 565]	Learning rate: 1.25e-5
+Epoch: [0565]	Loss [SR loss:5.390 | contrastive loss: 7.682]	Time [447.9s]
+[Epoch 566]	Learning rate: 1.25e-5
+Epoch: [0566]	Loss [SR loss:5.449 | contrastive loss: 7.670]	Time [449.2s]
+[Epoch 567]	Learning rate: 1.25e-5
+Epoch: [0567]	Loss [SR loss:5.450 | contrastive loss: 7.674]	Time [449.1s]
+[Epoch 568]	Learning rate: 1.25e-5
+Epoch: [0568]	Loss [SR loss:5.426 | contrastive loss: 7.671]	Time [448.2s]
+[Epoch 569]	Learning rate: 1.25e-5
+Epoch: [0569]	Loss [SR loss:5.399 | contrastive loss: 7.660]	Time [448.8s]
+[Epoch 570]	Learning rate: 1.25e-5
+Epoch: [0570]	Loss [SR loss:5.479 | contrastive loss: 7.663]	Time [450.2s]
+[Epoch 571]	Learning rate: 1.25e-5
+Epoch: [0571]	Loss [SR loss:5.472 | contrastive loss: 7.672]	Time [448.8s]
+[Epoch 572]	Learning rate: 1.25e-5
+Epoch: [0572]	Loss [SR loss:5.389 | contrastive loss: 7.679]	Time [448.8s]
+[Epoch 573]	Learning rate: 1.25e-5
+Epoch: [0573]	Loss [SR loss:5.433 | contrastive loss: 7.665]	Time [450.3s]
+[Epoch 574]	Learning rate: 1.25e-5
+Epoch: [0574]	Loss [SR loss:5.415 | contrastive loss: 7.656]	Time [449.9s]
+[Epoch 575]	Learning rate: 1.25e-5
+Epoch: [0575]	Loss [SR loss:5.378 | contrastive loss: 7.669]	Time [448.1s]
+[Epoch 576]	Learning rate: 1.25e-5
+Epoch: [0576]	Loss [SR loss:5.433 | contrastive loss: 7.661]	Time [448.3s]
+[Epoch 577]	Learning rate: 1.25e-5
+Epoch: [0577]	Loss [SR loss:5.447 | contrastive loss: 7.655]	Time [448.6s]
+[Epoch 578]	Learning rate: 1.25e-5
+Epoch: [0578]	Loss [SR loss:5.419 | contrastive loss: 7.677]	Time [448.5s]
+[Epoch 579]	Learning rate: 1.25e-5
+Epoch: [0579]	Loss [SR loss:5.398 | contrastive loss: 7.669]	Time [449.5s]
+[Epoch 580]	Learning rate: 1.25e-5
+Epoch: [0580]	Loss [SR loss:5.388 | contrastive loss: 7.663]	Time [450.0s]
+[Epoch 581]	Learning rate: 1.25e-5
+Epoch: [0581]	Loss [SR loss:5.440 | contrastive loss: 7.657]	Time [449.0s]
+[Epoch 582]	Learning rate: 1.25e-5
+Epoch: [0582]	Loss [SR loss:5.429 | contrastive loss: 7.658]	Time [450.5s]
+[Epoch 583]	Learning rate: 1.25e-5
+Epoch: [0583]	Loss [SR loss:5.478 | contrastive loss: 7.665]	Time [451.5s]
+[Epoch 584]	Learning rate: 1.25e-5
+Epoch: [0584]	Loss [SR loss:5.447 | contrastive loss: 7.657]	Time [452.0s]
+[Epoch 585]	Learning rate: 1.25e-5
+Epoch: [0585]	Loss [SR loss:5.474 | contrastive loss: 7.672]	Time [450.5s]
+[Epoch 586]	Learning rate: 1.25e-5
+Epoch: [0586]	Loss [SR loss:5.432 | contrastive loss: 7.663]	Time [451.8s]
+[Epoch 587]	Learning rate: 1.25e-5
+Epoch: [0587]	Loss [SR loss:5.423 | contrastive loss: 7.661]	Time [450.0s]
+[Epoch 588]	Learning rate: 1.25e-5
+Epoch: [0588]	Loss [SR loss:5.433 | contrastive loss: 7.675]	Time [450.6s]
+[Epoch 589]	Learning rate: 1.25e-5
+Epoch: [0589]	Loss [SR loss:5.439 | contrastive loss: 7.671]	Time [450.1s]
+[Epoch 590]	Learning rate: 1.25e-5
+Epoch: [0590]	Loss [SR loss:5.428 | contrastive loss: 7.658]	Time [450.4s]
+[Epoch 591]	Learning rate: 1.25e-5
+Epoch: [0591]	Loss [SR loss:5.382 | contrastive loss: 7.667]	Time [449.9s]
+[Epoch 592]	Learning rate: 1.25e-5
+Epoch: [0592]	Loss [SR loss:5.417 | contrastive loss: 7.664]	Time [449.5s]
+[Epoch 593]	Learning rate: 1.25e-5
+Epoch: [0593]	Loss [SR loss:5.397 | contrastive loss: 7.679]	Time [449.7s]
+[Epoch 594]	Learning rate: 1.25e-5
+Epoch: [0594]	Loss [SR loss:5.451 | contrastive loss: 7.664]	Time [449.8s]
+[Epoch 595]	Learning rate: 1.25e-5
+Epoch: [0595]	Loss [SR loss:5.457 | contrastive loss: 7.681]	Time [448.3s]
+[Epoch 596]	Learning rate: 1.25e-5
+Epoch: [0596]	Loss [SR loss:5.459 | contrastive loss: 7.661]	Time [448.5s]
+[Epoch 597]	Learning rate: 1.25e-5
+Epoch: [0597]	Loss [SR loss:5.417 | contrastive loss: 7.675]	Time [447.7s]
+[Epoch 598]	Learning rate: 1.25e-5
+Epoch: [0598]	Loss [SR loss:5.381 | contrastive loss: 7.682]	Time [447.5s]
+[Epoch 599]	Learning rate: 1.25e-5
+Epoch: [0599]	Loss [SR loss:5.477 | contrastive loss: 7.677]	Time [447.1s]
+[Epoch 600]	Learning rate: 6.25e-6
+Epoch: [0600]	Loss [SR loss:5.448 | contrastive loss: 7.655]	Time [447.9s]
+[Epoch 601]	Learning rate: 6.25e-6
+Epoch: [0601]	Loss [SR loss:5.417 | contrastive loss: 7.665]	Time [450.2s]
+[Epoch 602]	Learning rate: 6.25e-6
+Epoch: [0602]	Loss [SR loss:5.419 | contrastive loss: 7.661]	Time [448.3s]
+[Epoch 603]	Learning rate: 6.25e-6
+Epoch: [0603]	Loss [SR loss:5.412 | contrastive loss: 7.659]	Time [448.2s]
+[Epoch 604]	Learning rate: 6.25e-6
+Epoch: [0604]	Loss [SR loss:5.424 | contrastive loss: 7.661]	Time [448.5s]
+[Epoch 605]	Learning rate: 6.25e-6
+Epoch: [0605]	Loss [SR loss:5.416 | contrastive loss: 7.659]	Time [448.0s]
+[Epoch 606]	Learning rate: 6.25e-6
+Epoch: [0606]	Loss [SR loss:5.425 | contrastive loss: 7.665]	Time [448.7s]
+[Epoch 607]	Learning rate: 6.25e-6
+Epoch: [0607]	Loss [SR loss:5.386 | contrastive loss: 7.662]	Time [449.0s]
+[Epoch 608]	Learning rate: 6.25e-6
+Epoch: [0608]	Loss [SR loss:5.460 | contrastive loss: 7.658]	Time [448.7s]
+[Epoch 609]	Learning rate: 6.25e-6
+Epoch: [0609]	Loss [SR loss:5.421 | contrastive loss: 7.664]	Time [447.8s]
+[Epoch 610]	Learning rate: 6.25e-6
+Epoch: [0610]	Loss [SR loss:5.436 | contrastive loss: 7.662]	Time [447.7s]
+[Epoch 611]	Learning rate: 6.25e-6
+Epoch: [0611]	Loss [SR loss:5.408 | contrastive loss: 7.672]	Time [447.8s]
+[Epoch 612]	Learning rate: 6.25e-6
+Epoch: [0612]	Loss [SR loss:5.436 | contrastive loss: 7.666]	Time [447.9s]
+[Epoch 613]	Learning rate: 6.25e-6
+Epoch: [0613]	Loss [SR loss:5.421 | contrastive loss: 7.662]	Time [448.1s]
+[Epoch 614]	Learning rate: 6.25e-6
+Epoch: [0614]	Loss [SR loss:5.391 | contrastive loss: 7.679]	Time [447.9s]
+[Epoch 615]	Learning rate: 6.25e-6
+Epoch: [0615]	Loss [SR loss:5.431 | contrastive loss: 7.672]	Time [448.5s]
+[Epoch 616]	Learning rate: 6.25e-6
+Epoch: [0616]	Loss [SR loss:5.446 | contrastive loss: 7.665]	Time [449.3s]
+[Epoch 617]	Learning rate: 6.25e-6
+Epoch: [0617]	Loss [SR loss:5.426 | contrastive loss: 7.658]	Time [448.6s]
+[Epoch 618]	Learning rate: 6.25e-6
+Epoch: [0618]	Loss [SR loss:5.441 | contrastive loss: 7.669]	Time [448.6s]
+[Epoch 619]	Learning rate: 6.25e-6
+Epoch: [0619]	Loss [SR loss:5.463 | contrastive loss: 7.662]	Time [448.7s]
+[Epoch 620]	Learning rate: 6.25e-6
+Epoch: [0620]	Loss [SR loss:5.389 | contrastive loss: 7.663]	Time [448.1s]
+[Epoch 621]	Learning rate: 6.25e-6
+Epoch: [0621]	Loss [SR loss:5.433 | contrastive loss: 7.664]	Time [447.8s]
+[Epoch 622]	Learning rate: 6.25e-6
+Epoch: [0622]	Loss [SR loss:5.386 | contrastive loss: 7.663]	Time [448.1s]
+[Epoch 623]	Learning rate: 6.25e-6
+Epoch: [0623]	Loss [SR loss:5.434 | contrastive loss: 7.667]	Time [449.6s]
+[Epoch 624]	Learning rate: 6.25e-6
+Epoch: [0624]	Loss [SR loss:5.426 | contrastive loss: 7.650]	Time [449.7s]
+[Epoch 625]	Learning rate: 6.25e-6
+Epoch: [0625]	Loss [SR loss:5.426 | contrastive loss: 7.652]	Time [449.7s]
+[Epoch 626]	Learning rate: 6.25e-6
+Epoch: [0626]	Loss [SR loss:5.414 | contrastive loss: 7.661]	Time [450.6s]
+[Epoch 627]	Learning rate: 6.25e-6
+Epoch: [0627]	Loss [SR loss:5.429 | contrastive loss: 7.660]	Time [448.8s]
+[Epoch 628]	Learning rate: 6.25e-6
+Epoch: [0628]	Loss [SR loss:5.424 | contrastive loss: 7.654]	Time [448.8s]
+[Epoch 629]	Learning rate: 6.25e-6
+Epoch: [0629]	Loss [SR loss:5.392 | contrastive loss: 7.669]	Time [449.3s]
+[Epoch 630]	Learning rate: 6.25e-6
+Epoch: [0630]	Loss [SR loss:5.430 | contrastive loss: 7.670]	Time [448.6s]
+[Epoch 631]	Learning rate: 6.25e-6
+Epoch: [0631]	Loss [SR loss:5.445 | contrastive loss: 7.658]	Time [448.5s]
+[Epoch 632]	Learning rate: 6.25e-6
+Epoch: [0632]	Loss [SR loss:5.417 | contrastive loss: 7.653]	Time [448.0s]
+[Epoch 633]	Learning rate: 6.25e-6
+Epoch: [0633]	Loss [SR loss:5.420 | contrastive loss: 7.658]	Time [449.2s]
+[Epoch 634]	Learning rate: 6.25e-6
+Epoch: [0634]	Loss [SR loss:5.411 | contrastive loss: 7.665]	Time [450.2s]
+[Epoch 635]	Learning rate: 6.25e-6
+Epoch: [0635]	Loss [SR loss:5.435 | contrastive loss: 7.663]	Time [450.3s]
+[Epoch 636]	Learning rate: 6.25e-6
+Epoch: [0636]	Loss [SR loss:5.383 | contrastive loss: 7.677]	Time [450.3s]
+[Epoch 637]	Learning rate: 6.25e-6
+Epoch: [0637]	Loss [SR loss:5.404 | contrastive loss: 7.669]	Time [450.1s]
+[Epoch 638]	Learning rate: 6.25e-6
+Epoch: [0638]	Loss [SR loss:5.431 | contrastive loss: 7.659]	Time [450.3s]
+[Epoch 639]	Learning rate: 6.25e-6
+Epoch: [0639]	Loss [SR loss:5.435 | contrastive loss: 7.662]	Time [450.1s]
+[Epoch 640]	Learning rate: 6.25e-6
+Epoch: [0640]	Loss [SR loss:5.435 | contrastive loss: 7.652]	Time [449.4s]
+[Epoch 641]	Learning rate: 6.25e-6
+Epoch: [0641]	Loss [SR loss:5.424 | contrastive loss: 7.668]	Time [450.7s]
+[Epoch 642]	Learning rate: 6.25e-6
+Epoch: [0642]	Loss [SR loss:5.489 | contrastive loss: 7.670]	Time [449.4s]
+[Epoch 643]	Learning rate: 6.25e-6
+Epoch: [0643]	Loss [SR loss:5.411 | contrastive loss: 7.663]	Time [450.2s]
+[Epoch 644]	Learning rate: 6.25e-6
+Epoch: [0644]	Loss [SR loss:5.377 | contrastive loss: 7.650]	Time [450.1s]
+[Epoch 645]	Learning rate: 6.25e-6
+Epoch: [0645]	Loss [SR loss:5.402 | contrastive loss: 7.671]	Time [451.6s]
+[Epoch 646]	Learning rate: 6.25e-6
+Epoch: [0646]	Loss [SR loss:5.434 | contrastive loss: 7.652]	Time [450.6s]
+[Epoch 647]	Learning rate: 6.25e-6
+Epoch: [0647]	Loss [SR loss:5.394 | contrastive loss: 7.652]	Time [448.2s]
+[Epoch 648]	Learning rate: 6.25e-6
+Epoch: [0648]	Loss [SR loss:5.425 | contrastive loss: 7.649]	Time [448.3s]
+[Epoch 649]	Learning rate: 6.25e-6
+Epoch: [0649]	Loss [SR loss:5.476 | contrastive loss: 7.657]	Time [447.9s]
+[Epoch 650]	Learning rate: 6.25e-6
+Epoch: [0650]	Loss [SR loss:5.410 | contrastive loss: 7.664]	Time [448.2s]
+[Epoch 651]	Learning rate: 6.25e-6
+Epoch: [0651]	Loss [SR loss:5.470 | contrastive loss: 7.651]	Time [448.3s]
+[Epoch 652]	Learning rate: 6.25e-6
+Epoch: [0652]	Loss [SR loss:5.399 | contrastive loss: 7.665]	Time [448.3s]
+[Epoch 653]	Learning rate: 6.25e-6
+Epoch: [0653]	Loss [SR loss:5.424 | contrastive loss: 7.663]	Time [448.5s]
+[Epoch 654]	Learning rate: 6.25e-6
+Epoch: [0654]	Loss [SR loss:5.455 | contrastive loss: 7.672]	Time [448.4s]
+[Epoch 655]	Learning rate: 6.25e-6
+Epoch: [0655]	Loss [SR loss:5.394 | contrastive loss: 7.666]	Time [449.1s]
+[Epoch 656]	Learning rate: 6.25e-6
+Epoch: [0656]	Loss [SR loss:5.433 | contrastive loss: 7.675]	Time [448.9s]
+[Epoch 657]	Learning rate: 6.25e-6
+Epoch: [0657]	Loss [SR loss:5.411 | contrastive loss: 7.670]	Time [449.8s]
+[Epoch 658]	Learning rate: 6.25e-6
+Epoch: [0658]	Loss [SR loss:5.418 | contrastive loss: 7.666]	Time [449.7s]
+[Epoch 659]	Learning rate: 6.25e-6
+Epoch: [0659]	Loss [SR loss:5.410 | contrastive loss: 7.664]	Time [452.4s]
+[Epoch 660]	Learning rate: 6.25e-6
+Epoch: [0660]	Loss [SR loss:5.416 | contrastive loss: 7.659]	Time [454.4s]
+[Epoch 661]	Learning rate: 6.25e-6
+Epoch: [0661]	Loss [SR loss:5.426 | contrastive loss: 7.664]	Time [450.3s]
+[Epoch 662]	Learning rate: 6.25e-6
+Epoch: [0662]	Loss [SR loss:5.430 | contrastive loss: 7.670]	Time [455.5s]
+[Epoch 663]	Learning rate: 6.25e-6
+Epoch: [0663]	Loss [SR loss:5.411 | contrastive loss: 7.660]	Time [452.4s]
+[Epoch 664]	Learning rate: 6.25e-6
+Epoch: [0664]	Loss [SR loss:5.385 | contrastive loss: 7.664]	Time [450.9s]
+[Epoch 665]	Learning rate: 6.25e-6
+Epoch: [0665]	Loss [SR loss:5.408 | contrastive loss: 7.657]	Time [450.7s]
+[Epoch 666]	Learning rate: 6.25e-6
+Epoch: [0666]	Loss [SR loss:5.390 | contrastive loss: 7.671]	Time [451.4s]
+[Epoch 667]	Learning rate: 6.25e-6
+Epoch: [0667]	Loss [SR loss:5.416 | contrastive loss: 7.660]	Time [453.3s]
+[Epoch 668]	Learning rate: 6.25e-6
+Epoch: [0668]	Loss [SR loss:5.417 | contrastive loss: 7.674]	Time [456.0s]
+[Epoch 669]	Learning rate: 6.25e-6
+Epoch: [0669]	Loss [SR loss:5.451 | contrastive loss: 7.674]	Time [453.6s]
+[Epoch 670]	Learning rate: 6.25e-6
+Epoch: [0670]	Loss [SR loss:5.441 | contrastive loss: 7.666]	Time [451.9s]
+[Epoch 671]	Learning rate: 6.25e-6
+Epoch: [0671]	Loss [SR loss:5.416 | contrastive loss: 7.674]	Time [452.2s]
+[Epoch 672]	Learning rate: 6.25e-6
+Epoch: [0672]	Loss [SR loss:5.413 | contrastive loss: 7.661]	Time [450.0s]
+[Epoch 673]	Learning rate: 6.25e-6
+Epoch: [0673]	Loss [SR loss:5.394 | contrastive loss: 7.665]	Time [453.5s]
+[Epoch 674]	Learning rate: 6.25e-6
+Epoch: [0674]	Loss [SR loss:5.423 | contrastive loss: 7.667]	Time [450.6s]
+[Epoch 675]	Learning rate: 6.25e-6
+Epoch: [0675]	Loss [SR loss:5.458 | contrastive loss: 7.668]	Time [458.6s]
+[Epoch 676]	Learning rate: 6.25e-6
+Epoch: [0676]	Loss [SR loss:5.438 | contrastive loss: 7.676]	Time [449.7s]
+[Epoch 677]	Learning rate: 6.25e-6
+Epoch: [0677]	Loss [SR loss:5.404 | contrastive loss: 7.669]	Time [458.9s]
+[Epoch 678]	Learning rate: 6.25e-6
+Epoch: [0678]	Loss [SR loss:5.421 | contrastive loss: 7.659]	Time [451.3s]
+[Epoch 679]	Learning rate: 6.25e-6
+Epoch: [0679]	Loss [SR loss:5.434 | contrastive loss: 7.670]	Time [449.8s]
+[Epoch 680]	Learning rate: 6.25e-6
+Epoch: [0680]	Loss [SR loss:5.424 | contrastive loss: 7.654]	Time [452.7s]
+[Epoch 681]	Learning rate: 6.25e-6
+Epoch: [0681]	Loss [SR loss:5.420 | contrastive loss: 7.659]	Time [459.6s]
+[Epoch 682]	Learning rate: 6.25e-6
+Epoch: [0682]	Loss [SR loss:5.420 | contrastive loss: 7.658]	Time [452.4s]
+[Epoch 683]	Learning rate: 6.25e-6
+Epoch: [0683]	Loss [SR loss:5.400 | contrastive loss: 7.662]	Time [452.7s]
+[Epoch 684]	Learning rate: 6.25e-6
+Epoch: [0684]	Loss [SR loss:5.446 | contrastive loss: 7.661]	Time [458.7s]
+[Epoch 685]	Learning rate: 6.25e-6
+Epoch: [0685]	Loss [SR loss:5.459 | contrastive loss: 7.661]	Time [460.6s]
+[Epoch 686]	Learning rate: 6.25e-6
+Epoch: [0686]	Loss [SR loss:5.419 | contrastive loss: 7.660]	Time [459.7s]
+[Epoch 687]	Learning rate: 6.25e-6
+Epoch: [0687]	Loss [SR loss:5.399 | contrastive loss: 7.657]	Time [452.6s]
+[Epoch 688]	Learning rate: 6.25e-6
+Epoch: [0688]	Loss [SR loss:5.449 | contrastive loss: 7.666]	Time [454.8s]
+[Epoch 689]	Learning rate: 6.25e-6
+Epoch: [0689]	Loss [SR loss:5.436 | contrastive loss: 7.656]	Time [477.8s]
+[Epoch 690]	Learning rate: 6.25e-6
+Epoch: [0690]	Loss [SR loss:5.436 | contrastive loss: 7.669]	Time [466.1s]
+[Epoch 691]	Learning rate: 6.25e-6
+Epoch: [0691]	Loss [SR loss:5.438 | contrastive loss: 7.665]	Time [454.3s]
+[Epoch 692]	Learning rate: 6.25e-6
+Epoch: [0692]	Loss [SR loss:5.478 | contrastive loss: 7.679]	Time [460.6s]
+[Epoch 693]	Learning rate: 6.25e-6
+Epoch: [0693]	Loss [SR loss:5.400 | contrastive loss: 7.659]	Time [449.1s]
+[Epoch 694]	Learning rate: 6.25e-6
+Epoch: [0694]	Loss [SR loss:5.426 | contrastive loss: 7.666]	Time [458.0s]
+[Epoch 695]	Learning rate: 6.25e-6
+Epoch: [0695]	Loss [SR loss:5.436 | contrastive loss: 7.666]	Time [456.9s]
+[Epoch 696]	Learning rate: 6.25e-6
+Epoch: [0696]	Loss [SR loss:5.402 | contrastive loss: 7.664]	Time [451.8s]
+[Epoch 697]	Learning rate: 6.25e-6
+Epoch: [0697]	Loss [SR loss:5.460 | contrastive loss: 7.662]	Time [451.4s]
+[Epoch 698]	Learning rate: 6.25e-6
+Epoch: [0698]	Loss [SR loss:5.448 | contrastive loss: 7.653]	Time [452.2s]
+[Epoch 699]	Learning rate: 6.25e-6
+Epoch: [0699]	Loss [SR loss:5.416 | contrastive loss: 7.668]	Time [454.8s]
+[Epoch 700]	Learning rate: 6.25e-6
+Epoch: [0700]	Loss [SR loss:5.410 | contrastive loss: 7.667]	Time [452.0s]
+
+Evaluation:
+[Epoch 700---Set5 x3]	PSNR: 34.550 SSIM: 0.9282 Time [2.3s]
+
+Evaluation:
+[Epoch 700---Set5 x3]	PSNR: 34.555 SSIM: 0.9264 Time [1.2s]
+
+Evaluation:
+[Epoch 700---Set14 x3]	PSNR: 30.341 SSIM: 0.8372 Time [2.1s]
+
+Evaluation:
+[Epoch 700---Set14 x3]	PSNR: 30.338 SSIM: 0.8373 Time [2.0s]
+
+Evaluation:
+[Epoch 700---Set14 x3]	PSNR: 30.353 SSIM: 0.8368 Time [2.1s]
+
+Evaluation:
+[Epoch 680---Set14 x3]	PSNR: 30.357 SSIM: 0.8376 Time [2.1s]
+
+Evaluation:
+[Epoch 680---Set14 x3]	PSNR: 30.294 SSIM: 0.8347 Time [2.2s]
+[Epoch 2]	Learning rate: 1.00e-3
+Epoch: [0002]	Loss [SR loss:0.000 | contrastive loss: 8.087]	Time [33.0s]
+[Epoch 3]	Learning rate: 1.00e-3
+Epoch: [0003]	Loss [SR loss:0.000 | contrastive loss: 8.110]	Time [30.0s]
+[Epoch 4]	Learning rate: 1.00e-3
+Epoch: [0004]	Loss [SR loss:0.000 | contrastive loss: 8.076]	Time [29.9s]
+[Epoch 5]	Learning rate: 1.00e-3
+Epoch: [0005]	Loss [SR loss:0.000 | contrastive loss: 8.048]	Time [30.3s]
+[Epoch 6]	Learning rate: 1.00e-3
+Epoch: [0006]	Loss [SR loss:0.000 | contrastive loss: 8.039]	Time [29.9s]
+[Epoch 7]	Learning rate: 1.00e-3
+Epoch: [0007]	Loss [SR loss:0.000 | contrastive loss: 8.025]	Time [30.0s]
+[Epoch 8]	Learning rate: 1.00e-3
+Epoch: [0008]	Loss [SR loss:0.000 | contrastive loss: 7.987]	Time [30.2s]
+[Epoch 9]	Learning rate: 1.00e-3
+Epoch: [0009]	Loss [SR loss:0.000 | contrastive loss: 7.981]	Time [30.0s]
+[Epoch 10]	Learning rate: 1.00e-3
+Epoch: [0010]	Loss [SR loss:0.000 | contrastive loss: 7.976]	Time [30.2s]
+[Epoch 11]	Learning rate: 1.00e-3
+Epoch: [0011]	Loss [SR loss:0.000 | contrastive loss: 7.958]	Time [30.4s]
+[Epoch 12]	Learning rate: 1.00e-3
+Epoch: [0012]	Loss [SR loss:0.000 | contrastive loss: 7.955]	Time [30.3s]
+[Epoch 13]	Learning rate: 1.00e-3
+Epoch: [0013]	Loss [SR loss:0.000 | contrastive loss: 7.951]	Time [30.3s]
+[Epoch 14]	Learning rate: 1.00e-3
+Epoch: [0014]	Loss [SR loss:0.000 | contrastive loss: 7.945]	Time [30.0s]
+[Epoch 15]	Learning rate: 1.00e-3
+Epoch: [0015]	Loss [SR loss:0.000 | contrastive loss: 7.934]	Time [30.2s]
+[Epoch 16]	Learning rate: 1.00e-3
+Epoch: [0016]	Loss [SR loss:0.000 | contrastive loss: 7.928]	Time [30.1s]
+[Epoch 17]	Learning rate: 1.00e-3
+Epoch: [0017]	Loss [SR loss:0.000 | contrastive loss: 7.906]	Time [30.2s]
+[Epoch 18]	Learning rate: 1.00e-3
+Epoch: [0018]	Loss [SR loss:0.000 | contrastive loss: 7.910]	Time [30.0s]
+[Epoch 19]	Learning rate: 1.00e-3
+Epoch: [0019]	Loss [SR loss:0.000 | contrastive loss: 7.899]	Time [29.9s]
+[Epoch 20]	Learning rate: 1.00e-3
+Epoch: [0020]	Loss [SR loss:0.000 | contrastive loss: 7.888]	Time [30.3s]
+[Epoch 21]	Learning rate: 1.00e-3
+Epoch: [0021]	Loss [SR loss:0.000 | contrastive loss: 7.879]	Time [30.3s]
+[Epoch 22]	Learning rate: 1.00e-3
+Epoch: [0022]	Loss [SR loss:0.000 | contrastive loss: 7.885]	Time [30.3s]
+[Epoch 23]	Learning rate: 1.00e-3
+Epoch: [0023]	Loss [SR loss:0.000 | contrastive loss: 7.875]	Time [30.1s]
+[Epoch 24]	Learning rate: 1.00e-3
+Epoch: [0024]	Loss [SR loss:0.000 | contrastive loss: 7.862]	Time [30.1s]
+[Epoch 25]	Learning rate: 1.00e-3
+Epoch: [0025]	Loss [SR loss:0.000 | contrastive loss: 7.861]	Time [30.2s]
+[Epoch 26]	Learning rate: 1.00e-3
+Epoch: [0026]	Loss [SR loss:0.000 | contrastive loss: 7.856]	Time [30.1s]
+[Epoch 27]	Learning rate: 1.00e-3
+Epoch: [0027]	Loss [SR loss:0.000 | contrastive loss: 7.861]	Time [30.1s]
+[Epoch 28]	Learning rate: 1.00e-3
+Epoch: [0028]	Loss [SR loss:0.000 | contrastive loss: 7.853]	Time [29.9s]
+[Epoch 29]	Learning rate: 1.00e-3
+Epoch: [0029]	Loss [SR loss:0.000 | contrastive loss: 7.836]	Time [30.2s]
+[Epoch 30]	Learning rate: 1.00e-3
+Epoch: [0030]	Loss [SR loss:0.000 | contrastive loss: 7.843]	Time [30.0s]
+[Epoch 31]	Learning rate: 1.00e-3
+Epoch: [0031]	Loss [SR loss:0.000 | contrastive loss: 7.840]	Time [29.9s]
+[Epoch 32]	Learning rate: 1.00e-3
+Epoch: [0032]	Loss [SR loss:0.000 | contrastive loss: 7.845]	Time [30.2s]
+[Epoch 33]	Learning rate: 1.00e-3
+Epoch: [0033]	Loss [SR loss:0.000 | contrastive loss: 7.835]	Time [30.1s]
+[Epoch 34]	Learning rate: 1.00e-3
+Epoch: [0034]	Loss [SR loss:0.000 | contrastive loss: 7.832]	Time [30.3s]
+[Epoch 35]	Learning rate: 1.00e-3
+Epoch: [0035]	Loss [SR loss:0.000 | contrastive loss: 7.819]	Time [30.2s]
+[Epoch 36]	Learning rate: 1.00e-3
+Epoch: [0036]	Loss [SR loss:0.000 | contrastive loss: 7.821]	Time [30.1s]
+[Epoch 37]	Learning rate: 1.00e-3
+Epoch: [0037]	Loss [SR loss:0.000 | contrastive loss: 7.818]	Time [30.2s]
+[Epoch 38]	Learning rate: 1.00e-3
+Epoch: [0038]	Loss [SR loss:0.000 | contrastive loss: 7.806]	Time [30.2s]
+[Epoch 39]	Learning rate: 1.00e-3
+Epoch: [0039]	Loss [SR loss:0.000 | contrastive loss: 7.802]	Time [30.1s]
+[Epoch 40]	Learning rate: 1.00e-3
+Epoch: [0040]	Loss [SR loss:0.000 | contrastive loss: 7.800]	Time [30.2s]
+[Epoch 41]	Learning rate: 1.00e-3
+Epoch: [0041]	Loss [SR loss:0.000 | contrastive loss: 7.809]	Time [30.0s]
+[Epoch 42]	Learning rate: 1.00e-3
+Epoch: [0042]	Loss [SR loss:0.000 | contrastive loss: 7.792]	Time [30.1s]
+[Epoch 43]	Learning rate: 1.00e-3
+Epoch: [0043]	Loss [SR loss:0.000 | contrastive loss: 7.799]	Time [30.1s]
+[Epoch 44]	Learning rate: 1.00e-3
+Epoch: [0044]	Loss [SR loss:0.000 | contrastive loss: 7.795]	Time [30.0s]
+[Epoch 45]	Learning rate: 1.00e-3
+Epoch: [0045]	Loss [SR loss:0.000 | contrastive loss: 7.799]	Time [30.0s]
+[Epoch 46]	Learning rate: 1.00e-3
+Epoch: [0046]	Loss [SR loss:0.000 | contrastive loss: 7.800]	Time [30.3s]
+[Epoch 47]	Learning rate: 1.00e-3
+Epoch: [0047]	Loss [SR loss:0.000 | contrastive loss: 7.783]	Time [30.0s]
+[Epoch 48]	Learning rate: 1.00e-3
+Epoch: [0048]	Loss [SR loss:0.000 | contrastive loss: 7.782]	Time [30.1s]
+[Epoch 49]	Learning rate: 1.00e-3
+Epoch: [0049]	Loss [SR loss:0.000 | contrastive loss: 7.787]	Time [30.2s]
+[Epoch 50]	Learning rate: 1.00e-3
+Epoch: [0050]	Loss [SR loss:0.000 | contrastive loss: 7.791]	Time [30.3s]
+[Epoch 51]	Learning rate: 1.00e-3
+Epoch: [0051]	Loss [SR loss:0.000 | contrastive loss: 7.781]	Time [29.8s]
+[Epoch 52]	Learning rate: 1.00e-3
+Epoch: [0052]	Loss [SR loss:0.000 | contrastive loss: 7.791]	Time [30.2s]
+[Epoch 53]	Learning rate: 1.00e-3
+Epoch: [0053]	Loss [SR loss:0.000 | contrastive loss: 7.781]	Time [30.9s]
+[Epoch 54]	Learning rate: 1.00e-3
+Epoch: [0054]	Loss [SR loss:0.000 | contrastive loss: 7.782]	Time [34.9s]
+[Epoch 55]	Learning rate: 1.00e-3
+Epoch: [0055]	Loss [SR loss:0.000 | contrastive loss: 7.759]	Time [36.4s]
+[Epoch 56]	Learning rate: 1.00e-3
+Epoch: [0056]	Loss [SR loss:0.000 | contrastive loss: 7.780]	Time [36.8s]
+[Epoch 57]	Learning rate: 1.00e-3
+Epoch: [0057]	Loss [SR loss:0.000 | contrastive loss: 7.779]	Time [37.1s]
+[Epoch 58]	Learning rate: 1.00e-3
+Epoch: [0058]	Loss [SR loss:0.000 | contrastive loss: 7.776]	Time [36.3s]
+[Epoch 59]	Learning rate: 1.00e-3
+Epoch: [0059]	Loss [SR loss:0.000 | contrastive loss: 7.770]	Time [35.9s]
+[Epoch 60]	Learning rate: 1.00e-4
+Epoch: [0060]	Loss [SR loss:0.000 | contrastive loss: 7.743]	Time [37.9s]
+[Epoch 61]	Learning rate: 1.00e-4
+Epoch: [0061]	Loss [SR loss:0.000 | contrastive loss: 7.731]	Time [37.3s]
+[Epoch 62]	Learning rate: 1.00e-4
+Epoch: [0062]	Loss [SR loss:0.000 | contrastive loss: 7.727]	Time [36.7s]
+[Epoch 63]	Learning rate: 1.00e-4
+Epoch: [0063]	Loss [SR loss:0.000 | contrastive loss: 7.735]	Time [37.2s]
+[Epoch 64]	Learning rate: 1.00e-4
+Epoch: [0064]	Loss [SR loss:0.000 | contrastive loss: 7.738]	Time [37.4s]
+[Epoch 65]	Learning rate: 1.00e-4
+Epoch: [0065]	Loss [SR loss:0.000 | contrastive loss: 7.715]	Time [36.9s]
+[Epoch 66]	Learning rate: 1.00e-4
+Epoch: [0066]	Loss [SR loss:0.000 | contrastive loss: 7.727]	Time [37.3s]
+[Epoch 67]	Learning rate: 1.00e-4
+Epoch: [0067]	Loss [SR loss:0.000 | contrastive loss: 7.728]	Time [37.4s]
+[Epoch 68]	Learning rate: 1.00e-4
+Epoch: [0068]	Loss [SR loss:0.000 | contrastive loss: 7.719]	Time [37.4s]
+[Epoch 69]	Learning rate: 1.00e-4
+Epoch: [0069]	Loss [SR loss:0.000 | contrastive loss: 7.715]	Time [37.2s]
+[Epoch 70]	Learning rate: 1.00e-4
+Epoch: [0070]	Loss [SR loss:0.000 | contrastive loss: 7.727]	Time [37.7s]
+[Epoch 71]	Learning rate: 1.00e-4
+Epoch: [0071]	Loss [SR loss:0.000 | contrastive loss: 7.716]	Time [37.0s]
+[Epoch 72]	Learning rate: 1.00e-4
+Epoch: [0072]	Loss [SR loss:0.000 | contrastive loss: 7.724]	Time [37.5s]
+[Epoch 73]	Learning rate: 1.00e-4
+Epoch: [0073]	Loss [SR loss:0.000 | contrastive loss: 7.709]	Time [37.3s]
+[Epoch 74]	Learning rate: 1.00e-4
+Epoch: [0074]	Loss [SR loss:0.000 | contrastive loss: 7.718]	Time [37.0s]
+[Epoch 75]	Learning rate: 1.00e-4
+Epoch: [0075]	Loss [SR loss:0.000 | contrastive loss: 7.740]	Time [36.7s]
+[Epoch 76]	Learning rate: 1.00e-4
+Epoch: [0076]	Loss [SR loss:0.000 | contrastive loss: 7.718]	Time [37.3s]
+[Epoch 77]	Learning rate: 1.00e-4
+Epoch: [0077]	Loss [SR loss:0.000 | contrastive loss: 7.721]	Time [37.3s]
+[Epoch 78]	Learning rate: 1.00e-4
+Epoch: [0078]	Loss [SR loss:0.000 | contrastive loss: 7.730]	Time [36.8s]
+[Epoch 79]	Learning rate: 1.00e-4
+Epoch: [0079]	Loss [SR loss:0.000 | contrastive loss: 7.716]	Time [37.2s]
+[Epoch 80]	Learning rate: 1.00e-4
+Epoch: [0080]	Loss [SR loss:0.000 | contrastive loss: 7.725]	Time [37.0s]
+[Epoch 81]	Learning rate: 1.00e-4
+Epoch: [0081]	Loss [SR loss:0.000 | contrastive loss: 7.723]	Time [36.4s]
+[Epoch 82]	Learning rate: 1.00e-4
+Epoch: [0082]	Loss [SR loss:0.000 | contrastive loss: 7.712]	Time [37.3s]
+[Epoch 83]	Learning rate: 1.00e-4
+Epoch: [0083]	Loss [SR loss:0.000 | contrastive loss: 7.707]	Time [37.0s]
+[Epoch 84]	Learning rate: 1.00e-4
+Epoch: [0084]	Loss [SR loss:0.000 | contrastive loss: 7.717]	Time [36.4s]
+[Epoch 85]	Learning rate: 1.00e-4
+Epoch: [0085]	Loss [SR loss:0.000 | contrastive loss: 7.716]	Time [37.3s]
+[Epoch 86]	Learning rate: 1.00e-4
+Epoch: [0086]	Loss [SR loss:0.000 | contrastive loss: 7.724]	Time [38.0s]
+[Epoch 87]	Learning rate: 1.00e-4
+Epoch: [0087]	Loss [SR loss:0.000 | contrastive loss: 7.733]	Time [37.2s]
+[Epoch 88]	Learning rate: 1.00e-4
+Epoch: [0088]	Loss [SR loss:0.000 | contrastive loss: 7.703]	Time [36.8s]
+[Epoch 89]	Learning rate: 1.00e-4
+Epoch: [0089]	Loss [SR loss:0.000 | contrastive loss: 7.715]	Time [36.9s]
+[Epoch 90]	Learning rate: 1.00e-4
+Epoch: [0090]	Loss [SR loss:0.000 | contrastive loss: 7.727]	Time [36.7s]
+[Epoch 91]	Learning rate: 1.00e-4
+Epoch: [0091]	Loss [SR loss:0.000 | contrastive loss: 7.726]	Time [36.8s]
+[Epoch 92]	Learning rate: 1.00e-4
+Epoch: [0092]	Loss [SR loss:0.000 | contrastive loss: 7.707]	Time [37.2s]
+[Epoch 93]	Learning rate: 1.00e-4
+Epoch: [0093]	Loss [SR loss:0.000 | contrastive loss: 7.697]	Time [37.1s]
+[Epoch 94]	Learning rate: 1.00e-4
+Epoch: [0094]	Loss [SR loss:0.000 | contrastive loss: 7.715]	Time [37.0s]
+[Epoch 95]	Learning rate: 1.00e-4
+Epoch: [0095]	Loss [SR loss:0.000 | contrastive loss: 7.724]	Time [37.9s]
+[Epoch 96]	Learning rate: 1.00e-4
+Epoch: [0096]	Loss [SR loss:0.000 | contrastive loss: 7.713]	Time [36.9s]
+[Epoch 97]	Learning rate: 1.00e-4
+Epoch: [0097]	Loss [SR loss:0.000 | contrastive loss: 7.710]	Time [37.0s]
+[Epoch 98]	Learning rate: 1.00e-4
+Epoch: [0098]	Loss [SR loss:0.000 | contrastive loss: 7.708]	Time [37.2s]
+[Epoch 99]	Learning rate: 1.00e-4
+Epoch: [0099]	Loss [SR loss:0.000 | contrastive loss: 7.704]	Time [37.0s]
+[Epoch 100]	Learning rate: 1.00e-4
+Epoch: [0100]	Loss [SR loss:0.000 | contrastive loss: 7.718]	Time [36.9s]
+[Epoch 101]	Learning rate: 1.00e-4
+Epoch: [0101]	Loss [SR loss:8.512 | contrastive loss: 7.719]	Time [560.8s]
+[Epoch 102]	Learning rate: 1.00e-4
+Epoch: [0102]	Loss [SR loss:6.778 | contrastive loss: 7.700]	Time [559.4s]
+[Epoch 103]	Learning rate: 1.00e-4
+Epoch: [0103]	Loss [SR loss:6.596 | contrastive loss: 7.706]	Time [559.3s]
+[Epoch 104]	Learning rate: 1.00e-4
+Epoch: [0104]	Loss [SR loss:6.491 | contrastive loss: 7.714]	Time [559.0s]
+[Epoch 105]	Learning rate: 1.00e-4
+Epoch: [0105]	Loss [SR loss:6.338 | contrastive loss: 7.708]	Time [560.0s]
+[Epoch 106]	Learning rate: 1.00e-4
+Epoch: [0106]	Loss [SR loss:6.313 | contrastive loss: 7.696]	Time [558.8s]
+[Epoch 107]	Learning rate: 1.00e-4
+Epoch: [0107]	Loss [SR loss:6.309 | contrastive loss: 7.712]	Time [558.4s]
+[Epoch 108]	Learning rate: 1.00e-4
+Epoch: [0108]	Loss [SR loss:6.261 | contrastive loss: 7.699]	Time [532.4s]
+[Epoch 109]	Learning rate: 1.00e-4
+Epoch: [0109]	Loss [SR loss:6.157 | contrastive loss: 7.705]	Time [474.2s]
+[Epoch 110]	Learning rate: 1.00e-4
+Epoch: [0110]	Loss [SR loss:6.150 | contrastive loss: 7.712]	Time [473.8s]
+[Epoch 111]	Learning rate: 1.00e-4
+Epoch: [0111]	Loss [SR loss:6.127 | contrastive loss: 7.690]	Time [473.4s]
+[Epoch 112]	Learning rate: 1.00e-4
+Epoch: [0112]	Loss [SR loss:6.091 | contrastive loss: 7.696]	Time [471.9s]
+[Epoch 113]	Learning rate: 1.00e-4
+Epoch: [0113]	Loss [SR loss:6.119 | contrastive loss: 7.718]	Time [472.8s]
+[Epoch 114]	Learning rate: 1.00e-4
+Epoch: [0114]	Loss [SR loss:6.073 | contrastive loss: 7.705]	Time [472.2s]
+[Epoch 115]	Learning rate: 1.00e-4
+Epoch: [0115]	Loss [SR loss:6.020 | contrastive loss: 7.712]	Time [472.8s]
+[Epoch 116]	Learning rate: 1.00e-4
+Epoch: [0116]	Loss [SR loss:5.996 | contrastive loss: 7.716]	Time [473.1s]
+[Epoch 117]	Learning rate: 1.00e-4
+Epoch: [0117]	Loss [SR loss:5.980 | contrastive loss: 7.707]	Time [472.5s]
+[Epoch 118]	Learning rate: 1.00e-4
+Epoch: [0118]	Loss [SR loss:6.074 | contrastive loss: 7.697]	Time [473.7s]
+[Epoch 119]	Learning rate: 1.00e-4
+Epoch: [0119]	Loss [SR loss:5.977 | contrastive loss: 7.699]	Time [473.3s]
+[Epoch 120]	Learning rate: 1.00e-4
+Epoch: [0120]	Loss [SR loss:6.001 | contrastive loss: 7.707]	Time [473.0s]
+[Epoch 121]	Learning rate: 1.00e-4
+Epoch: [0121]	Loss [SR loss:5.938 | contrastive loss: 7.701]	Time [472.4s]
+[Epoch 122]	Learning rate: 1.00e-4
+Epoch: [0122]	Loss [SR loss:5.933 | contrastive loss: 7.702]	Time [473.0s]
+[Epoch 123]	Learning rate: 1.00e-4
+Epoch: [0123]	Loss [SR loss:5.954 | contrastive loss: 7.703]	Time [472.9s]
+[Epoch 124]	Learning rate: 1.00e-4
+Epoch: [0124]	Loss [SR loss:5.909 | contrastive loss: 7.701]	Time [472.0s]
+[Epoch 125]	Learning rate: 1.00e-4
+Epoch: [0125]	Loss [SR loss:5.899 | contrastive loss: 7.711]	Time [472.5s]
+[Epoch 126]	Learning rate: 1.00e-4
+Epoch: [0126]	Loss [SR loss:5.915 | contrastive loss: 7.697]	Time [474.5s]
+[Epoch 127]	Learning rate: 1.00e-4
+Epoch: [0127]	Loss [SR loss:5.899 | contrastive loss: 7.698]	Time [473.0s]
+[Epoch 128]	Learning rate: 1.00e-4
+Epoch: [0128]	Loss [SR loss:5.921 | contrastive loss: 7.705]	Time [472.5s]
+[Epoch 129]	Learning rate: 1.00e-4
+Epoch: [0129]	Loss [SR loss:5.868 | contrastive loss: 7.699]	Time [470.7s]
+[Epoch 130]	Learning rate: 1.00e-4
+Epoch: [0130]	Loss [SR loss:5.902 | contrastive loss: 7.706]	Time [470.1s]
+[Epoch 131]	Learning rate: 1.00e-4
+Epoch: [0131]	Loss [SR loss:5.858 | contrastive loss: 7.711]	Time [470.7s]
+[Epoch 132]	Learning rate: 1.00e-4
+Epoch: [0132]	Loss [SR loss:5.877 | contrastive loss: 7.704]	Time [470.4s]
+[Epoch 133]	Learning rate: 1.00e-4
+Epoch: [0133]	Loss [SR loss:5.857 | contrastive loss: 7.703]	Time [471.4s]
+[Epoch 134]	Learning rate: 1.00e-4
+Epoch: [0134]	Loss [SR loss:5.852 | contrastive loss: 7.702]	Time [471.3s]
+[Epoch 135]	Learning rate: 1.00e-4
+Epoch: [0135]	Loss [SR loss:5.803 | contrastive loss: 7.716]	Time [471.1s]
+[Epoch 136]	Learning rate: 1.00e-4
+Epoch: [0136]	Loss [SR loss:5.839 | contrastive loss: 7.713]	Time [470.5s]
+[Epoch 137]	Learning rate: 1.00e-4
+Epoch: [0137]	Loss [SR loss:5.830 | contrastive loss: 7.718]	Time [471.2s]
+[Epoch 138]	Learning rate: 1.00e-4
+Epoch: [0138]	Loss [SR loss:5.837 | contrastive loss: 7.712]	Time [471.2s]
+[Epoch 139]	Learning rate: 1.00e-4
+Epoch: [0139]	Loss [SR loss:5.828 | contrastive loss: 7.708]	Time [472.9s]
+[Epoch 140]	Learning rate: 1.00e-4
+Epoch: [0140]	Loss [SR loss:5.801 | contrastive loss: 7.696]	Time [473.2s]
+[Epoch 141]	Learning rate: 1.00e-4
+Epoch: [0141]	Loss [SR loss:5.794 | contrastive loss: 7.704]	Time [473.4s]
+[Epoch 142]	Learning rate: 1.00e-4
+Epoch: [0142]	Loss [SR loss:5.817 | contrastive loss: 7.709]	Time [476.1s]
+[Epoch 143]	Learning rate: 1.00e-4
+Epoch: [0143]	Loss [SR loss:5.801 | contrastive loss: 7.701]	Time [475.6s]
+[Epoch 144]	Learning rate: 1.00e-4
+Epoch: [0144]	Loss [SR loss:5.799 | contrastive loss: 7.710]	Time [477.2s]
+[Epoch 145]	Learning rate: 1.00e-4
+Epoch: [0145]	Loss [SR loss:5.847 | contrastive loss: 7.711]	Time [473.1s]
+[Epoch 146]	Learning rate: 1.00e-4
+Epoch: [0146]	Loss [SR loss:5.814 | contrastive loss: 7.693]	Time [470.3s]
+[Epoch 147]	Learning rate: 1.00e-4
+Epoch: [0147]	Loss [SR loss:5.804 | contrastive loss: 7.692]	Time [471.3s]
+[Epoch 148]	Learning rate: 1.00e-4
+Epoch: [0148]	Loss [SR loss:5.814 | contrastive loss: 7.700]	Time [470.5s]
+[Epoch 149]	Learning rate: 1.00e-4
+Epoch: [0149]	Loss [SR loss:5.778 | contrastive loss: 7.699]	Time [470.7s]
+[Epoch 150]	Learning rate: 1.00e-4
+Epoch: [0150]	Loss [SR loss:5.819 | contrastive loss: 7.705]	Time [470.8s]
+[Epoch 151]	Learning rate: 1.00e-4
+Epoch: [0151]	Loss [SR loss:5.812 | contrastive loss: 7.699]	Time [472.0s]
+[Epoch 152]	Learning rate: 1.00e-4
+Epoch: [0152]	Loss [SR loss:5.771 | contrastive loss: 7.711]	Time [471.3s]
+[Epoch 153]	Learning rate: 1.00e-4
+Epoch: [0153]	Loss [SR loss:5.803 | contrastive loss: 7.709]	Time [472.7s]
+[Epoch 154]	Learning rate: 1.00e-4
+Epoch: [0154]	Loss [SR loss:5.792 | contrastive loss: 7.691]	Time [473.0s]
+[Epoch 155]	Learning rate: 1.00e-4
+Epoch: [0155]	Loss [SR loss:5.830 | contrastive loss: 7.693]	Time [472.8s]
+[Epoch 156]	Learning rate: 1.00e-4
+Epoch: [0156]	Loss [SR loss:5.786 | contrastive loss: 7.705]	Time [472.6s]
+[Epoch 157]	Learning rate: 1.00e-4
+Epoch: [0157]	Loss [SR loss:5.756 | contrastive loss: 7.700]	Time [470.4s]
+[Epoch 158]	Learning rate: 1.00e-4
+Epoch: [0158]	Loss [SR loss:5.742 | contrastive loss: 7.700]	Time [472.4s]
+[Epoch 159]	Learning rate: 1.00e-4
+Epoch: [0159]	Loss [SR loss:5.762 | contrastive loss: 7.713]	Time [474.1s]
+[Epoch 160]	Learning rate: 1.00e-4
+Epoch: [0160]	Loss [SR loss:5.804 | contrastive loss: 7.695]	Time [471.4s]
+[Epoch 161]	Learning rate: 1.00e-4
+Epoch: [0161]	Loss [SR loss:5.771 | contrastive loss: 7.688]	Time [471.3s]
+[Epoch 162]	Learning rate: 1.00e-4
+Epoch: [0162]	Loss [SR loss:5.747 | contrastive loss: 7.690]	Time [471.8s]
+[Epoch 163]	Learning rate: 1.00e-4
+Epoch: [0163]	Loss [SR loss:5.788 | contrastive loss: 7.701]	Time [471.8s]
+[Epoch 164]	Learning rate: 1.00e-4
+Epoch: [0164]	Loss [SR loss:5.727 | contrastive loss: 7.704]	Time [470.9s]
+[Epoch 165]	Learning rate: 1.00e-4
+Epoch: [0165]	Loss [SR loss:5.740 | contrastive loss: 7.691]	Time [470.0s]
+[Epoch 166]	Learning rate: 1.00e-4
+Epoch: [0166]	Loss [SR loss:5.740 | contrastive loss: 7.692]	Time [470.6s]
+[Epoch 167]	Learning rate: 1.00e-4
+Epoch: [0167]	Loss [SR loss:5.785 | contrastive loss: 7.705]	Time [470.0s]
+[Epoch 168]	Learning rate: 1.00e-4
+Epoch: [0168]	Loss [SR loss:5.759 | contrastive loss: 7.694]	Time [470.6s]
+[Epoch 169]	Learning rate: 1.00e-4
+Epoch: [0169]	Loss [SR loss:5.784 | contrastive loss: 7.699]	Time [470.7s]
+[Epoch 170]	Learning rate: 1.00e-4
+Epoch: [0170]	Loss [SR loss:5.765 | contrastive loss: 7.707]	Time [471.7s]
+[Epoch 171]	Learning rate: 1.00e-4
+Epoch: [0171]	Loss [SR loss:5.724 | contrastive loss: 7.701]	Time [470.3s]
+[Epoch 172]	Learning rate: 1.00e-4
+Epoch: [0172]	Loss [SR loss:5.738 | contrastive loss: 7.695]	Time [470.3s]
+[Epoch 173]	Learning rate: 1.00e-4
+Epoch: [0173]	Loss [SR loss:5.740 | contrastive loss: 7.697]	Time [470.6s]
+[Epoch 174]	Learning rate: 1.00e-4
+Epoch: [0174]	Loss [SR loss:5.748 | contrastive loss: 7.690]	Time [470.3s]
+[Epoch 175]	Learning rate: 1.00e-4
+Epoch: [0175]	Loss [SR loss:5.724 | contrastive loss: 7.688]	Time [470.1s]
+[Epoch 176]	Learning rate: 1.00e-4
+Epoch: [0176]	Loss [SR loss:5.755 | contrastive loss: 7.704]	Time [472.6s]
+[Epoch 177]	Learning rate: 1.00e-4
+Epoch: [0177]	Loss [SR loss:5.720 | contrastive loss: 7.692]	Time [473.8s]
+[Epoch 178]	Learning rate: 1.00e-4
+Epoch: [0178]	Loss [SR loss:5.697 | contrastive loss: 7.691]	Time [473.8s]
+[Epoch 179]	Learning rate: 1.00e-4
+Epoch: [0179]	Loss [SR loss:5.747 | contrastive loss: 7.707]	Time [472.8s]
+[Epoch 180]	Learning rate: 1.00e-4
+Epoch: [0180]	Loss [SR loss:5.718 | contrastive loss: 7.683]	Time [471.0s]
+[Epoch 181]	Learning rate: 1.00e-4
+Epoch: [0181]	Loss [SR loss:5.699 | contrastive loss: 7.682]	Time [470.2s]
+[Epoch 182]	Learning rate: 1.00e-4
+Epoch: [0182]	Loss [SR loss:5.698 | contrastive loss: 7.701]	Time [472.4s]
+[Epoch 183]	Learning rate: 1.00e-4
+Epoch: [0183]	Loss [SR loss:5.724 | contrastive loss: 7.700]	Time [472.4s]
+[Epoch 184]	Learning rate: 1.00e-4
+Epoch: [0184]	Loss [SR loss:5.644 | contrastive loss: 7.705]	Time [473.5s]
+[Epoch 185]	Learning rate: 1.00e-4
+Epoch: [0185]	Loss [SR loss:5.742 | contrastive loss: 7.695]	Time [473.1s]
+[Epoch 186]	Learning rate: 1.00e-4
+Epoch: [0186]	Loss [SR loss:5.706 | contrastive loss: 7.688]	Time [471.9s]
+[Epoch 187]	Learning rate: 1.00e-4
+Epoch: [0187]	Loss [SR loss:5.700 | contrastive loss: 7.699]	Time [471.6s]
+[Epoch 188]	Learning rate: 1.00e-4
+Epoch: [0188]	Loss [SR loss:5.682 | contrastive loss: 7.684]	Time [470.8s]
+[Epoch 189]	Learning rate: 1.00e-4
+Epoch: [0189]	Loss [SR loss:5.745 | contrastive loss: 7.688]	Time [469.9s]
+[Epoch 190]	Learning rate: 1.00e-4
+Epoch: [0190]	Loss [SR loss:5.739 | contrastive loss: 7.699]	Time [470.8s]
+[Epoch 191]	Learning rate: 1.00e-4
+Epoch: [0191]	Loss [SR loss:5.710 | contrastive loss: 7.691]	Time [472.7s]
+[Epoch 192]	Learning rate: 1.00e-4
+Epoch: [0192]	Loss [SR loss:5.717 | contrastive loss: 7.696]	Time [554.5s]
+[Epoch 193]	Learning rate: 1.00e-4
+Epoch: [0193]	Loss [SR loss:5.726 | contrastive loss: 7.706]	Time [568.4s]
+[Epoch 194]	Learning rate: 1.00e-4
+Epoch: [0194]	Loss [SR loss:5.663 | contrastive loss: 7.705]	Time [568.2s]
+[Epoch 195]	Learning rate: 1.00e-4
+Epoch: [0195]	Loss [SR loss:5.671 | contrastive loss: 7.676]	Time [569.3s]
+[Epoch 196]	Learning rate: 1.00e-4
+Epoch: [0196]	Loss [SR loss:5.685 | contrastive loss: 7.700]	Time [568.2s]
+[Epoch 197]	Learning rate: 1.00e-4
+Epoch: [0197]	Loss [SR loss:5.641 | contrastive loss: 7.695]	Time [566.7s]
+[Epoch 198]	Learning rate: 1.00e-4
+Epoch: [0198]	Loss [SR loss:5.712 | contrastive loss: 7.690]	Time [567.4s]
+[Epoch 199]	Learning rate: 1.00e-4
+Epoch: [0199]	Loss [SR loss:5.677 | contrastive loss: 7.696]	Time [567.1s]
+[Epoch 200]	Learning rate: 1.00e-4
+Epoch: [0200]	Loss [SR loss:5.711 | contrastive loss: 7.697]	Time [568.4s]
+[Epoch 201]	Learning rate: 1.00e-4
+Epoch: [0201]	Loss [SR loss:5.709 | contrastive loss: 7.687]	Time [569.6s]
+[Epoch 202]	Learning rate: 1.00e-4
+Epoch: [0202]	Loss [SR loss:5.702 | contrastive loss: 7.692]	Time [567.8s]
+[Epoch 203]	Learning rate: 1.00e-4
+Epoch: [0203]	Loss [SR loss:5.682 | contrastive loss: 7.688]	Time [567.7s]
+[Epoch 204]	Learning rate: 1.00e-4
+Epoch: [0204]	Loss [SR loss:5.691 | contrastive loss: 7.692]	Time [567.1s]
+[Epoch 205]	Learning rate: 1.00e-4
+Epoch: [0205]	Loss [SR loss:5.706 | contrastive loss: 7.685]	Time [578.1s]
+[Epoch 206]	Learning rate: 1.00e-4
+Epoch: [0206]	Loss [SR loss:5.708 | contrastive loss: 7.689]	Time [575.1s]
+[Epoch 207]	Learning rate: 1.00e-4
+Epoch: [0207]	Loss [SR loss:5.704 | contrastive loss: 7.684]	Time [571.8s]
+[Epoch 208]	Learning rate: 1.00e-4
+Epoch: [0208]	Loss [SR loss:5.663 | contrastive loss: 7.689]	Time [573.4s]
+[Epoch 209]	Learning rate: 1.00e-4
+Epoch: [0209]	Loss [SR loss:5.733 | contrastive loss: 7.689]	Time [547.1s]
+[Epoch 210]	Learning rate: 1.00e-4
+Epoch: [0210]	Loss [SR loss:5.645 | contrastive loss: 7.698]	Time [484.1s]
+[Epoch 211]	Learning rate: 1.00e-4
+Epoch: [0211]	Loss [SR loss:5.615 | contrastive loss: 7.690]	Time [481.0s]
+[Epoch 212]	Learning rate: 1.00e-4
+Epoch: [0212]	Loss [SR loss:5.734 | contrastive loss: 7.688]	Time [487.5s]
+[Epoch 213]	Learning rate: 1.00e-4
+Epoch: [0213]	Loss [SR loss:5.650 | contrastive loss: 7.686]	Time [483.0s]
+[Epoch 214]	Learning rate: 1.00e-4
+Epoch: [0214]	Loss [SR loss:5.654 | contrastive loss: 7.701]	Time [485.2s]
+[Epoch 215]	Learning rate: 1.00e-4
+Epoch: [0215]	Loss [SR loss:5.638 | contrastive loss: 7.674]	Time [485.3s]
+[Epoch 216]	Learning rate: 1.00e-4
+Epoch: [0216]	Loss [SR loss:5.680 | contrastive loss: 7.685]	Time [487.2s]
+[Epoch 217]	Learning rate: 1.00e-4
+Epoch: [0217]	Loss [SR loss:5.677 | contrastive loss: 7.691]	Time [484.4s]
+[Epoch 218]	Learning rate: 1.00e-4
+Epoch: [0218]	Loss [SR loss:5.648 | contrastive loss: 7.685]	Time [482.1s]
+[Epoch 219]	Learning rate: 1.00e-4
+Epoch: [0219]	Loss [SR loss:5.665 | contrastive loss: 7.700]	Time [480.5s]
+[Epoch 220]	Learning rate: 1.00e-4
+Epoch: [0220]	Loss [SR loss:5.628 | contrastive loss: 7.674]	Time [481.9s]
+[Epoch 221]	Learning rate: 1.00e-4
+Epoch: [0221]	Loss [SR loss:5.686 | contrastive loss: 7.690]	Time [485.2s]
+[Epoch 222]	Learning rate: 1.00e-4
+Epoch: [0222]	Loss [SR loss:5.697 | contrastive loss: 7.683]	Time [484.7s]
+[Epoch 223]	Learning rate: 1.00e-4
+Epoch: [0223]	Loss [SR loss:5.717 | contrastive loss: 7.676]	Time [481.4s]
+[Epoch 224]	Learning rate: 1.00e-4
+Epoch: [0224]	Loss [SR loss:5.684 | contrastive loss: 7.686]	Time [480.7s]
+[Epoch 225]	Learning rate: 5.00e-5
+Epoch: [0225]	Loss [SR loss:5.594 | contrastive loss: 7.684]	Time [481.2s]
+[Epoch 226]	Learning rate: 5.00e-5
+Epoch: [0226]	Loss [SR loss:5.570 | contrastive loss: 7.681]	Time [484.5s]
+[Epoch 227]	Learning rate: 5.00e-5
+Epoch: [0227]	Loss [SR loss:5.597 | contrastive loss: 7.674]	Time [472.7s]
+[Epoch 228]	Learning rate: 5.00e-5
+Epoch: [0228]	Loss [SR loss:5.553 | contrastive loss: 7.673]	Time [479.2s]
+[Epoch 229]	Learning rate: 5.00e-5
+Epoch: [0229]	Loss [SR loss:5.640 | contrastive loss: 7.684]	Time [482.5s]
+[Epoch 230]	Learning rate: 5.00e-5
+Epoch: [0230]	Loss [SR loss:5.585 | contrastive loss: 7.693]	Time [482.4s]
+[Epoch 231]	Learning rate: 5.00e-5
+Epoch: [0231]	Loss [SR loss:5.565 | contrastive loss: 7.687]	Time [484.4s]
+[Epoch 232]	Learning rate: 5.00e-5
+Epoch: [0232]	Loss [SR loss:5.592 | contrastive loss: 7.665]	Time [484.3s]
+[Epoch 233]	Learning rate: 5.00e-5
+Epoch: [0233]	Loss [SR loss:5.608 | contrastive loss: 7.683]	Time [482.4s]
+[Epoch 234]	Learning rate: 5.00e-5
+Epoch: [0234]	Loss [SR loss:5.601 | contrastive loss: 7.682]	Time [482.6s]
+[Epoch 235]	Learning rate: 5.00e-5
+Epoch: [0235]	Loss [SR loss:5.615 | contrastive loss: 7.685]	Time [486.7s]
+[Epoch 236]	Learning rate: 5.00e-5
+Epoch: [0236]	Loss [SR loss:5.599 | contrastive loss: 7.688]	Time [485.9s]
+[Epoch 237]	Learning rate: 5.00e-5
+Epoch: [0237]	Loss [SR loss:5.583 | contrastive loss: 7.696]	Time [483.6s]
+[Epoch 238]	Learning rate: 5.00e-5
+Epoch: [0238]	Loss [SR loss:5.595 | contrastive loss: 7.675]	Time [483.8s]
+[Epoch 239]	Learning rate: 5.00e-5
+Epoch: [0239]	Loss [SR loss:5.581 | contrastive loss: 7.676]	Time [483.0s]
+[Epoch 240]	Learning rate: 5.00e-5
+Epoch: [0240]	Loss [SR loss:5.572 | contrastive loss: 7.683]	Time [481.5s]
+[Epoch 241]	Learning rate: 5.00e-5
+Epoch: [0241]	Loss [SR loss:5.602 | contrastive loss: 7.685]	Time [479.1s]
+[Epoch 242]	Learning rate: 5.00e-5
+Epoch: [0242]	Loss [SR loss:5.612 | contrastive loss: 7.681]	Time [481.5s]
+[Epoch 243]	Learning rate: 5.00e-5
+Epoch: [0243]	Loss [SR loss:5.595 | contrastive loss: 7.680]	Time [478.9s]
+[Epoch 244]	Learning rate: 5.00e-5
+Epoch: [0244]	Loss [SR loss:5.646 | contrastive loss: 7.694]	Time [479.9s]
+[Epoch 245]	Learning rate: 5.00e-5
+Epoch: [0245]	Loss [SR loss:5.548 | contrastive loss: 7.668]	Time [480.9s]
+[Epoch 246]	Learning rate: 5.00e-5
+Epoch: [0246]	Loss [SR loss:5.569 | contrastive loss: 7.677]	Time [485.1s]
+[Epoch 247]	Learning rate: 5.00e-5
+Epoch: [0247]	Loss [SR loss:5.566 | contrastive loss: 7.681]	Time [486.5s]
+[Epoch 248]	Learning rate: 5.00e-5
+Epoch: [0248]	Loss [SR loss:5.595 | contrastive loss: 7.679]	Time [482.2s]
+[Epoch 249]	Learning rate: 5.00e-5
+Epoch: [0249]	Loss [SR loss:5.561 | contrastive loss: 7.684]	Time [479.6s]
+[Epoch 250]	Learning rate: 5.00e-5
+Epoch: [0250]	Loss [SR loss:5.614 | contrastive loss: 7.668]	Time [481.4s]
+[Epoch 251]	Learning rate: 5.00e-5
+Epoch: [0251]	Loss [SR loss:5.569 | contrastive loss: 7.691]	Time [480.5s]
+[Epoch 252]	Learning rate: 5.00e-5
+Epoch: [0252]	Loss [SR loss:5.566 | contrastive loss: 7.680]	Time [481.3s]
+[Epoch 253]	Learning rate: 5.00e-5
+Epoch: [0253]	Loss [SR loss:5.617 | contrastive loss: 7.671]	Time [482.3s]
+[Epoch 254]	Learning rate: 5.00e-5
+Epoch: [0254]	Loss [SR loss:5.566 | contrastive loss: 7.683]	Time [483.2s]
+[Epoch 255]	Learning rate: 5.00e-5
+Epoch: [0255]	Loss [SR loss:5.579 | contrastive loss: 7.675]	Time [486.6s]
+[Epoch 256]	Learning rate: 5.00e-5
+Epoch: [0256]	Loss [SR loss:5.624 | contrastive loss: 7.688]	Time [485.0s]
+[Epoch 257]	Learning rate: 5.00e-5
+Epoch: [0257]	Loss [SR loss:5.594 | contrastive loss: 7.680]	Time [483.0s]
+[Epoch 258]	Learning rate: 5.00e-5
+Epoch: [0258]	Loss [SR loss:5.568 | contrastive loss: 7.674]	Time [482.0s]
+[Epoch 259]	Learning rate: 5.00e-5
+Epoch: [0259]	Loss [SR loss:5.559 | contrastive loss: 7.685]	Time [486.6s]
+[Epoch 260]	Learning rate: 5.00e-5
+Epoch: [0260]	Loss [SR loss:5.568 | contrastive loss: 7.678]	Time [486.6s]
+[Epoch 261]	Learning rate: 5.00e-5
+Epoch: [0261]	Loss [SR loss:5.544 | contrastive loss: 7.673]	Time [489.5s]
+[Epoch 262]	Learning rate: 5.00e-5
+Epoch: [0262]	Loss [SR loss:5.560 | contrastive loss: 7.673]	Time [485.3s]
+[Epoch 263]	Learning rate: 5.00e-5
+Epoch: [0263]	Loss [SR loss:5.567 | contrastive loss: 7.679]	Time [483.6s]
+[Epoch 264]	Learning rate: 5.00e-5
+Epoch: [0264]	Loss [SR loss:5.596 | contrastive loss: 7.683]	Time [476.1s]
+[Epoch 265]	Learning rate: 5.00e-5
+Epoch: [0265]	Loss [SR loss:5.529 | contrastive loss: 7.687]	Time [473.4s]
+[Epoch 266]	Learning rate: 5.00e-5
+Epoch: [0266]	Loss [SR loss:5.563 | contrastive loss: 7.679]	Time [477.6s]
+[Epoch 267]	Learning rate: 5.00e-5
+Epoch: [0267]	Loss [SR loss:5.550 | contrastive loss: 7.677]	Time [477.9s]
+[Epoch 268]	Learning rate: 5.00e-5
+Epoch: [0268]	Loss [SR loss:5.595 | contrastive loss: 7.671]	Time [479.3s]
+[Epoch 269]	Learning rate: 5.00e-5
+Epoch: [0269]	Loss [SR loss:5.556 | contrastive loss: 7.679]	Time [480.8s]
+[Epoch 270]	Learning rate: 5.00e-5
+Epoch: [0270]	Loss [SR loss:5.597 | contrastive loss: 7.687]	Time [486.4s]
+[Epoch 271]	Learning rate: 5.00e-5
+Epoch: [0271]	Loss [SR loss:5.578 | contrastive loss: 7.690]	Time [485.1s]
+[Epoch 272]	Learning rate: 5.00e-5
+Epoch: [0272]	Loss [SR loss:5.587 | contrastive loss: 7.686]	Time [483.5s]
+[Epoch 273]	Learning rate: 5.00e-5
+Epoch: [0273]	Loss [SR loss:5.568 | contrastive loss: 7.693]	Time [490.3s]
+[Epoch 274]	Learning rate: 5.00e-5
+Epoch: [0274]	Loss [SR loss:5.552 | contrastive loss: 7.683]	Time [484.0s]
+[Epoch 275]	Learning rate: 5.00e-5
+Epoch: [0275]	Loss [SR loss:5.562 | contrastive loss: 7.668]	Time [482.6s]
+[Epoch 276]	Learning rate: 5.00e-5
+Epoch: [0276]	Loss [SR loss:5.588 | contrastive loss: 7.675]	Time [480.3s]
+[Epoch 277]	Learning rate: 5.00e-5
+Epoch: [0277]	Loss [SR loss:5.560 | contrastive loss: 7.682]	Time [479.6s]
+[Epoch 278]	Learning rate: 5.00e-5
+Epoch: [0278]	Loss [SR loss:5.605 | contrastive loss: 7.680]	Time [482.0s]
+[Epoch 279]	Learning rate: 5.00e-5
+Epoch: [0279]	Loss [SR loss:5.561 | contrastive loss: 7.688]	Time [480.1s]
+[Epoch 280]	Learning rate: 5.00e-5
+Epoch: [0280]	Loss [SR loss:5.563 | contrastive loss: 7.671]	Time [478.7s]
+[Epoch 281]	Learning rate: 5.00e-5
+Epoch: [0281]	Loss [SR loss:5.530 | contrastive loss: 7.676]	Time [477.5s]
+[Epoch 282]	Learning rate: 5.00e-5
+Epoch: [0282]	Loss [SR loss:5.603 | contrastive loss: 7.674]	Time [478.1s]
+[Epoch 283]	Learning rate: 5.00e-5
+Epoch: [0283]	Loss [SR loss:5.582 | contrastive loss: 7.679]	Time [483.3s]
+[Epoch 284]	Learning rate: 5.00e-5
+Epoch: [0284]	Loss [SR loss:5.556 | contrastive loss: 7.684]	Time [479.8s]
+[Epoch 285]	Learning rate: 5.00e-5
+Epoch: [0285]	Loss [SR loss:5.590 | contrastive loss: 7.674]	Time [478.7s]
+[Epoch 286]	Learning rate: 5.00e-5
+Epoch: [0286]	Loss [SR loss:5.544 | contrastive loss: 7.676]	Time [477.8s]
+[Epoch 287]	Learning rate: 5.00e-5
+Epoch: [0287]	Loss [SR loss:5.563 | contrastive loss: 7.686]	Time [481.1s]
+[Epoch 288]	Learning rate: 5.00e-5
+Epoch: [0288]	Loss [SR loss:5.539 | contrastive loss: 7.683]	Time [481.2s]
+[Epoch 289]	Learning rate: 5.00e-5
+Epoch: [0289]	Loss [SR loss:5.597 | contrastive loss: 7.668]	Time [477.7s]
+[Epoch 290]	Learning rate: 5.00e-5
+Epoch: [0290]	Loss [SR loss:5.544 | contrastive loss: 7.685]	Time [479.1s]
+[Epoch 291]	Learning rate: 5.00e-5
+Epoch: [0291]	Loss [SR loss:5.532 | contrastive loss: 7.678]	Time [479.8s]
+[Epoch 292]	Learning rate: 5.00e-5
+Epoch: [0292]	Loss [SR loss:5.586 | contrastive loss: 7.670]	Time [480.6s]
+[Epoch 293]	Learning rate: 5.00e-5
+Epoch: [0293]	Loss [SR loss:5.572 | contrastive loss: 7.669]	Time [482.9s]
+[Epoch 294]	Learning rate: 5.00e-5
+Epoch: [0294]	Loss [SR loss:5.544 | contrastive loss: 7.671]	Time [482.9s]
+[Epoch 295]	Learning rate: 5.00e-5
+Epoch: [0295]	Loss [SR loss:5.586 | contrastive loss: 7.688]	Time [480.0s]
+[Epoch 296]	Learning rate: 5.00e-5
+Epoch: [0296]	Loss [SR loss:5.581 | contrastive loss: 7.679]	Time [479.3s]
+[Epoch 297]	Learning rate: 5.00e-5
+Epoch: [0297]	Loss [SR loss:5.571 | contrastive loss: 7.669]	Time [477.8s]
+[Epoch 298]	Learning rate: 5.00e-5
+Epoch: [0298]	Loss [SR loss:5.594 | contrastive loss: 7.665]	Time [482.9s]
+[Epoch 299]	Learning rate: 5.00e-5
+Epoch: [0299]	Loss [SR loss:5.536 | contrastive loss: 7.678]	Time [482.6s]
+[Epoch 300]	Learning rate: 5.00e-5
+Epoch: [0300]	Loss [SR loss:5.577 | contrastive loss: 7.676]	Time [481.9s]
+[Epoch 301]	Learning rate: 5.00e-5
+Epoch: [0301]	Loss [SR loss:5.567 | contrastive loss: 7.697]	Time [477.6s]
+[Epoch 302]	Learning rate: 5.00e-5
+Epoch: [0302]	Loss [SR loss:5.545 | contrastive loss: 7.683]	Time [478.9s]
+[Epoch 303]	Learning rate: 5.00e-5
+Epoch: [0303]	Loss [SR loss:5.555 | contrastive loss: 7.679]	Time [482.0s]
+[Epoch 304]	Learning rate: 5.00e-5
+Epoch: [0304]	Loss [SR loss:5.584 | contrastive loss: 7.682]	Time [470.5s]
+[Epoch 305]	Learning rate: 5.00e-5
+Epoch: [0305]	Loss [SR loss:5.572 | contrastive loss: 7.678]	Time [472.4s]
+[Epoch 306]	Learning rate: 5.00e-5
+Epoch: [0306]	Loss [SR loss:5.534 | contrastive loss: 7.661]	Time [472.7s]
+[Epoch 307]	Learning rate: 5.00e-5
+Epoch: [0307]	Loss [SR loss:5.554 | contrastive loss: 7.675]	Time [472.4s]
+[Epoch 308]	Learning rate: 5.00e-5
+Epoch: [0308]	Loss [SR loss:5.554 | contrastive loss: 7.681]	Time [471.5s]
+[Epoch 309]	Learning rate: 5.00e-5
+Epoch: [0309]	Loss [SR loss:5.560 | contrastive loss: 7.678]	Time [471.7s]
+[Epoch 310]	Learning rate: 5.00e-5
+Epoch: [0310]	Loss [SR loss:5.570 | contrastive loss: 7.685]	Time [472.2s]
+[Epoch 311]	Learning rate: 5.00e-5
+Epoch: [0311]	Loss [SR loss:5.538 | contrastive loss: 7.669]	Time [473.4s]
+[Epoch 312]	Learning rate: 5.00e-5
+Epoch: [0312]	Loss [SR loss:5.574 | contrastive loss: 7.689]	Time [472.1s]
+[Epoch 313]	Learning rate: 5.00e-5
+Epoch: [0313]	Loss [SR loss:5.507 | contrastive loss: 7.657]	Time [475.1s]
+[Epoch 314]	Learning rate: 5.00e-5
+Epoch: [0314]	Loss [SR loss:5.522 | contrastive loss: 7.667]	Time [474.0s]
+[Epoch 315]	Learning rate: 5.00e-5
+Epoch: [0315]	Loss [SR loss:5.543 | contrastive loss: 7.670]	Time [473.4s]
+[Epoch 316]	Learning rate: 5.00e-5
+Epoch: [0316]	Loss [SR loss:5.542 | contrastive loss: 7.679]	Time [471.9s]
+[Epoch 317]	Learning rate: 5.00e-5
+Epoch: [0317]	Loss [SR loss:5.555 | contrastive loss: 7.680]	Time [471.2s]
+[Epoch 318]	Learning rate: 5.00e-5
+Epoch: [0318]	Loss [SR loss:5.517 | contrastive loss: 7.678]	Time [471.6s]
+[Epoch 319]	Learning rate: 5.00e-5
+Epoch: [0319]	Loss [SR loss:5.538 | contrastive loss: 7.686]	Time [472.4s]
+[Epoch 320]	Learning rate: 5.00e-5
+Epoch: [0320]	Loss [SR loss:5.524 | contrastive loss: 7.701]	Time [471.6s]
+[Epoch 321]	Learning rate: 5.00e-5
+Epoch: [0321]	Loss [SR loss:5.560 | contrastive loss: 7.679]	Time [473.0s]
+[Epoch 322]	Learning rate: 5.00e-5
+Epoch: [0322]	Loss [SR loss:5.561 | contrastive loss: 7.672]	Time [473.3s]
+[Epoch 323]	Learning rate: 5.00e-5
+Epoch: [0323]	Loss [SR loss:5.514 | contrastive loss: 7.659]	Time [473.7s]
+[Epoch 324]	Learning rate: 5.00e-5
+Epoch: [0324]	Loss [SR loss:5.535 | contrastive loss: 7.672]	Time [473.8s]
+[Epoch 325]	Learning rate: 5.00e-5
+Epoch: [0325]	Loss [SR loss:5.561 | contrastive loss: 7.668]	Time [472.7s]
+[Epoch 326]	Learning rate: 5.00e-5
+Epoch: [0326]	Loss [SR loss:5.577 | contrastive loss: 7.676]	Time [472.8s]
+[Epoch 327]	Learning rate: 5.00e-5
+Epoch: [0327]	Loss [SR loss:5.557 | contrastive loss: 7.695]	Time [471.9s]
+[Epoch 328]	Learning rate: 5.00e-5
+Epoch: [0328]	Loss [SR loss:5.522 | contrastive loss: 7.670]	Time [470.8s]
+[Epoch 329]	Learning rate: 5.00e-5
+Epoch: [0329]	Loss [SR loss:5.560 | contrastive loss: 7.666]	Time [471.2s]
+[Epoch 330]	Learning rate: 5.00e-5
+Epoch: [0330]	Loss [SR loss:5.560 | contrastive loss: 7.667]	Time [471.8s]
+[Epoch 331]	Learning rate: 5.00e-5
+Epoch: [0331]	Loss [SR loss:5.546 | contrastive loss: 7.673]	Time [471.1s]
+[Epoch 332]	Learning rate: 5.00e-5
+Epoch: [0332]	Loss [SR loss:5.542 | contrastive loss: 7.671]	Time [472.0s]
+[Epoch 333]	Learning rate: 5.00e-5
+Epoch: [0333]	Loss [SR loss:5.551 | contrastive loss: 7.676]	Time [471.9s]
+[Epoch 334]	Learning rate: 5.00e-5
+Epoch: [0334]	Loss [SR loss:5.541 | contrastive loss: 7.676]	Time [472.5s]
+[Epoch 335]	Learning rate: 5.00e-5
+Epoch: [0335]	Loss [SR loss:5.544 | contrastive loss: 7.693]	Time [472.6s]
+[Epoch 336]	Learning rate: 5.00e-5
+Epoch: [0336]	Loss [SR loss:5.508 | contrastive loss: 7.685]	Time [472.5s]
+[Epoch 337]	Learning rate: 5.00e-5
+Epoch: [0337]	Loss [SR loss:5.533 | contrastive loss: 7.683]	Time [472.6s]
+[Epoch 338]	Learning rate: 5.00e-5
+Epoch: [0338]	Loss [SR loss:5.516 | contrastive loss: 7.683]	Time [473.6s]
+[Epoch 339]	Learning rate: 5.00e-5
+Epoch: [0339]	Loss [SR loss:5.565 | contrastive loss: 7.694]	Time [473.5s]
+[Epoch 340]	Learning rate: 5.00e-5
+Epoch: [0340]	Loss [SR loss:5.504 | contrastive loss: 7.677]	Time [473.1s]
+[Epoch 341]	Learning rate: 5.00e-5
+Epoch: [0341]	Loss [SR loss:5.540 | contrastive loss: 7.666]	Time [474.2s]
+[Epoch 342]	Learning rate: 5.00e-5
+Epoch: [0342]	Loss [SR loss:5.558 | contrastive loss: 7.664]	Time [473.8s]
+[Epoch 343]	Learning rate: 5.00e-5
+Epoch: [0343]	Loss [SR loss:5.511 | contrastive loss: 7.670]	Time [473.2s]
+[Epoch 344]	Learning rate: 5.00e-5
+Epoch: [0344]	Loss [SR loss:5.550 | contrastive loss: 7.671]	Time [472.7s]
+[Epoch 345]	Learning rate: 5.00e-5
+Epoch: [0345]	Loss [SR loss:5.558 | contrastive loss: 7.672]	Time [473.3s]
+[Epoch 346]	Learning rate: 5.00e-5
+Epoch: [0346]	Loss [SR loss:5.540 | contrastive loss: 7.669]	Time [471.8s]
+[Epoch 347]	Learning rate: 5.00e-5
+Epoch: [0347]	Loss [SR loss:5.503 | contrastive loss: 7.673]	Time [473.0s]
+[Epoch 348]	Learning rate: 5.00e-5
+Epoch: [0348]	Loss [SR loss:5.547 | contrastive loss: 7.673]	Time [473.0s]
+[Epoch 349]	Learning rate: 5.00e-5
+Epoch: [0349]	Loss [SR loss:5.522 | contrastive loss: 7.672]	Time [473.4s]
+[Epoch 350]	Learning rate: 2.50e-5
+Epoch: [0350]	Loss [SR loss:5.497 | contrastive loss: 7.665]	Time [473.3s]
+[Epoch 351]	Learning rate: 2.50e-5
+Epoch: [0351]	Loss [SR loss:5.495 | contrastive loss: 7.673]	Time [472.4s]
+[Epoch 352]	Learning rate: 2.50e-5
+Epoch: [0352]	Loss [SR loss:5.531 | contrastive loss: 7.666]	Time [471.5s]
+[Epoch 353]	Learning rate: 2.50e-5
+Epoch: [0353]	Loss [SR loss:5.556 | contrastive loss: 7.664]	Time [471.3s]
+[Epoch 354]	Learning rate: 2.50e-5
+Epoch: [0354]	Loss [SR loss:5.522 | contrastive loss: 7.673]	Time [471.8s]
+[Epoch 355]	Learning rate: 2.50e-5
+Epoch: [0355]	Loss [SR loss:5.499 | contrastive loss: 7.669]	Time [471.0s]
+[Epoch 356]	Learning rate: 2.50e-5
+Epoch: [0356]	Loss [SR loss:5.517 | contrastive loss: 7.675]	Time [471.6s]
+[Epoch 357]	Learning rate: 2.50e-5
+Epoch: [0357]	Loss [SR loss:5.508 | contrastive loss: 7.672]	Time [471.2s]
+[Epoch 358]	Learning rate: 2.50e-5
+Epoch: [0358]	Loss [SR loss:5.466 | contrastive loss: 7.671]	Time [471.7s]
+[Epoch 359]	Learning rate: 2.50e-5
+Epoch: [0359]	Loss [SR loss:5.508 | contrastive loss: 7.665]	Time [472.0s]
+[Epoch 360]	Learning rate: 2.50e-5
+Epoch: [0360]	Loss [SR loss:5.554 | contrastive loss: 7.675]	Time [471.1s]
+[Epoch 361]	Learning rate: 2.50e-5
+Epoch: [0361]	Loss [SR loss:5.473 | contrastive loss: 7.670]	Time [472.8s]
+[Epoch 362]	Learning rate: 2.50e-5
+Epoch: [0362]	Loss [SR loss:5.498 | contrastive loss: 7.678]	Time [472.7s]
+[Epoch 363]	Learning rate: 2.50e-5
+Epoch: [0363]	Loss [SR loss:5.506 | contrastive loss: 7.681]	Time [472.9s]
+[Epoch 364]	Learning rate: 2.50e-5
+Epoch: [0364]	Loss [SR loss:5.537 | contrastive loss: 7.676]	Time [473.3s]
+[Epoch 365]	Learning rate: 2.50e-5
+Epoch: [0365]	Loss [SR loss:5.480 | contrastive loss: 7.663]	Time [473.3s]
+[Epoch 366]	Learning rate: 2.50e-5
+Epoch: [0366]	Loss [SR loss:5.487 | contrastive loss: 7.667]	Time [471.9s]
+[Epoch 367]	Learning rate: 2.50e-5
+Epoch: [0367]	Loss [SR loss:5.553 | contrastive loss: 7.671]	Time [474.0s]
+[Epoch 368]	Learning rate: 2.50e-5
+Epoch: [0368]	Loss [SR loss:5.530 | contrastive loss: 7.673]	Time [473.5s]
+[Epoch 369]	Learning rate: 2.50e-5
+Epoch: [0369]	Loss [SR loss:5.493 | contrastive loss: 7.654]	Time [471.2s]
+[Epoch 370]	Learning rate: 2.50e-5
+Epoch: [0370]	Loss [SR loss:5.453 | contrastive loss: 7.675]	Time [471.2s]
+[Epoch 371]	Learning rate: 2.50e-5
+Epoch: [0371]	Loss [SR loss:5.486 | contrastive loss: 7.685]	Time [472.0s]
+[Epoch 372]	Learning rate: 2.50e-5
+Epoch: [0372]	Loss [SR loss:5.530 | contrastive loss: 7.672]	Time [471.1s]
+[Epoch 373]	Learning rate: 2.50e-5
+Epoch: [0373]	Loss [SR loss:5.506 | contrastive loss: 7.663]	Time [474.2s]
+[Epoch 374]	Learning rate: 2.50e-5
+Epoch: [0374]	Loss [SR loss:5.510 | contrastive loss: 7.682]	Time [472.0s]
+[Epoch 375]	Learning rate: 2.50e-5
+Epoch: [0375]	Loss [SR loss:5.494 | contrastive loss: 7.674]	Time [471.2s]
+[Epoch 376]	Learning rate: 2.50e-5
+Epoch: [0376]	Loss [SR loss:5.504 | contrastive loss: 7.681]	Time [471.6s]
+[Epoch 377]	Learning rate: 2.50e-5
+Epoch: [0377]	Loss [SR loss:5.472 | contrastive loss: 7.669]	Time [471.4s]
+[Epoch 378]	Learning rate: 2.50e-5
+Epoch: [0378]	Loss [SR loss:5.490 | contrastive loss: 7.681]	Time [471.1s]
+[Epoch 379]	Learning rate: 2.50e-5
+Epoch: [0379]	Loss [SR loss:5.504 | contrastive loss: 7.671]	Time [471.3s]
+[Epoch 380]	Learning rate: 2.50e-5
+Epoch: [0380]	Loss [SR loss:5.502 | contrastive loss: 7.672]	Time [471.0s]
+[Epoch 381]	Learning rate: 2.50e-5
+Epoch: [0381]	Loss [SR loss:5.491 | contrastive loss: 7.663]	Time [471.3s]
+[Epoch 382]	Learning rate: 2.50e-5
+Epoch: [0382]	Loss [SR loss:5.480 | contrastive loss: 7.665]	Time [473.8s]
+[Epoch 383]	Learning rate: 2.50e-5
+Epoch: [0383]	Loss [SR loss:5.470 | contrastive loss: 7.659]	Time [474.1s]
+[Epoch 384]	Learning rate: 2.50e-5
+Epoch: [0384]	Loss [SR loss:5.488 | contrastive loss: 7.665]	Time [473.6s]
+[Epoch 385]	Learning rate: 2.50e-5
+Epoch: [0385]	Loss [SR loss:5.527 | contrastive loss: 7.666]	Time [472.4s]
+[Epoch 386]	Learning rate: 2.50e-5
+Epoch: [0386]	Loss [SR loss:5.512 | contrastive loss: 7.673]	Time [471.3s]
+[Epoch 387]	Learning rate: 2.50e-5
+Epoch: [0387]	Loss [SR loss:5.476 | contrastive loss: 7.676]	Time [470.7s]
+[Epoch 388]	Learning rate: 2.50e-5
+Epoch: [0388]	Loss [SR loss:5.462 | contrastive loss: 7.667]	Time [471.9s]
+[Epoch 389]	Learning rate: 2.50e-5
+Epoch: [0389]	Loss [SR loss:5.473 | contrastive loss: 7.674]	Time [472.4s]
+[Epoch 390]	Learning rate: 2.50e-5
+Epoch: [0390]	Loss [SR loss:5.478 | contrastive loss: 7.665]	Time [471.6s]
+[Epoch 391]	Learning rate: 2.50e-5
+Epoch: [0391]	Loss [SR loss:5.488 | contrastive loss: 7.680]	Time [472.7s]
+[Epoch 392]	Learning rate: 2.50e-5
+Epoch: [0392]	Loss [SR loss:5.481 | contrastive loss: 7.677]	Time [472.2s]
+[Epoch 393]	Learning rate: 2.50e-5
+Epoch: [0393]	Loss [SR loss:5.499 | contrastive loss: 7.663]	Time [472.9s]
+[Epoch 394]	Learning rate: 2.50e-5
+Epoch: [0394]	Loss [SR loss:5.442 | contrastive loss: 7.651]	Time [471.4s]
+[Epoch 395]	Learning rate: 2.50e-5
+Epoch: [0395]	Loss [SR loss:5.479 | contrastive loss: 7.664]	Time [471.7s]
+[Epoch 396]	Learning rate: 2.50e-5
+Epoch: [0396]	Loss [SR loss:5.505 | contrastive loss: 7.666]	Time [470.6s]
+[Epoch 397]	Learning rate: 2.50e-5
+Epoch: [0397]	Loss [SR loss:5.463 | contrastive loss: 7.653]	Time [473.5s]
+[Epoch 398]	Learning rate: 2.50e-5
+Epoch: [0398]	Loss [SR loss:5.482 | contrastive loss: 7.669]	Time [471.0s]
+[Epoch 399]	Learning rate: 2.50e-5
+Epoch: [0399]	Loss [SR loss:5.499 | contrastive loss: 7.668]	Time [471.6s]
+[Epoch 400]	Learning rate: 2.50e-5
+Epoch: [0400]	Loss [SR loss:5.530 | contrastive loss: 7.677]	Time [473.1s]
+[Epoch 401]	Learning rate: 2.50e-5
+Epoch: [0401]	Loss [SR loss:5.516 | contrastive loss: 7.667]	Time [473.5s]
+[Epoch 402]	Learning rate: 2.50e-5
+Epoch: [0402]	Loss [SR loss:5.499 | contrastive loss: 7.672]	Time [472.2s]
+[Epoch 403]	Learning rate: 2.50e-5
+Epoch: [0403]	Loss [SR loss:5.494 | contrastive loss: 7.670]	Time [471.2s]
+[Epoch 404]	Learning rate: 2.50e-5
+Epoch: [0404]	Loss [SR loss:5.538 | contrastive loss: 7.671]	Time [471.1s]
+[Epoch 405]	Learning rate: 2.50e-5
+Epoch: [0405]	Loss [SR loss:5.499 | contrastive loss: 7.663]	Time [470.8s]
+[Epoch 406]	Learning rate: 2.50e-5
+Epoch: [0406]	Loss [SR loss:5.435 | contrastive loss: 7.665]	Time [471.2s]
+[Epoch 407]	Learning rate: 2.50e-5
+Epoch: [0407]	Loss [SR loss:5.512 | contrastive loss: 7.685]	Time [471.5s]
+[Epoch 408]	Learning rate: 2.50e-5
+Epoch: [0408]	Loss [SR loss:5.478 | contrastive loss: 7.664]	Time [471.0s]
+[Epoch 409]	Learning rate: 2.50e-5
+Epoch: [0409]	Loss [SR loss:5.468 | contrastive loss: 7.678]	Time [471.1s]
+[Epoch 410]	Learning rate: 2.50e-5
+Epoch: [0410]	Loss [SR loss:5.548 | contrastive loss: 7.665]	Time [471.0s]
+[Epoch 411]	Learning rate: 2.50e-5
+Epoch: [0411]	Loss [SR loss:5.511 | contrastive loss: 7.669]	Time [471.3s]
+[Epoch 412]	Learning rate: 2.50e-5
+Epoch: [0412]	Loss [SR loss:5.471 | contrastive loss: 7.664]	Time [471.4s]
+[Epoch 413]	Learning rate: 2.50e-5
+Epoch: [0413]	Loss [SR loss:5.465 | contrastive loss: 7.661]	Time [471.3s]
+[Epoch 414]	Learning rate: 2.50e-5
+Epoch: [0414]	Loss [SR loss:5.512 | contrastive loss: 7.668]	Time [471.6s]
+[Epoch 415]	Learning rate: 2.50e-5
+Epoch: [0415]	Loss [SR loss:5.517 | contrastive loss: 7.670]	Time [471.3s]
+[Epoch 416]	Learning rate: 2.50e-5
+Epoch: [0416]	Loss [SR loss:5.492 | contrastive loss: 7.672]	Time [472.9s]
+[Epoch 417]	Learning rate: 2.50e-5
+Epoch: [0417]	Loss [SR loss:5.470 | contrastive loss: 7.656]	Time [473.3s]
+[Epoch 418]	Learning rate: 2.50e-5
+Epoch: [0418]	Loss [SR loss:5.529 | contrastive loss: 7.667]	Time [480.2s]
+[Epoch 419]	Learning rate: 2.50e-5
+Epoch: [0419]	Loss [SR loss:5.492 | contrastive loss: 7.670]	Time [483.7s]
+[Epoch 420]	Learning rate: 2.50e-5
+Epoch: [0420]	Loss [SR loss:5.490 | contrastive loss: 7.670]	Time [487.1s]
+[Epoch 421]	Learning rate: 2.50e-5
+Epoch: [0421]	Loss [SR loss:5.517 | contrastive loss: 7.663]	Time [488.0s]
+[Epoch 422]	Learning rate: 2.50e-5
+Epoch: [0422]	Loss [SR loss:5.495 | contrastive loss: 7.668]	Time [486.8s]
+[Epoch 423]	Learning rate: 2.50e-5
+Epoch: [0423]	Loss [SR loss:5.507 | contrastive loss: 7.676]	Time [489.1s]
+[Epoch 424]	Learning rate: 2.50e-5
+Epoch: [0424]	Loss [SR loss:5.521 | contrastive loss: 7.674]	Time [493.0s]
+[Epoch 425]	Learning rate: 2.50e-5
+Epoch: [0425]	Loss [SR loss:5.491 | contrastive loss: 7.670]	Time [493.2s]
+[Epoch 426]	Learning rate: 2.50e-5
+Epoch: [0426]	Loss [SR loss:5.495 | contrastive loss: 7.667]	Time [492.8s]
+[Epoch 427]	Learning rate: 2.50e-5
+Epoch: [0427]	Loss [SR loss:5.502 | contrastive loss: 7.676]	Time [492.3s]
+[Epoch 428]	Learning rate: 2.50e-5
+Epoch: [0428]	Loss [SR loss:5.476 | contrastive loss: 7.674]	Time [493.7s]
+[Epoch 429]	Learning rate: 2.50e-5
+Epoch: [0429]	Loss [SR loss:5.434 | contrastive loss: 7.665]	Time [492.6s]
+[Epoch 430]	Learning rate: 2.50e-5
+Epoch: [0430]	Loss [SR loss:5.463 | contrastive loss: 7.678]	Time [492.0s]
+[Epoch 431]	Learning rate: 2.50e-5
+Epoch: [0431]	Loss [SR loss:5.487 | contrastive loss: 7.681]	Time [490.8s]
+[Epoch 432]	Learning rate: 2.50e-5
+Epoch: [0432]	Loss [SR loss:5.477 | contrastive loss: 7.679]	Time [491.4s]
+[Epoch 433]	Learning rate: 2.50e-5
+Epoch: [0433]	Loss [SR loss:5.534 | contrastive loss: 7.667]	Time [493.5s]
+[Epoch 434]	Learning rate: 2.50e-5
+Epoch: [0434]	Loss [SR loss:5.471 | contrastive loss: 7.678]	Time [492.3s]
+[Epoch 435]	Learning rate: 2.50e-5
+Epoch: [0435]	Loss [SR loss:5.496 | contrastive loss: 7.658]	Time [492.8s]
+[Epoch 436]	Learning rate: 2.50e-5
+Epoch: [0436]	Loss [SR loss:5.461 | contrastive loss: 7.669]	Time [490.2s]
+[Epoch 437]	Learning rate: 2.50e-5
+Epoch: [0437]	Loss [SR loss:5.466 | contrastive loss: 7.674]	Time [491.9s]
+[Epoch 438]	Learning rate: 2.50e-5
+Epoch: [0438]	Loss [SR loss:5.508 | contrastive loss: 7.670]	Time [491.9s]
+[Epoch 439]	Learning rate: 2.50e-5
+Epoch: [0439]	Loss [SR loss:5.491 | contrastive loss: 7.652]	Time [486.2s]
+[Epoch 440]	Learning rate: 2.50e-5
+Epoch: [0440]	Loss [SR loss:5.433 | contrastive loss: 7.658]	Time [485.1s]
+[Epoch 441]	Learning rate: 2.50e-5
+Epoch: [0441]	Loss [SR loss:5.511 | contrastive loss: 7.670]	Time [485.8s]
+[Epoch 442]	Learning rate: 2.50e-5
+Epoch: [0442]	Loss [SR loss:5.443 | contrastive loss: 7.668]	Time [477.3s]
+[Epoch 443]	Learning rate: 2.50e-5
+Epoch: [0443]	Loss [SR loss:5.516 | contrastive loss: 7.662]	Time [476.7s]
+[Epoch 444]	Learning rate: 2.50e-5
+Epoch: [0444]	Loss [SR loss:5.481 | contrastive loss: 7.677]	Time [472.7s]
+[Epoch 445]	Learning rate: 2.50e-5
+Epoch: [0445]	Loss [SR loss:5.506 | contrastive loss: 7.671]	Time [471.7s]
+[Epoch 446]	Learning rate: 2.50e-5
+Epoch: [0446]	Loss [SR loss:5.497 | contrastive loss: 7.678]	Time [475.6s]
+[Epoch 447]	Learning rate: 2.50e-5
+Epoch: [0447]	Loss [SR loss:5.492 | contrastive loss: 7.684]	Time [482.8s]
+[Epoch 448]	Learning rate: 2.50e-5
+Epoch: [0448]	Loss [SR loss:5.507 | contrastive loss: 7.667]	Time [483.8s]
+[Epoch 449]	Learning rate: 2.50e-5
+Epoch: [0449]	Loss [SR loss:5.489 | contrastive loss: 7.656]	Time [482.5s]
+[Epoch 450]	Learning rate: 2.50e-5
+Epoch: [0450]	Loss [SR loss:5.475 | contrastive loss: 7.676]	Time [482.8s]
+[Epoch 451]	Learning rate: 2.50e-5
+Epoch: [0451]	Loss [SR loss:5.446 | contrastive loss: 7.678]	Time [484.2s]
+[Epoch 452]	Learning rate: 2.50e-5
+Epoch: [0452]	Loss [SR loss:5.504 | contrastive loss: 7.670]	Time [487.9s]
+[Epoch 453]	Learning rate: 2.50e-5
+Epoch: [0453]	Loss [SR loss:5.544 | contrastive loss: 7.669]	Time [487.8s]
+[Epoch 454]	Learning rate: 2.50e-5
+Epoch: [0454]	Loss [SR loss:5.478 | contrastive loss: 7.672]	Time [487.4s]
+[Epoch 455]	Learning rate: 2.50e-5
+Epoch: [0455]	Loss [SR loss:5.494 | contrastive loss: 7.672]	Time [485.4s]
+[Epoch 456]	Learning rate: 2.50e-5
+Epoch: [0456]	Loss [SR loss:5.450 | contrastive loss: 7.668]	Time [488.0s]
+[Epoch 457]	Learning rate: 2.50e-5
+Epoch: [0457]	Loss [SR loss:5.476 | contrastive loss: 7.681]	Time [486.0s]
+[Epoch 458]	Learning rate: 2.50e-5
+Epoch: [0458]	Loss [SR loss:5.449 | contrastive loss: 7.674]	Time [485.6s]
+[Epoch 459]	Learning rate: 2.50e-5
+Epoch: [0459]	Loss [SR loss:5.444 | contrastive loss: 7.676]	Time [485.1s]
+[Epoch 460]	Learning rate: 2.50e-5
+Epoch: [0460]	Loss [SR loss:5.464 | contrastive loss: 7.664]	Time [487.0s]
+[Epoch 461]	Learning rate: 2.50e-5
+Epoch: [0461]	Loss [SR loss:5.471 | contrastive loss: 7.671]	Time [485.3s]
+[Epoch 462]	Learning rate: 2.50e-5
+Epoch: [0462]	Loss [SR loss:5.454 | contrastive loss: 7.669]	Time [488.1s]
+[Epoch 463]	Learning rate: 2.50e-5
+Epoch: [0463]	Loss [SR loss:5.446 | contrastive loss: 7.658]	Time [486.2s]
+[Epoch 464]	Learning rate: 2.50e-5
+Epoch: [0464]	Loss [SR loss:5.468 | contrastive loss: 7.682]	Time [486.5s]
+[Epoch 465]	Learning rate: 2.50e-5
+Epoch: [0465]	Loss [SR loss:5.472 | contrastive loss: 7.672]	Time [484.9s]
+[Epoch 466]	Learning rate: 2.50e-5
+Epoch: [0466]	Loss [SR loss:5.479 | contrastive loss: 7.677]	Time [480.5s]
+[Epoch 467]	Learning rate: 2.50e-5
+Epoch: [0467]	Loss [SR loss:5.478 | contrastive loss: 7.655]	Time [481.6s]
+[Epoch 468]	Learning rate: 2.50e-5
+Epoch: [0468]	Loss [SR loss:5.488 | contrastive loss: 7.664]	Time [475.9s]
+[Epoch 469]	Learning rate: 2.50e-5
+Epoch: [0469]	Loss [SR loss:5.445 | contrastive loss: 7.671]	Time [478.0s]
+[Epoch 470]	Learning rate: 2.50e-5
+Epoch: [0470]	Loss [SR loss:5.469 | contrastive loss: 7.669]	Time [478.3s]
+[Epoch 471]	Learning rate: 2.50e-5
+Epoch: [0471]	Loss [SR loss:5.465 | contrastive loss: 7.656]	Time [478.6s]
+[Epoch 472]	Learning rate: 2.50e-5
+Epoch: [0472]	Loss [SR loss:5.444 | contrastive loss: 7.671]	Time [488.9s]
+[Epoch 473]	Learning rate: 2.50e-5
+Epoch: [0473]	Loss [SR loss:5.507 | contrastive loss: 7.655]	Time [487.7s]
+[Epoch 474]	Learning rate: 2.50e-5
+Epoch: [0474]	Loss [SR loss:5.478 | contrastive loss: 7.686]	Time [488.6s]
+[Epoch 475]	Learning rate: 1.25e-5
+Epoch: [0475]	Loss [SR loss:5.476 | contrastive loss: 7.671]	Time [486.3s]
+[Epoch 476]	Learning rate: 1.25e-5
+Epoch: [0476]	Loss [SR loss:5.436 | contrastive loss: 7.655]	Time [492.1s]
+[Epoch 477]	Learning rate: 1.25e-5
+Epoch: [0477]	Loss [SR loss:5.447 | contrastive loss: 7.660]	Time [490.1s]
+[Epoch 478]	Learning rate: 1.25e-5
+Epoch: [0478]	Loss [SR loss:5.458 | contrastive loss: 7.664]	Time [489.1s]
+[Epoch 479]	Learning rate: 1.25e-5
+Epoch: [0479]	Loss [SR loss:5.463 | contrastive loss: 7.676]	Time [487.7s]
+[Epoch 480]	Learning rate: 1.25e-5
+Epoch: [0480]	Loss [SR loss:5.425 | contrastive loss: 7.664]	Time [487.5s]
+[Epoch 481]	Learning rate: 1.25e-5
+Epoch: [0481]	Loss [SR loss:5.407 | contrastive loss: 7.660]	Time [486.4s]
+[Epoch 482]	Learning rate: 1.25e-5
+Epoch: [0482]	Loss [SR loss:5.445 | contrastive loss: 7.653]	Time [488.1s]
+[Epoch 483]	Learning rate: 1.25e-5
+Epoch: [0483]	Loss [SR loss:5.463 | contrastive loss: 7.659]	Time [493.1s]
+[Epoch 484]	Learning rate: 1.25e-5
+Epoch: [0484]	Loss [SR loss:5.504 | contrastive loss: 7.663]	Time [488.5s]
+[Epoch 485]	Learning rate: 1.25e-5
+Epoch: [0485]	Loss [SR loss:5.433 | contrastive loss: 7.667]	Time [490.3s]
+[Epoch 486]	Learning rate: 1.25e-5
+Epoch: [0486]	Loss [SR loss:5.448 | contrastive loss: 7.658]	Time [486.5s]
+[Epoch 487]	Learning rate: 1.25e-5
+Epoch: [0487]	Loss [SR loss:5.469 | contrastive loss: 7.669]	Time [488.2s]
+[Epoch 488]	Learning rate: 1.25e-5
+Epoch: [0488]	Loss [SR loss:5.453 | contrastive loss: 7.651]	Time [487.0s]
+[Epoch 489]	Learning rate: 1.25e-5
+Epoch: [0489]	Loss [SR loss:5.454 | contrastive loss: 7.669]	Time [489.6s]
+[Epoch 490]	Learning rate: 1.25e-5
+Epoch: [0490]	Loss [SR loss:5.429 | contrastive loss: 7.680]	Time [490.3s]
+[Epoch 491]	Learning rate: 1.25e-5
+Epoch: [0491]	Loss [SR loss:5.447 | contrastive loss: 7.669]	Time [488.0s]
+[Epoch 492]	Learning rate: 1.25e-5
+Epoch: [0492]	Loss [SR loss:5.471 | contrastive loss: 7.668]	Time [490.4s]
+[Epoch 493]	Learning rate: 1.25e-5
+Epoch: [0493]	Loss [SR loss:5.482 | contrastive loss: 7.669]	Time [486.6s]
+[Epoch 494]	Learning rate: 1.25e-5
+Epoch: [0494]	Loss [SR loss:5.452 | contrastive loss: 7.666]	Time [487.8s]
+[Epoch 495]	Learning rate: 1.25e-5
+Epoch: [0495]	Loss [SR loss:5.416 | contrastive loss: 7.674]	Time [486.2s]
+[Epoch 496]	Learning rate: 1.25e-5
+Epoch: [0496]	Loss [SR loss:5.445 | contrastive loss: 7.670]	Time [487.0s]
+[Epoch 497]	Learning rate: 1.25e-5
+Epoch: [0497]	Loss [SR loss:5.439 | contrastive loss: 7.658]	Time [481.2s]
+[Epoch 498]	Learning rate: 1.25e-5
+Epoch: [0498]	Loss [SR loss:5.445 | contrastive loss: 7.670]	Time [476.9s]
+[Epoch 499]	Learning rate: 1.25e-5
+Epoch: [0499]	Loss [SR loss:5.430 | contrastive loss: 7.668]	Time [478.4s]
+[Epoch 500]	Learning rate: 1.25e-5
+Epoch: [0500]	Loss [SR loss:5.475 | contrastive loss: 7.670]	Time [479.4s]
+[Epoch 501]	Learning rate: 1.25e-5
+Epoch: [0501]	Loss [SR loss:5.476 | contrastive loss: 7.658]	Time [478.4s]
+[Epoch 502]	Learning rate: 1.25e-5
+Epoch: [0502]	Loss [SR loss:5.486 | contrastive loss: 7.671]	Time [478.5s]
+[Epoch 503]	Learning rate: 1.25e-5
+Epoch: [0503]	Loss [SR loss:5.428 | contrastive loss: 7.663]	Time [479.3s]
+[Epoch 504]	Learning rate: 1.25e-5
+Epoch: [0504]	Loss [SR loss:5.449 | contrastive loss: 7.663]	Time [479.7s]
+[Epoch 505]	Learning rate: 1.25e-5
+Epoch: [0505]	Loss [SR loss:5.439 | contrastive loss: 7.671]	Time [478.9s]
+[Epoch 506]	Learning rate: 1.25e-5
+Epoch: [0506]	Loss [SR loss:5.470 | contrastive loss: 7.671]	Time [478.2s]
+[Epoch 507]	Learning rate: 1.25e-5
+Epoch: [0507]	Loss [SR loss:5.487 | contrastive loss: 7.652]	Time [477.9s]
+[Epoch 508]	Learning rate: 1.25e-5
+Epoch: [0508]	Loss [SR loss:5.433 | contrastive loss: 7.670]	Time [478.0s]
+[Epoch 509]	Learning rate: 1.25e-5
+Epoch: [0509]	Loss [SR loss:5.446 | contrastive loss: 7.652]	Time [476.1s]
+[Epoch 510]	Learning rate: 1.25e-5
+Epoch: [0510]	Loss [SR loss:5.448 | contrastive loss: 7.663]	Time [478.6s]
+[Epoch 511]	Learning rate: 1.25e-5
+Epoch: [0511]	Loss [SR loss:5.450 | contrastive loss: 7.672]	Time [479.2s]
+[Epoch 512]	Learning rate: 1.25e-5
+Epoch: [0512]	Loss [SR loss:5.440 | contrastive loss: 7.668]	Time [478.4s]
+[Epoch 513]	Learning rate: 1.25e-5
+Epoch: [0513]	Loss [SR loss:5.412 | contrastive loss: 7.651]	Time [479.1s]
+[Epoch 514]	Learning rate: 1.25e-5
+Epoch: [0514]	Loss [SR loss:5.494 | contrastive loss: 7.657]	Time [477.9s]
+[Epoch 515]	Learning rate: 1.25e-5
+Epoch: [0515]	Loss [SR loss:5.455 | contrastive loss: 7.674]	Time [479.8s]
+[Epoch 516]	Learning rate: 1.25e-5
+Epoch: [0516]	Loss [SR loss:5.467 | contrastive loss: 7.670]	Time [476.7s]
+[Epoch 517]	Learning rate: 1.25e-5
+Epoch: [0517]	Loss [SR loss:5.438 | contrastive loss: 7.655]	Time [479.4s]
+[Epoch 518]	Learning rate: 1.25e-5
+Epoch: [0518]	Loss [SR loss:5.496 | contrastive loss: 7.672]	Time [480.2s]
+[Epoch 519]	Learning rate: 1.25e-5
+Epoch: [0519]	Loss [SR loss:5.453 | contrastive loss: 7.678]	Time [477.3s]
+[Epoch 520]	Learning rate: 1.25e-5
+Epoch: [0520]	Loss [SR loss:5.436 | contrastive loss: 7.668]	Time [477.1s]
+[Epoch 521]	Learning rate: 1.25e-5
+Epoch: [0521]	Loss [SR loss:5.425 | contrastive loss: 7.647]	Time [478.9s]
+[Epoch 522]	Learning rate: 1.25e-5
+Epoch: [0522]	Loss [SR loss:5.441 | contrastive loss: 7.675]	Time [477.4s]
+[Epoch 523]	Learning rate: 1.25e-5
+Epoch: [0523]	Loss [SR loss:5.469 | contrastive loss: 7.666]	Time [474.8s]
+[Epoch 524]	Learning rate: 1.25e-5
+Epoch: [0524]	Loss [SR loss:5.418 | contrastive loss: 7.649]	Time [476.8s]
+[Epoch 525]	Learning rate: 1.25e-5
+Epoch: [0525]	Loss [SR loss:5.470 | contrastive loss: 7.661]	Time [477.1s]
+[Epoch 526]	Learning rate: 1.25e-5
+Epoch: [0526]	Loss [SR loss:5.499 | contrastive loss: 7.676]	Time [477.6s]
+[Epoch 527]	Learning rate: 1.25e-5
+Epoch: [0527]	Loss [SR loss:5.446 | contrastive loss: 7.666]	Time [477.1s]
+[Epoch 528]	Learning rate: 1.25e-5
+Epoch: [0528]	Loss [SR loss:5.487 | contrastive loss: 7.669]	Time [478.3s]
+[Epoch 529]	Learning rate: 1.25e-5
+Epoch: [0529]	Loss [SR loss:5.438 | contrastive loss: 7.679]	Time [479.2s]
+[Epoch 530]	Learning rate: 1.25e-5
+Epoch: [0530]	Loss [SR loss:5.426 | contrastive loss: 7.660]	Time [476.5s]
+[Epoch 531]	Learning rate: 1.25e-5
+Epoch: [0531]	Loss [SR loss:5.449 | contrastive loss: 7.681]	Time [477.3s]
+[Epoch 532]	Learning rate: 1.25e-5
+Epoch: [0532]	Loss [SR loss:5.392 | contrastive loss: 7.643]	Time [476.8s]
+[Epoch 533]	Learning rate: 1.25e-5
+Epoch: [0533]	Loss [SR loss:5.446 | contrastive loss: 7.678]	Time [476.3s]
+[Epoch 534]	Learning rate: 1.25e-5
+Epoch: [0534]	Loss [SR loss:5.480 | contrastive loss: 7.655]	Time [475.6s]
+[Epoch 535]	Learning rate: 1.25e-5
+Epoch: [0535]	Loss [SR loss:5.446 | contrastive loss: 7.662]	Time [473.8s]
+[Epoch 536]	Learning rate: 1.25e-5
+Epoch: [0536]	Loss [SR loss:5.451 | contrastive loss: 7.659]	Time [472.9s]
+[Epoch 537]	Learning rate: 1.25e-5
+Epoch: [0537]	Loss [SR loss:5.470 | contrastive loss: 7.663]	Time [478.5s]
+[Epoch 538]	Learning rate: 1.25e-5
+Epoch: [0538]	Loss [SR loss:5.491 | contrastive loss: 7.651]	Time [479.0s]
+[Epoch 539]	Learning rate: 1.25e-5
+Epoch: [0539]	Loss [SR loss:5.418 | contrastive loss: 7.689]	Time [478.4s]
+[Epoch 540]	Learning rate: 1.25e-5
+Epoch: [0540]	Loss [SR loss:5.438 | contrastive loss: 7.664]	Time [476.1s]
+[Epoch 541]	Learning rate: 1.25e-5
+Epoch: [0541]	Loss [SR loss:5.444 | contrastive loss: 7.674]	Time [478.4s]
+[Epoch 542]	Learning rate: 1.25e-5
+Epoch: [0542]	Loss [SR loss:5.426 | contrastive loss: 7.668]	Time [482.4s]
+[Epoch 543]	Learning rate: 1.25e-5
+Epoch: [0543]	Loss [SR loss:5.454 | contrastive loss: 7.656]	Time [489.4s]
+[Epoch 544]	Learning rate: 1.25e-5
+Epoch: [0544]	Loss [SR loss:5.489 | contrastive loss: 7.674]	Time [487.4s]
+[Epoch 545]	Learning rate: 1.25e-5
+Epoch: [0545]	Loss [SR loss:5.473 | contrastive loss: 7.669]	Time [481.1s]
+[Epoch 546]	Learning rate: 1.25e-5
+Epoch: [0546]	Loss [SR loss:5.434 | contrastive loss: 7.657]	Time [478.8s]
+[Epoch 547]	Learning rate: 1.25e-5
+Epoch: [0547]	Loss [SR loss:5.451 | contrastive loss: 7.665]	Time [478.5s]
+[Epoch 548]	Learning rate: 1.25e-5
+Epoch: [0548]	Loss [SR loss:5.440 | contrastive loss: 7.666]	Time [479.5s]
+[Epoch 549]	Learning rate: 1.25e-5
+Epoch: [0549]	Loss [SR loss:5.476 | contrastive loss: 7.652]	Time [476.3s]
+[Epoch 550]	Learning rate: 1.25e-5
+Epoch: [0550]	Loss [SR loss:5.468 | contrastive loss: 7.670]	Time [476.6s]
+[Epoch 551]	Learning rate: 1.25e-5
+Epoch: [0551]	Loss [SR loss:5.467 | contrastive loss: 7.672]	Time [476.4s]
+[Epoch 552]	Learning rate: 1.25e-5
+Epoch: [0552]	Loss [SR loss:5.408 | contrastive loss: 7.679]	Time [477.0s]
+[Epoch 553]	Learning rate: 1.25e-5
+Epoch: [0553]	Loss [SR loss:5.419 | contrastive loss: 7.673]	Time [475.5s]
+[Epoch 554]	Learning rate: 1.25e-5
+Epoch: [0554]	Loss [SR loss:5.429 | contrastive loss: 7.661]	Time [475.6s]
+[Epoch 555]	Learning rate: 1.25e-5
+Epoch: [0555]	Loss [SR loss:5.407 | contrastive loss: 7.653]	Time [476.7s]
+[Epoch 556]	Learning rate: 1.25e-5
+Epoch: [0556]	Loss [SR loss:5.433 | contrastive loss: 7.675]	Time [474.4s]
+[Epoch 557]	Learning rate: 1.25e-5
+Epoch: [0557]	Loss [SR loss:5.468 | contrastive loss: 7.666]	Time [475.5s]
+[Epoch 558]	Learning rate: 1.25e-5
+Epoch: [0558]	Loss [SR loss:5.497 | contrastive loss: 7.667]	Time [476.9s]
+[Epoch 559]	Learning rate: 1.25e-5
+Epoch: [0559]	Loss [SR loss:5.410 | contrastive loss: 7.659]	Time [476.3s]
+[Epoch 560]	Learning rate: 1.25e-5
+Epoch: [0560]	Loss [SR loss:5.460 | contrastive loss: 7.675]	Time [477.4s]
+[Epoch 561]	Learning rate: 1.25e-5
+Epoch: [0561]	Loss [SR loss:5.434 | contrastive loss: 7.671]	Time [476.1s]
+[Epoch 562]	Learning rate: 1.25e-5
+Epoch: [0562]	Loss [SR loss:5.444 | contrastive loss: 7.672]	Time [474.4s]
+[Epoch 563]	Learning rate: 1.25e-5
+Epoch: [0563]	Loss [SR loss:5.402 | contrastive loss: 7.675]	Time [473.9s]
+[Epoch 564]	Learning rate: 1.25e-5
+Epoch: [0564]	Loss [SR loss:5.452 | contrastive loss: 7.667]	Time [473.9s]
+[Epoch 565]	Learning rate: 1.25e-5
+Epoch: [0565]	Loss [SR loss:5.483 | contrastive loss: 7.677]	Time [476.1s]
+[Epoch 566]	Learning rate: 1.25e-5
+Epoch: [0566]	Loss [SR loss:5.470 | contrastive loss: 7.676]	Time [478.9s]
+[Epoch 567]	Learning rate: 1.25e-5
+Epoch: [0567]	Loss [SR loss:5.461 | contrastive loss: 7.676]	Time [477.1s]
+[Epoch 568]	Learning rate: 1.25e-5
+Epoch: [0568]	Loss [SR loss:5.511 | contrastive loss: 7.673]	Time [479.0s]
+[Epoch 569]	Learning rate: 1.25e-5
+Epoch: [0569]	Loss [SR loss:5.515 | contrastive loss: 7.664]	Time [481.3s]
+[Epoch 570]	Learning rate: 1.25e-5
+Epoch: [0570]	Loss [SR loss:5.474 | contrastive loss: 7.674]	Time [482.3s]
+[Epoch 571]	Learning rate: 1.25e-5
+Epoch: [0571]	Loss [SR loss:5.402 | contrastive loss: 7.664]	Time [481.7s]
+[Epoch 572]	Learning rate: 1.25e-5
+Epoch: [0572]	Loss [SR loss:5.435 | contrastive loss: 7.673]	Time [484.6s]
+[Epoch 573]	Learning rate: 1.25e-5
+Epoch: [0573]	Loss [SR loss:5.471 | contrastive loss: 7.663]	Time [483.8s]
+[Epoch 574]	Learning rate: 1.25e-5
+Epoch: [0574]	Loss [SR loss:5.468 | contrastive loss: 7.665]	Time [549.8s]
+[Epoch 575]	Learning rate: 1.25e-5
+Epoch: [0575]	Loss [SR loss:5.470 | contrastive loss: 7.657]	Time [584.2s]
+[Epoch 576]	Learning rate: 1.25e-5
+Epoch: [0576]	Loss [SR loss:5.425 | contrastive loss: 7.662]	Time [598.3s]
+[Epoch 577]	Learning rate: 1.25e-5
+Epoch: [0577]	Loss [SR loss:5.451 | contrastive loss: 7.663]	Time [599.6s]
+[Epoch 578]	Learning rate: 1.25e-5
+Epoch: [0578]	Loss [SR loss:5.458 | contrastive loss: 7.667]	Time [596.3s]
+[Epoch 579]	Learning rate: 1.25e-5
+Epoch: [0579]	Loss [SR loss:5.422 | contrastive loss: 7.669]	Time [619.8s]
+[Epoch 580]	Learning rate: 1.25e-5
+Epoch: [0580]	Loss [SR loss:5.521 | contrastive loss: 7.666]	Time [618.3s]
+[Epoch 581]	Learning rate: 1.25e-5
+Epoch: [0581]	Loss [SR loss:5.427 | contrastive loss: 7.661]	Time [624.8s]
+[Epoch 582]	Learning rate: 1.25e-5
+Epoch: [0582]	Loss [SR loss:5.457 | contrastive loss: 7.670]	Time [607.4s]
+[Epoch 583]	Learning rate: 1.25e-5
+Epoch: [0583]	Loss [SR loss:5.465 | contrastive loss: 7.661]	Time [609.1s]
+[Epoch 584]	Learning rate: 1.25e-5
+Epoch: [0584]	Loss [SR loss:5.453 | contrastive loss: 7.663]	Time [594.1s]
+[Epoch 585]	Learning rate: 1.25e-5
+Epoch: [0585]	Loss [SR loss:5.481 | contrastive loss: 7.667]	Time [644.5s]
+[Epoch 586]	Learning rate: 1.25e-5
+Epoch: [0586]	Loss [SR loss:5.476 | contrastive loss: 7.668]	Time [616.4s]
+[Epoch 587]	Learning rate: 1.25e-5
+Epoch: [0587]	Loss [SR loss:5.473 | contrastive loss: 7.659]	Time [644.6s]
+[Epoch 588]	Learning rate: 1.25e-5
+Epoch: [0588]	Loss [SR loss:5.391 | contrastive loss: 7.658]	Time [637.8s]
+[Epoch 589]	Learning rate: 1.25e-5
+Epoch: [0589]	Loss [SR loss:5.424 | contrastive loss: 7.658]	Time [632.9s]
+[Epoch 590]	Learning rate: 1.25e-5
+Epoch: [0590]	Loss [SR loss:5.425 | contrastive loss: 7.672]	Time [658.9s]
+[Epoch 591]	Learning rate: 1.25e-5
+Epoch: [0591]	Loss [SR loss:5.438 | contrastive loss: 7.658]	Time [637.5s]
+[Epoch 592]	Learning rate: 1.25e-5
+Epoch: [0592]	Loss [SR loss:5.450 | contrastive loss: 7.663]	Time [665.1s]
+[Epoch 593]	Learning rate: 1.25e-5
+Epoch: [0593]	Loss [SR loss:5.498 | contrastive loss: 7.666]	Time [643.1s]
+[Epoch 594]	Learning rate: 1.25e-5
+Epoch: [0594]	Loss [SR loss:5.433 | contrastive loss: 7.681]	Time [620.2s]
+[Epoch 595]	Learning rate: 1.25e-5
+Epoch: [0595]	Loss [SR loss:5.473 | contrastive loss: 7.671]	Time [607.3s]
+[Epoch 596]	Learning rate: 1.25e-5
+Epoch: [0596]	Loss [SR loss:5.425 | contrastive loss: 7.676]	Time [601.8s]
+[Epoch 597]	Learning rate: 1.25e-5
+Epoch: [0597]	Loss [SR loss:5.455 | contrastive loss: 7.662]	Time [590.4s]
+[Epoch 598]	Learning rate: 1.25e-5
+Epoch: [0598]	Loss [SR loss:5.436 | contrastive loss: 7.677]	Time [613.4s]
+[Epoch 599]	Learning rate: 1.25e-5
+Epoch: [0599]	Loss [SR loss:5.427 | contrastive loss: 7.668]	Time [619.3s]
+[Epoch 600]	Learning rate: 6.25e-6
+Epoch: [0600]	Loss [SR loss:5.447 | contrastive loss: 7.654]	Time [615.7s]
+[Epoch 601]	Learning rate: 6.25e-6
+Epoch: [0601]	Loss [SR loss:5.403 | contrastive loss: 7.678]	Time [626.8s]
+[Epoch 602]	Learning rate: 6.25e-6
+Epoch: [0602]	Loss [SR loss:5.439 | contrastive loss: 7.674]	Time [613.3s]
+[Epoch 603]	Learning rate: 6.25e-6
+Epoch: [0603]	Loss [SR loss:5.438 | contrastive loss: 7.672]	Time [626.2s]
+[Epoch 604]	Learning rate: 6.25e-6
+Epoch: [0604]	Loss [SR loss:5.437 | contrastive loss: 7.661]	Time [608.8s]
+[Epoch 605]	Learning rate: 6.25e-6
+Epoch: [0605]	Loss [SR loss:5.443 | contrastive loss: 7.661]	Time [627.3s]
+[Epoch 606]	Learning rate: 6.25e-6
+Epoch: [0606]	Loss [SR loss:5.470 | contrastive loss: 7.668]	Time [604.4s]
+[Epoch 607]	Learning rate: 6.25e-6
+Epoch: [0607]	Loss [SR loss:5.441 | contrastive loss: 7.666]	Time [630.2s]
+[Epoch 608]	Learning rate: 6.25e-6
+Epoch: [0608]	Loss [SR loss:5.430 | contrastive loss: 7.664]	Time [651.0s]
+[Epoch 609]	Learning rate: 6.25e-6
+Epoch: [0609]	Loss [SR loss:5.414 | contrastive loss: 7.669]	Time [729.3s]
+[Epoch 610]	Learning rate: 6.25e-6
+Epoch: [0610]	Loss [SR loss:5.406 | contrastive loss: 7.681]	Time [696.2s]
+[Epoch 611]	Learning rate: 6.25e-6
+Epoch: [0611]	Loss [SR loss:5.382 | contrastive loss: 7.679]	Time [717.8s]
+[Epoch 612]	Learning rate: 6.25e-6
+Epoch: [0612]	Loss [SR loss:5.408 | contrastive loss: 7.671]	Time [690.0s]
+[Epoch 613]	Learning rate: 6.25e-6
+Epoch: [0613]	Loss [SR loss:5.450 | contrastive loss: 7.677]	Time [718.1s]
+[Epoch 614]	Learning rate: 6.25e-6
+Epoch: [0614]	Loss [SR loss:5.452 | contrastive loss: 7.676]	Time [681.4s]
+[Epoch 615]	Learning rate: 6.25e-6
+Epoch: [0615]	Loss [SR loss:5.390 | contrastive loss: 7.660]	Time [704.7s]
+[Epoch 616]	Learning rate: 6.25e-6
+Epoch: [0616]	Loss [SR loss:5.400 | contrastive loss: 7.674]	Time [664.1s]
+[Epoch 617]	Learning rate: 6.25e-6
+Epoch: [0617]	Loss [SR loss:5.462 | contrastive loss: 7.664]	Time [665.2s]
+[Epoch 618]	Learning rate: 6.25e-6
+Epoch: [0618]	Loss [SR loss:5.417 | contrastive loss: 7.657]	Time [635.2s]
+[Epoch 619]	Learning rate: 6.25e-6
+Epoch: [0619]	Loss [SR loss:5.413 | contrastive loss: 7.664]	Time [665.3s]
+[Epoch 620]	Learning rate: 6.25e-6
+Epoch: [0620]	Loss [SR loss:5.452 | contrastive loss: 7.657]	Time [643.1s]
+[Epoch 621]	Learning rate: 6.25e-6
+Epoch: [0621]	Loss [SR loss:5.379 | contrastive loss: 7.675]	Time [671.5s]
+[Epoch 622]	Learning rate: 6.25e-6
+Epoch: [0622]	Loss [SR loss:5.451 | contrastive loss: 7.658]	Time [621.4s]
+[Epoch 623]	Learning rate: 6.25e-6
+Epoch: [0623]	Loss [SR loss:5.437 | contrastive loss: 7.662]	Time [630.8s]
+[Epoch 624]	Learning rate: 6.25e-6
+Epoch: [0624]	Loss [SR loss:5.361 | contrastive loss: 7.636]	Time [618.6s]
+[Epoch 625]	Learning rate: 6.25e-6
+Epoch: [0625]	Loss [SR loss:5.446 | contrastive loss: 7.658]	Time [629.8s]
+[Epoch 626]	Learning rate: 6.25e-6
+Epoch: [0626]	Loss [SR loss:5.394 | contrastive loss: 7.665]	Time [643.0s]
+[Epoch 627]	Learning rate: 6.25e-6
+Epoch: [0627]	Loss [SR loss:5.460 | contrastive loss: 7.666]	Time [612.9s]
+[Epoch 628]	Learning rate: 6.25e-6
+Epoch: [0628]	Loss [SR loss:5.478 | contrastive loss: 7.664]	Time [649.0s]
+[Epoch 629]	Learning rate: 6.25e-6
+Epoch: [0629]	Loss [SR loss:5.433 | contrastive loss: 7.666]	Time [642.3s]
+[Epoch 630]	Learning rate: 6.25e-6
+Epoch: [0630]	Loss [SR loss:5.430 | contrastive loss: 7.658]	Time [658.7s]
+[Epoch 631]	Learning rate: 6.25e-6
+Epoch: [0631]	Loss [SR loss:5.444 | contrastive loss: 7.684]	Time [640.0s]
+[Epoch 632]	Learning rate: 6.25e-6
+Epoch: [0632]	Loss [SR loss:5.428 | contrastive loss: 7.658]	Time [612.7s]
+[Epoch 633]	Learning rate: 6.25e-6
+Epoch: [0633]	Loss [SR loss:5.393 | contrastive loss: 7.665]	Time [576.5s]
+[Epoch 634]	Learning rate: 6.25e-6
+Epoch: [0634]	Loss [SR loss:5.450 | contrastive loss: 7.669]	Time [570.1s]
+[Epoch 635]	Learning rate: 6.25e-6
+Epoch: [0635]	Loss [SR loss:5.423 | contrastive loss: 7.664]	Time [567.8s]
+[Epoch 636]	Learning rate: 6.25e-6
+Epoch: [0636]	Loss [SR loss:5.404 | contrastive loss: 7.674]	Time [564.9s]
+[Epoch 637]	Learning rate: 6.25e-6
+Epoch: [0637]	Loss [SR loss:5.432 | contrastive loss: 7.672]	Time [579.6s]
+[Epoch 638]	Learning rate: 6.25e-6
+Epoch: [0638]	Loss [SR loss:5.442 | contrastive loss: 7.669]	Time [562.9s]
+[Epoch 639]	Learning rate: 6.25e-6
+Epoch: [0639]	Loss [SR loss:5.437 | contrastive loss: 7.668]	Time [584.4s]
+[Epoch 640]	Learning rate: 6.25e-6
+Epoch: [0640]	Loss [SR loss:5.483 | contrastive loss: 7.640]	Time [577.4s]
+[Epoch 641]	Learning rate: 6.25e-6
+Epoch: [0641]	Loss [SR loss:5.404 | contrastive loss: 7.662]	Time [567.1s]
+[Epoch 642]	Learning rate: 6.25e-6
+Epoch: [0642]	Loss [SR loss:5.429 | contrastive loss: 7.658]	Time [574.0s]
+[Epoch 643]	Learning rate: 6.25e-6
+Epoch: [0643]	Loss [SR loss:5.395 | contrastive loss: 7.659]	Time [564.9s]
+[Epoch 644]	Learning rate: 6.25e-6
+Epoch: [0644]	Loss [SR loss:5.425 | contrastive loss: 7.661]	Time [585.2s]
+[Epoch 645]	Learning rate: 6.25e-6
+Epoch: [0645]	Loss [SR loss:5.421 | contrastive loss: 7.670]	Time [576.5s]
+[Epoch 646]	Learning rate: 6.25e-6
+Epoch: [0646]	Loss [SR loss:5.443 | contrastive loss: 7.671]	Time [581.3s]
+[Epoch 647]	Learning rate: 6.25e-6
+Epoch: [0647]	Loss [SR loss:5.395 | contrastive loss: 7.660]	Time [582.3s]
+[Epoch 648]	Learning rate: 6.25e-6
+Epoch: [0648]	Loss [SR loss:5.418 | contrastive loss: 7.653]	Time [568.0s]
+[Epoch 649]	Learning rate: 6.25e-6
+Epoch: [0649]	Loss [SR loss:5.419 | contrastive loss: 7.668]	Time [582.3s]
+[Epoch 650]	Learning rate: 6.25e-6
+Epoch: [0650]	Loss [SR loss:5.431 | contrastive loss: 7.668]	Time [567.0s]
+[Epoch 651]	Learning rate: 6.25e-6
+Epoch: [0651]	Loss [SR loss:5.485 | contrastive loss: 7.666]	Time [578.0s]
+[Epoch 652]	Learning rate: 6.25e-6
+Epoch: [0652]	Loss [SR loss:5.503 | contrastive loss: 7.667]	Time [582.5s]
+[Epoch 653]	Learning rate: 6.25e-6
+Epoch: [0653]	Loss [SR loss:5.411 | contrastive loss: 7.660]	Time [572.2s]
+[Epoch 654]	Learning rate: 6.25e-6
+Epoch: [0654]	Loss [SR loss:5.448 | contrastive loss: 7.673]	Time [584.4s]
+[Epoch 655]	Learning rate: 6.25e-6
+Epoch: [0655]	Loss [SR loss:5.427 | contrastive loss: 7.671]	Time [567.6s]
+[Epoch 656]	Learning rate: 6.25e-6
+Epoch: [0656]	Loss [SR loss:5.465 | contrastive loss: 7.655]	Time [591.8s]
+[Epoch 657]	Learning rate: 6.25e-6
+Epoch: [0657]	Loss [SR loss:5.452 | contrastive loss: 7.668]	Time [577.6s]
+[Epoch 658]	Learning rate: 6.25e-6
+Epoch: [0658]	Loss [SR loss:5.452 | contrastive loss: 7.662]	Time [569.0s]
+[Epoch 659]	Learning rate: 6.25e-6
+Epoch: [0659]	Loss [SR loss:5.394 | contrastive loss: 7.651]	Time [580.9s]
+[Epoch 660]	Learning rate: 6.25e-6
+Epoch: [0660]	Loss [SR loss:5.452 | contrastive loss: 7.667]	Time [568.1s]
+[Epoch 661]	Learning rate: 6.25e-6
+Epoch: [0661]	Loss [SR loss:5.384 | contrastive loss: 7.673]	Time [582.6s]
+[Epoch 662]	Learning rate: 6.25e-6
+Epoch: [0662]	Loss [SR loss:5.418 | contrastive loss: 7.665]	Time [575.6s]
+[Epoch 663]	Learning rate: 6.25e-6
+Epoch: [0663]	Loss [SR loss:5.420 | contrastive loss: 7.673]	Time [611.8s]
+[Epoch 664]	Learning rate: 6.25e-6
+Epoch: [0664]	Loss [SR loss:5.460 | contrastive loss: 7.658]	Time [656.4s]
+[Epoch 665]	Learning rate: 6.25e-6
+Epoch: [0665]	Loss [SR loss:5.419 | contrastive loss: 7.652]	Time [620.9s]
+[Epoch 666]	Learning rate: 6.25e-6
+Epoch: [0666]	Loss [SR loss:5.474 | contrastive loss: 7.671]	Time [667.5s]
+[Epoch 667]	Learning rate: 6.25e-6
+Epoch: [0667]	Loss [SR loss:5.439 | contrastive loss: 7.671]	Time [672.6s]
+[Epoch 668]	Learning rate: 6.25e-6
+Epoch: [0668]	Loss [SR loss:5.441 | contrastive loss: 7.662]	Time [732.5s]
+[Epoch 669]	Learning rate: 6.25e-6
+Epoch: [0669]	Loss [SR loss:5.434 | contrastive loss: 7.664]	Time [663.0s]
+[Epoch 670]	Learning rate: 6.25e-6
+Epoch: [0670]	Loss [SR loss:5.428 | contrastive loss: 7.652]	Time [591.4s]
+[Epoch 671]	Learning rate: 6.25e-6
+Epoch: [0671]	Loss [SR loss:5.418 | contrastive loss: 7.660]	Time [575.5s]
+[Epoch 672]	Learning rate: 6.25e-6
+Epoch: [0672]	Loss [SR loss:5.472 | contrastive loss: 7.658]	Time [673.6s]
+[Epoch 673]	Learning rate: 6.25e-6
+Epoch: [0673]	Loss [SR loss:5.407 | contrastive loss: 7.675]	Time [636.4s]
+[Epoch 674]	Learning rate: 6.25e-6
+Epoch: [0674]	Loss [SR loss:5.426 | contrastive loss: 7.661]	Time [638.8s]
+[Epoch 675]	Learning rate: 6.25e-6
+Epoch: [0675]	Loss [SR loss:5.421 | contrastive loss: 7.666]	Time [605.0s]
+[Epoch 676]	Learning rate: 6.25e-6
+Epoch: [0676]	Loss [SR loss:5.407 | contrastive loss: 7.679]	Time [637.1s]
+[Epoch 677]	Learning rate: 6.25e-6
+Epoch: [0677]	Loss [SR loss:5.438 | contrastive loss: 7.672]	Time [686.5s]
+[Epoch 678]	Learning rate: 6.25e-6
+Epoch: [0678]	Loss [SR loss:5.424 | contrastive loss: 7.669]	Time [632.5s]
+[Epoch 679]	Learning rate: 6.25e-6
+Epoch: [0679]	Loss [SR loss:5.476 | contrastive loss: 7.673]	Time [629.5s]
+[Epoch 680]	Learning rate: 6.25e-6
+Epoch: [0680]	Loss [SR loss:5.397 | contrastive loss: 7.663]	Time [643.4s]
+[Epoch 681]	Learning rate: 6.25e-6
+Epoch: [0681]	Loss [SR loss:5.423 | contrastive loss: 7.662]	Time [666.4s]
+[Epoch 682]	Learning rate: 6.25e-6
+Epoch: [0682]	Loss [SR loss:5.412 | contrastive loss: 7.657]	Time [637.9s]
+[Epoch 683]	Learning rate: 6.25e-6
+Epoch: [0683]	Loss [SR loss:5.420 | contrastive loss: 7.665]	Time [659.1s]
+[Epoch 684]	Learning rate: 6.25e-6
+Epoch: [0684]	Loss [SR loss:5.464 | contrastive loss: 7.667]	Time [633.9s]
+[Epoch 685]	Learning rate: 6.25e-6
+Epoch: [0685]	Loss [SR loss:5.452 | contrastive loss: 7.661]	Time [664.0s]
+[Epoch 686]	Learning rate: 6.25e-6
+Epoch: [0686]	Loss [SR loss:5.409 | contrastive loss: 7.671]	Time [647.9s]
+[Epoch 687]	Learning rate: 6.25e-6
+Epoch: [0687]	Loss [SR loss:5.444 | contrastive loss: 7.663]	Time [658.9s]
+[Epoch 688]	Learning rate: 6.25e-6
+Epoch: [0688]	Loss [SR loss:5.439 | contrastive loss: 7.660]	Time [638.9s]
+[Epoch 689]	Learning rate: 6.25e-6
+Epoch: [0689]	Loss [SR loss:5.451 | contrastive loss: 7.660]	Time [610.5s]
+[Epoch 690]	Learning rate: 6.25e-6
+Epoch: [0690]	Loss [SR loss:5.437 | contrastive loss: 7.661]	Time [579.8s]
+[Epoch 691]	Learning rate: 6.25e-6
+Epoch: [0691]	Loss [SR loss:5.449 | contrastive loss: 7.654]	Time [604.7s]
+[Epoch 692]	Learning rate: 6.25e-6
+Epoch: [0692]	Loss [SR loss:5.433 | contrastive loss: 7.680]	Time [691.7s]
+[Epoch 693]	Learning rate: 6.25e-6
+Epoch: [0693]	Loss [SR loss:5.416 | contrastive loss: 7.664]	Time [750.0s]
+[Epoch 694]	Learning rate: 6.25e-6
+Epoch: [0694]	Loss [SR loss:5.435 | contrastive loss: 7.661]	Time [715.7s]
+[Epoch 695]	Learning rate: 6.25e-6
+Epoch: [0695]	Loss [SR loss:5.452 | contrastive loss: 7.653]	Time [729.7s]
+[Epoch 696]	Learning rate: 6.25e-6
+Epoch: [0696]	Loss [SR loss:5.434 | contrastive loss: 7.668]	Time [729.3s]
+[Epoch 697]	Learning rate: 6.25e-6
+Epoch: [0697]	Loss [SR loss:5.462 | contrastive loss: 7.660]	Time [709.9s]
+[Epoch 698]	Learning rate: 6.25e-6
+Epoch: [0698]	Loss [SR loss:5.397 | contrastive loss: 7.656]	Time [756.2s]
+[Epoch 699]	Learning rate: 6.25e-6
+Epoch: [0699]	Loss [SR loss:5.431 | contrastive loss: 7.672]	Time [704.4s]
+[Epoch 700]	Learning rate: 6.25e-6
+Epoch: [0700]	Loss [SR loss:5.385 | contrastive loss: 7.667]	Time [745.3s]
+
+Evaluation:
+[Epoch 700---Set14 x3]	PSNR: 30.416 SSIM: 0.8368 Time [4.1s]
+
+Evaluation:
+[Epoch 700---Set14 x3]	PSNR: 30.401 SSIM: 0.8373 Time [3.9s]
+
+Evaluation:
+[Epoch 680---Set14 x3]	PSNR: 30.392 SSIM: 0.8367 Time [3.9s]
+
+Evaluation:
+[Epoch 695---Set14 x3]	PSNR: 30.426 SSIM: 0.8379 Time [4.3s]
+
+Evaluation:
+[Epoch 695---Set14 x3]	PSNR: 30.458 SSIM: 0.8411 Time [4.0s]
+
+Evaluation:
+[Epoch 695---Set14 x3]	PSNR: 29.751 SSIM: 0.8156 Time [3.9s]
+
+Evaluation:
+[Epoch 695---Set14 x3]	PSNR: 30.427 SSIM: 0.8452 Time [2.8s]
+
+Evaluation:
+[Epoch 695---Urban100 x3]	PSNR: 28.432 SSIM: 0.8586 Time [20.8s]
+
+Evaluation:
+[Epoch 695---Urban100 x3]	PSNR: 28.317 SSIM: 0.8533 Time [23.2s]
+
+Evaluation:
+[Epoch 695---Urban100 x3]	PSNR: 28.110 SSIM: 0.8475 Time [20.8s]
+
+Evaluation:
+[Epoch 695---Urban100 x3]	PSNR: 27.350 SSIM: 0.8239 Time [22.9s]
+
+Evaluation:
+[Epoch 695---B100 x3]	PSNR: 28.671 SSIM: 0.7787 Time [22.6s]
+
+Evaluation:
+[Epoch 695---B100 x3]	PSNR: 29.153 SSIM: 0.8015 Time [22.1s]
+
+Evaluation:
+[Epoch 695---B100 x3]	PSNR: 29.173 SSIM: 0.8044 Time [13.4s]
+
+Evaluation:
+[Epoch 695---B100 x3]	PSNR: 29.175 SSIM: 0.8085 Time [16.5s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 34.522 SSIM: 0.9292 Time [2.1s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 34.568 SSIM: 0.9283 Time [2.2s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 34.446 SSIM: 0.9254 Time [2.1s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 33.497 SSIM: 0.9116 Time [2.1s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 33.481 SSIM: 0.9107 Time [2.0s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 33.497 SSIM: 0.9116 Time [2.1s]
+
+Evaluation:
+[Epoch 695---Set5 x3]	PSNR: 34.446 SSIM: 0.9254 Time [2.1s]
+
+Evaluation:
+[Epoch 700---Set5 x3]	PSNR: 34.426 SSIM: 0.9249 Time [1.2s]
+
+Evaluation:
+[Epoch 700---Set5 x3]	PSNR: 33.468 SSIM: 0.9105 Time [2.1s]
